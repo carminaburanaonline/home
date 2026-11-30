@@ -1,0 +1,1804 @@
+<TEI>
+  <teiHeader></teiHeader>
+  <text>
+    <body>
+      <div type="poem" met="I-XVI:3x(7pp+6p)">
+        <lg type="strophe" n="I" met="7pp+6p/7pp+6p/7pp+6p" rhyme="a/a/a">
+          <l n="1">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">Lu</seg>
+                <seg type="syll" part="F">do</seg>
+              </w>
+              <w>
+                <seg type="syll">cum</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">Ce</seg>
+                <seg type="syll" part="M">ci</seg>
+                <seg type="syll" part="M">li</seg>
+                <seg type="syll" part="F">a</seg>
+              </w>
+              <pc resp="#editor">,</pc>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">ni</seg>
+                <seg type="syll" part="F">chil</seg>
+              </w>
+              <app type="text">
+                <lem>
+                  <w>
+                    <seg type="syll" part="I">ti</seg>
+                    <seg type="syll" part="M">me</seg>
+                    <seg type="syll" part="M">a</seg>
+                    <seg type="syll" part="F">tis</seg>
+                  </w>
+                </lem>
+                <note>corr. ex <w>timenus</w>, <w>timeaus</w> cod.</note>
+              </app>
+              <pc resp="#editor">!</pc>
+            </seg>
+          </l>
+          <l n="2">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll">Sum</seg>
+              </w>
+              <app type="text">
+                <lem>
+                  <w>
+                    <seg type="syll" part="I">qua</seg>
+                    <seg type="syll" part="F">si</seg>
+                  </w>
+                </lem>
+                <note><w>in</w> post <w>quasi</w> add. man. r. cod.</note>
+              </app>
+              <w>
+                <seg type="syll" part="I">cus</seg>
+                <seg type="syll" part="M">to</seg>
+                <seg type="syll" part="M">di</seg>
+                <seg type="syll" part="F">a</seg>
+              </w>
+            </seg>
+            <seg type="hemistich">
+              <app type="text">
+                <lem>
+                  <w>
+                    <seg type="syll" part="I">fra</seg>
+                    <seg type="syll" part="M">gi</seg>
+                    <seg type="syll" part="F">lis</seg>
+                  </w>
+                </lem>
+                <note>-n- exp. cod. </note>
+              </app>
+              <w>
+                <seg type="syll" part="I">e</seg>
+                <seg type="syll" part="M">ta</seg>
+                <seg type="syll" part="F">tis</seg>
+              </w>
+              <pc resp="#editor">,</pc>
+            </seg>
+          </l>
+          <l n="3">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll">ne</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">mar</seg>
+                <seg type="syll" part="M">ces</seg>
+                <seg type="syll" part="F">cant</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">li</seg>
+                <seg type="syll" part="M">li</seg>
+                <seg type="syll" part="F">a</seg>
+              </w>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">su</seg>
+                <seg type="syll" part="F">e</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">cas</seg>
+                <seg type="syll" part="M">ti</seg>
+                <seg type="syll" part="M">ta</seg>
+                <seg type="syll" part="F">tis</seg>
+              </w>
+              <pc resp="#editor">.</pc>
+            </seg>
+          </l>
+        </lg>
+        <lg type="strophe" n="II" met="7pp+6p/7pp+6p/7pp+6p" rhyme="a/a/a">
+          <l n="1">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">Tan</seg>
+                <seg type="syll" part="F">tum</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">vo</seg>
+                <seg type="syll" part="F">lo</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">lu</seg>
+                <seg type="syll" part="M">de</seg>
+                <seg type="syll" part="F">re</seg>
+              </w>
+              <pc resp="#editor">,</pc>
+            </seg>
+            <seg type="hemistich">
+              <app type="text">
+                <lem wit="Fl HSB T">
+                  <w>
+                    <seg type="syll">id</seg>
+                  </w>
+                  <w>
+                    <seg type="syll">est</seg>
+                  </w>
+                </lem>
+                <rdg wit="cod. V"><w>tantum</w></rdg>
+              </app>
+              <pc resp="#editor">:</pc>
+              <w>
+                <seg type="syll" part="I">con</seg>
+                <seg type="syll" part="M">tem</seg>
+                <seg type="syll" part="M">pla</seg>
+                <seg type="syll" part="F">ri</seg>
+              </w>
+              <pc resp="#editor">,</pc>
+            </seg>
+          </l>
+          <l n="2">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">pre</seg>
+                <seg type="syll" part="F">sens</seg>
+              </w>
+              <app type="text">
+                <lem wit="Fl HSB T">
+                  <w>
+                    <seg type="syll" part="I">lo</seg>
+                    <seg type="syll" part="F">qui</seg>
+                  </w>
+                </lem>
+                <rdg wit="cod. V"><w>volo</w></rdg>
+              </app>
+              <pc resp="#editor">,</pc>
+              <w>
+                <seg type="syll" part="I">tan</seg>
+                <seg type="syll" part="M">ge</seg>
+                <seg type="syll" part="F">re</seg>
+              </w>
+              <pc resp="#editor">,</pc>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">tan</seg>
+                <seg type="syll" part="F">dem</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">os</seg>
+                <seg type="syll" part="M">cu</seg>
+                <seg type="syll" part="M">la</seg>
+                <seg type="syll" part="F">ri</seg>
+              </w>
+              <pc resp="#editor">;</pc>
+            </seg>
+          </l>
+          <l n="3">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">quin</seg>
+                <seg type="syll" part="F">tum</seg>
+              </w>
+              <pc resp="#editor">,</pc>
+              <w>
+                <seg type="syll">quod</seg>
+              </w>
+              <w>
+                <seg type="syll">est</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">a</seg>
+                <seg type="syll" part="M">ge</seg>
+                <seg type="syll" part="F">re</seg>
+              </w>
+              <pc resp="#editor">,</pc>
+            </seg>
+            <seg type="hemistich">
+              <app type="text">
+                <lem wit="HSB V T">
+                  <w>
+                    <seg type="syll" part="I">no</seg>
+                    <seg type="syll" part="F">li</seg>
+                  </w>
+                </lem>
+                <rdg wit="cod."><w>nolo</w></rdg>
+                <rdg wit="Fl"><w>fuge</w></rdg>
+              </app>
+              <w>
+                <seg type="syll" part="I">su</seg>
+                <seg type="syll" part="M">spi</seg>
+                <seg type="syll" part="M">ca</seg>
+                <seg type="syll" part="F">ri</seg>
+              </w>
+              <pc resp="#editor">!</pc>
+            </seg>
+          </l>
+        </lg>
+        <lg type="strophe" n="III" met="7pp+6p/7pp+6p/7pp+6p" rhyme="a/a/a">
+          <l n="1">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll">Non</seg>
+              </w>
+              <w>
+                <seg type="syll">est</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">flo</seg>
+                <seg type="syll" part="F">rem</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">tan</seg>
+                <seg type="syll" part="M">ge</seg>
+                <seg type="syll" part="F">re</seg>
+              </w>
+              <pc resp="#editor"> –</pc>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll">non</seg>
+              </w>
+              <w>
+                <seg type="syll">est</seg>
+              </w>
+              <w>
+                <seg type="syll">res</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">se</seg>
+                <seg type="syll" part="M">cu</seg>
+                <seg type="syll" part="F">ra</seg>
+              </w>
+              <pc resp="#editor">!</pc>
+            </seg>
+          </l>
+          <l n="2">
+            <seg type="hemistich">
+              <app type="text">
+                <lem wit="Fl HSB T">
+                  <w>
+                    <seg type="syll" part="I">u</seg>
+                    <seg type="syll" part="F">vam</seg>
+                  </w>
+                </lem>
+                <rdg wit="cod. V"><w>unam</w></rdg>
+              </app>
+              <w>
+                <seg type="syll" part="I">si</seg>
+                <seg type="syll" part="F">no</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">cre</seg>
+                <seg type="syll" part="M">sce</seg>
+                <seg type="syll" part="F">re</seg>
+              </w>
+              <pc resp="#editor">,</pc>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">do</seg>
+                <seg type="syll" part="F">nec</seg>
+              </w>
+              <w>
+                <seg type="syll">sit</seg>
+              </w>
+              <app type="text">
+                <lem>
+                  <w>
+                    <seg type="syll" part="I">ma</seg>
+                    <seg type="syll" part="M">tu</seg>
+                    <seg type="syll" part="F">ra</seg>
+                  </w>
+                </lem>
+                <note><w>amara</w> exp. et rescr. <w>matura</w> cod.</note>
+              </app>
+              <pc resp="#editor">.</pc>
+            </seg>
+          </l>
+          <l n="3">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll">Spes</seg>
+              </w>
+              <w>
+                <seg type="syll">me</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">fa</seg>
+                <seg type="syll" part="F">cit</seg>
+              </w>
+              <app type="text">
+                <lem wit="Fl HSB T">
+                  <w>
+                    <seg type="syll" part="I">vi</seg>
+                    <seg type="syll" part="M">ve</seg>
+                    <seg type="syll" part="F">re</seg>
+                  </w>
+                </lem>
+                <rdg wit="cod. V"><w>crescere</w></rdg>
+              </app>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">le</seg>
+                <seg type="syll" part="F">tum</seg>
+              </w>
+              <app type="text">
+                <lem wit="Fl HSB T">
+                  <w>
+                    <seg type="syll">re</seg>
+                  </w>
+                  <w>
+                    <seg type="syll" part="I">ven</seg>
+                    <seg type="syll" part="M">tu</seg>
+                    <seg type="syll" part="F">ra</seg>
+                  </w>
+                </lem>
+                <rdg wit="cod."><w>reversura</w></rdg>
+              </app>
+              <pc resp="#editor">.</pc>
+            </seg>
+          </l>
+        </lg>
+        <lg type="strophe" n="IV" met="7pp+6p/7pp+6p/7pp+6p" rhyme="a/a/a">
+          <l n="1">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">Gra</seg>
+                <seg type="syll" part="F">tus</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">su</seg>
+                <seg type="syll" part="F">per</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">om</seg>
+                <seg type="syll" part="M">ni</seg>
+                <seg type="syll" part="F">a</seg>
+              </w>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">lu</seg>
+                <seg type="syll" part="F">dus</seg>
+              </w>
+              <w>
+                <seg type="syll">est</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">pu</seg>
+                <seg type="syll" part="M">el</seg>
+                <seg type="syll" part="F">le</seg>
+              </w>
+              <pc resp="#editor">,</pc>
+            </seg>
+          </l>
+          <l n="2">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll">et</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">e</seg>
+                <seg type="syll" part="F">ius</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">pre</seg>
+                <seg type="syll" part="M">cor</seg>
+                <seg type="syll" part="M">di</seg>
+                <seg type="syll" part="F">a</seg>
+              </w>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">om</seg>
+                <seg type="syll" part="F">ni</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">ca</seg>
+                <seg type="syll" part="F">rent</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">fel</seg>
+                <seg type="syll" part="F">le</seg>
+              </w>
+              <pc resp="#editor">;</pc>
+            </seg>
+          </l>
+          <l n="3">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll">sunt</seg>
+              </w>
+              <w>
+                <seg type="syll">que</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">pres</seg>
+                <seg type="syll" part="F">tant</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">ba</seg>
+                <seg type="syll" part="M">si</seg>
+                <seg type="syll" part="F">a</seg>
+              </w>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">dul</seg>
+                <seg type="syll" part="M">ci</seg>
+                <seg type="syll" part="M">o</seg>
+                <seg type="syll" part="F">ra</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">mel</seg>
+                <seg type="syll" part="F">le</seg>
+              </w>
+              <pc resp="#editor">.</pc>
+            </seg>
+          </l>
+        </lg>
+        <lg type="strophe" n="V" met="7pp+6p/7pp+6p/7pp+6p" rhyme="a/a/a">
+          <l n="1">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">A</seg>
+                <seg type="syll" part="F">mor</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">tra</seg>
+                <seg type="syll" part="F">hit</seg>
+              </w>
+              <app type="text">
+                <lem wit="Fl HSB T">
+                  <w>
+                    <seg type="syll" part="I">te</seg>
+                    <seg type="syll" part="M">ne</seg>
+                    <seg type="syll" part="F">ros</seg>
+                  </w>
+                </lem>
+                <rdg wit="cod. V"><w>superos</w></rdg>
+              </app>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">mol</seg>
+                <seg type="syll" part="M">li</seg>
+                <seg type="syll" part="M">o</seg>
+                <seg type="syll" part="F">ri</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">ne</seg>
+                <seg type="syll" part="F">xu</seg>
+              </w>
+              <pc resp="#editor">,</pc>
+            </seg>
+          </l>
+          <l n="2">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">ri</seg>
+                <seg type="syll" part="M">gi</seg>
+                <seg type="syll" part="F">dos</seg>
+              </w>
+              <w>
+                <seg type="syll">et</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">as</seg>
+                <seg type="syll" part="M">pe</seg>
+                <seg type="syll" part="F">ros</seg>
+              </w>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">du</seg>
+                <seg type="syll" part="F">ro</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">fran</seg>
+                <seg type="syll" part="F">git</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">fle</seg>
+                <seg type="syll" part="F">xu</seg>
+              </w>
+              <pc resp="#editor">,</pc>
+            </seg>
+          </l>
+          <l n="3">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">ca</seg>
+                <seg type="syll" part="M">pi</seg>
+                <seg type="syll" part="F">tur</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">ri</seg>
+                <seg type="syll" part="M">no</seg>
+                <seg type="syll" part="M">sce</seg>
+                <seg type="syll" part="F">rus</seg>
+              </w>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">vir</seg>
+                <seg type="syll" part="M">gi</seg>
+                <seg type="syll" part="F">nis</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">am</seg>
+                <seg type="syll" part="M">ple</seg>
+                <seg type="syll" part="F">xu</seg>
+              </w>
+              <pc resp="#editor">.</pc>
+            </seg>
+          </l>
+        </lg>
+        <lg type="strophe" n="VI" met="7pp+6p/7pp+6p/7pp+6p" rhyme="a/a/a">
+          <l n="1">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">A</seg>
+                <seg type="syll" part="F">mor</seg>
+              </w>
+              <app type="text">
+                <lem wit="Fl HSB T">
+                  <w>
+                    <seg type="syll" part="I">ha</seg>
+                    <seg type="syll" part="F">bet</seg>
+                  </w>
+                </lem>
+                <rdg wit="cod. V"><w>trahit</w></rdg>
+              </app>
+              <w>
+                <seg type="syll" part="I">su</seg>
+                <seg type="syll" part="M">pe</seg>
+                <seg type="syll" part="F">ros</seg>
+              </w>
+              <pc resp="#editor">:</pc>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">Io</seg>
+                <seg type="syll" part="F">vem</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">a</seg>
+                <seg type="syll" part="F">mat</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">Iu</seg>
+                <seg type="syll" part="F">no</seg>
+              </w>
+              <pc resp="#editor">,</pc>
+            </seg>
+          </l>
+          <l n="2">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">mo</seg>
+                <seg type="syll" part="F">tus</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">pre</seg>
+                <seg type="syll" part="F">bens</seg>
+              </w>
+              <app type="text">
+                <lem wit="Fl HSB T">
+                  <w>
+                    <seg type="syll" part="I">ef</seg>
+                    <seg type="syll" part="M">fe</seg>
+                    <seg type="syll" part="F">ros</seg>
+                  </w>
+                </lem>
+                <rdg wit="cod. V"><w>etheris</w></rdg>
+                <note>-h- add. s. l. man. r. cod.</note>
+              </app>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">im</seg>
+                <seg type="syll" part="M">pe</seg>
+                <seg type="syll" part="F">rat</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">Nep</seg>
+                <seg type="syll" part="M">tu</seg>
+                <seg type="syll" part="F">no</seg>
+              </w>
+              <pc resp="#editor">,</pc>
+            </seg>
+          </l>
+          <l n="3">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">Plu</seg>
+                <seg type="syll" part="F">to</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">pre</seg>
+                <seg type="syll" part="F">mens</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">in</seg>
+                <seg type="syll" part="M">fe</seg>
+                <seg type="syll" part="F">ros</seg>
+              </w>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">mi</seg>
+                <seg type="syll" part="F">tis</seg>
+              </w>
+              <w>
+                <seg type="syll">est</seg>
+              </w>
+              <app type="text">
+                <lem>
+                  <w>
+                    <seg type="syll">hoc</seg>
+                  </w>
+                </lem>
+                <note>add. s. l.  man. r. cod.</note>
+              </app>
+              <w>
+                <seg type="syll" part="I">u</seg>
+                <seg type="syll" part="F">no</seg>
+              </w>
+              <pc resp="#editor">.</pc>
+            </seg>
+          </l>
+        </lg>
+        <lg type="strophe" n="VII" met="7pp+6p/7pp+6p/7pp+6p" rhyme="a/a/a">
+          <l n="1">
+            <seg type="hemistich">
+              <app type="text">
+                <lem>
+                  <w>
+                    <seg type="syll" part="I">Lu</seg>
+                    <seg type="syll" part="F">do</seg>
+                  </w>
+                </lem>
+                <note>corr. ex <w>ludo</w> man. r. cod.</note>
+              </app>
+              <w>
+                <seg type="syll">cum</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">vir</seg>
+                <seg type="syll" part="M">gi</seg>
+                <seg type="syll" part="M">ni</seg>
+                <seg type="syll" part="F">bus</seg>
+              </w>
+              <pc resp="#editor">,</pc>
+            </seg>
+            <seg type="hemistich">
+              <app type="text">
+                <lem>
+                  <w>
+                    <seg type="syll" part="I">hor</seg>
+                    <seg type="syll" part="M">re</seg>
+                    <seg type="syll" part="F">o</seg>
+                  </w>
+                </lem>
+                <note>h- add. s. l. man. r. cod.</note>
+              </app>
+              <w>
+                <seg type="syll" part="I">cor</seg>
+                <seg type="syll" part="M">rup</seg>
+                <seg type="syll" part="F">tas</seg>
+              </w>
+              <pc resp="#editor">,</pc>
+            </seg>
+          </l>
+          <l n="2">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll">et</seg>
+              </w>
+              <w>
+                <seg type="syll">cum</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">me</seg>
+                <seg type="syll" part="M">re</seg>
+                <seg type="syll" part="M">tri</seg>
+                <seg type="syll" part="M">ci</seg>
+                <seg type="syll" part="F">bus</seg>
+              </w>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">si</seg>
+                <seg type="syll" part="F">mul</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">o</seg>
+                <seg type="syll" part="F">di</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">nup</seg>
+                <seg type="syll" part="F">tas</seg>
+              </w>
+              <pc resp="#editor">;</pc>
+            </seg>
+          </l>
+          <l n="3">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll">nam</seg>
+              </w>
+              <w>
+                <seg type="syll">in</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">is</seg>
+                <seg type="syll" part="F">tis</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">ta</seg>
+                <seg type="syll" part="M">li</seg>
+                <seg type="syll" part="F">bus</seg>
+              </w>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">tur</seg>
+                <seg type="syll" part="F">pis</seg>
+              </w>
+              <w>
+                <seg type="syll">est</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">vo</seg>
+                <seg type="syll" part="M">lup</seg>
+                <seg type="syll" part="F">tas</seg>
+              </w>
+              <pc resp="#editor">.</pc>
+            </seg>
+          </l>
+        </lg>
+        <lg type="strophe" n="VIII" met="7pp+6p/7pp+6p/7pp+6p" rhyme="a/a/a">
+          <l n="1">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">Quic</seg>
+                <seg type="syll" part="F">quid</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">a</seg>
+                <seg type="syll" part="F">gant</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">a</seg>
+                <seg type="syll" part="M">li</seg>
+                <seg type="syll" part="F">i</seg>
+              </w>
+              <pc resp="#editor">,</pc>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">er</seg>
+                <seg type="syll" part="F">go</seg>
+              </w>
+              <w>
+                <seg type="syll">nos</seg>
+              </w>
+              <app type="text">
+                <lem wit="Fl HSB T">
+                  <w>
+                    <seg type="syll" part="I">a</seg>
+                    <seg type="syll" part="M">ga</seg>
+                    <seg type="syll" part="F">mus</seg>
+                  </w>
+                </lem>
+                <rdg wit="cod. V"><w>ludamus</w></rdg>
+              </app>
+              <pc resp="#editor">,</pc>
+            </seg>
+          </l>
+          <l n="2">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll">et</seg>
+              </w>
+              <w>
+                <seg type="syll">quem</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">de</seg>
+                <seg type="syll" part="F">cet</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">fi</seg>
+                <seg type="syll" part="M">e</seg>
+                <seg type="syll" part="F">ri</seg>
+              </w>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">lu</seg>
+                <seg type="syll" part="F">dum</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">fa</seg>
+                <seg type="syll" part="M">ci</seg>
+                <seg type="syll" part="M">a</seg>
+                <seg type="syll" part="F">mus</seg>
+              </w>
+              <pc resp="#editor">;</pc>
+            </seg>
+          </l>
+          <l n="3">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">Am</seg>
+                <seg type="syll" part="F">bo</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">su</seg>
+                <seg type="syll" part="F">mus</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">te</seg>
+                <seg type="syll" part="M">ne</seg>
+                <seg type="syll" part="F">ri</seg>
+              </w>
+              <pc resp="#editor">,</pc>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">te</seg>
+                <seg type="syll" part="M">ne</seg>
+                <seg type="syll" part="F">re</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">lu</seg>
+                <seg type="syll" part="M">da</seg>
+                <seg type="syll" part="F">mus</seg>
+              </w>
+              <pc resp="#editor">!</pc>
+            </seg>
+          </l>
+        </lg>
+        <lg type="strophe" n="IX" met="7pp+6p/7pp+6p/7pp+6p" rhyme="a/a/a">
+          <l n="1">
+            <seg type="hemistich">
+              <app type="text">
+                <lem wit="Pn1 HSB V T">
+                  <w>
+                    <seg type="syll" part="I">Io</seg>
+                    <seg type="syll" part="F">ve</seg>
+                  </w>
+                </lem>
+                <rdg wit="cod."><w>Iovem</w></rdg>
+              </app>
+              <w>
+                <seg type="syll">cum</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">Mer</seg>
+                <seg type="syll" part="M">cu</seg>
+                <seg type="syll" part="M">ri</seg>
+                <seg type="syll" part="F">o</seg>
+              </w>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">Ge</seg>
+                <seg type="syll" part="M">mi</seg>
+                <seg type="syll" part="F">nos</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">te</seg>
+                <seg type="syll" part="M">nen</seg>
+                <seg type="syll" part="F">te</seg>
+              </w>
+            </seg>
+          </l>
+          <l n="2">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll">et</seg>
+              </w>
+              <w>
+                <seg type="syll">a</seg>
+              </w>
+              <app type="text">
+                <lem>
+                  <w>
+                    <seg type="syll" part="I">Li</seg>
+                    <seg type="syll" part="F">bra</seg>
+                  </w>
+                </lem>
+                <note>corr. ex <w>libri</w> man. r. cod.</note>
+              </app>
+              <w>
+                <seg type="syll" part="I">Ve</seg>
+                <seg type="syll" part="M">ne</seg>
+                <seg type="syll" part="F">re</seg>
+              </w>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">Mar</seg>
+                <seg type="syll" part="F">tem</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">ex</seg>
+                <seg type="syll" part="M">pel</seg>
+                <seg type="syll" part="M">len</seg>
+                <seg type="syll" part="F">te</seg>
+              </w>
+            </seg>
+          </l>
+          <l n="3">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">na</seg>
+                <seg type="syll" part="F">ta</seg>
+              </w>
+              <w>
+                <seg type="syll">est</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">Ce</seg>
+                <seg type="syll" part="M">ci</seg>
+                <seg type="syll" part="M">li</seg>
+                <seg type="syll" part="F">a</seg>
+              </w>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">Thau</seg>
+                <seg type="syll" part="F">ro</seg>
+              </w>
+              <w>
+                <seg type="syll">iam</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">la</seg>
+                <seg type="syll" part="M">ten</seg>
+                <seg type="syll" part="F">te</seg>
+              </w>
+              <pc resp="#editor">.</pc>
+            </seg>
+          </l>
+        </lg>
+        <lg type="strophe" n="X" met="7pp+6p/7pp+6p/7pp+6p" rhyme="a/a/a">
+          <l n="1">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">Na</seg>
+                <seg type="syll" part="F">tus</seg>
+              </w>
+              <app type="text">
+                <lem wit="Pn1 HSB T">
+                  <w>
+                    <seg type="syll" part="I">e</seg>
+                    <seg type="syll" part="F">go</seg>
+                  </w>
+                </lem>
+                <rdg wit="cod. V"><w>ergo</w></rdg>
+              </app>
+              <w>
+                <seg type="syll" part="I">pa</seg>
+                <seg type="syll" part="M">ri</seg>
+                <seg type="syll" part="F">ter</seg>
+              </w>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll">sub</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">e</seg>
+                <seg type="syll" part="M">is</seg>
+                <seg type="syll" part="F">dem</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">si</seg>
+                <seg type="syll" part="F">gnis</seg>
+              </w>
+              <pc resp="#editor">,</pc>
+            </seg>
+          </l>
+          <l n="2">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll">par</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">pa</seg>
+                <seg type="syll" part="F">ri</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">con</seg>
+                <seg type="syll" part="M">iunc</seg>
+                <seg type="syll" part="F">tus</seg>
+              </w>
+              <w>
+                <seg type="syll">sum</seg>
+              </w>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">le</seg>
+                <seg type="syll" part="M">gi</seg>
+                <seg type="syll" part="F">bus</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">be</seg>
+                <seg type="syll" part="M">ni</seg>
+                <seg type="syll" part="F">gnis</seg>
+              </w>
+              <pc resp="#editor">.</pc>
+            </seg>
+          </l>
+          <l n="3">
+            <seg type="hemistich">
+              <app type="text">
+                <lem>
+                  <w>
+                    <seg type="syll" part="I">pa</seg>
+                    <seg type="syll" part="M">ri</seg>
+                    <seg type="syll" part="F">bus</seg>
+                  </w>
+                  <w>
+                    <seg type="syll">est</seg>
+                  </w>
+                  <w>
+                    <seg type="syll" part="I">si</seg>
+                    <seg type="syll" part="M">gni</seg>
+                    <seg type="syll" part="F">bus</seg>
+                  </w>
+                </lem>
+                <rdg wit="Pn1 HSB T"><w>paribus</w><w>est</w><w>ignibus</w></rdg>
+                <rdg wit="cod. V"><w>par</w><w>par</w><w>pari</w><w>ignibus</w></rdg>
+                <note><w>pari add. s.l. man. r., -i exp. cod.</w></note>
+              </app>
+              <pc resp="#editor">:</pc>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll">par</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">ac</seg>
+                <seg type="syll" part="M">cen</seg>
+                <seg type="syll" part="F">dit</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">i</seg>
+                <seg type="syll" part="F">gnis</seg>
+              </w>
+              <pc resp="#editor">.</pc>
+            </seg>
+          </l>
+        </lg>
+        <lg type="strophe" n="XI" met="7pp+6p/7pp+6p/7pp+6p" rhyme="a/a/a">
+          <l n="1">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll">Si</seg>
+              </w>
+              <app type="text">
+                <lem wit="HSB V">
+                  <w>
+                    <seg type="syll" part="I">va</seg>
+                    <seg type="syll" part="M">le</seg>
+                    <seg type="syll" part="F">ret</seg>
+                  </w>
+                </lem>
+                <rdg wit="cod."><w>vale</w></rdg>
+              </app>
+              <app type="text">
+                <lem wit="HSB V">
+                  <w>
+                    <seg type="syll" part="I">Zeu</seg>
+                    <seg type="syll" part="F">xis</seg>
+                  </w>
+                </lem>
+                <rdg wit="cod."><w>Zephirus</w></rdg>
+              </app>
+            </seg>
+            <seg type="hemistich">
+              <app type="text">
+                <lem wit="HSB V">
+                  <w>
+                    <seg type="syll" part="I">is</seg>
+                    <seg type="syll" part="F">tam</seg>
+                  </w>
+                </lem>
+                <rdg wit="cod."><w>ista</w></rdg>
+              </app>
+              <w>
+                <seg type="syll" part="I">con</seg>
+                <seg type="syll" part="M">tem</seg>
+                <seg type="syll" part="M">pla</seg>
+                <seg type="syll" part="F">ri</seg>
+              </w>
+              <pc resp="#editor">,</pc>
+            </seg>
+          </l>
+          <l n="2">
+            <seg type="hemistich">
+              <app type="text">
+                <lem wit="HSB V">
+                  <w>
+                    <seg type="syll" part="I">pic</seg>
+                    <seg type="syll" part="M">tu</seg>
+                    <seg type="syll" part="F">ra</seg>
+                  </w>
+                </lem>
+                <rdg wit="cod."><w>aurora</w></rdg>
+              </app>
+              <w>
+                <seg type="syll" part="I">Tyn</seg>
+                <seg type="syll" part="M">da</seg>
+                <seg type="syll" part="M">ri</seg>
+                <seg type="syll" part="F">dem</seg>
+              </w>
+            </seg>
+            <seg type="hemistich">
+              <app type="text">
+                <lem wit="HSB V">
+                  <w>
+                    <seg type="syll" part="I">vo</seg>
+                    <seg type="syll" part="F">lens</seg>
+                  </w>
+                </lem>
+                <rdg wit="cod."><w>velles</w></rdg>
+              </app>
+              <w>
+                <seg type="syll" part="I">i</seg>
+                <seg type="syll" part="M">mi</seg>
+                <seg type="syll" part="M">ta</seg>
+                <seg type="syll" part="F">ri</seg>
+              </w>
+              <pc resp="#editor">,</pc>
+            </seg>
+          </l>
+          <l n="3">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">sa</seg>
+                <seg type="syll" part="F">tis</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">quin</seg>
+                <seg type="syll" part="F">que</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">ce</seg>
+                <seg type="syll" part="M">de</seg>
+                <seg type="syll" part="F">rent</seg>
+              </w>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">hu</seg>
+                <seg type="syll" part="F">ic</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">ex</seg>
+                <seg type="syll" part="M">em</seg>
+                <seg type="syll" part="M">pla</seg>
+                <seg type="syll" part="F">ri</seg>
+              </w>
+              <pc resp="#editor">.</pc>
+            </seg>
+          </l>
+        </lg>
+        <lg type="strophe" n="XII" met="7pp+6p/7pp+6p/7pp+6p" rhyme="a/a/a">
+          <l n="1">
+            <seg type="hemistich">
+              <app type="text">
+                <lem wit="V">
+                  <w>
+                    <seg type="syll" part="I">Mer</seg>
+                    <seg type="syll" part="M">cu</seg>
+                    <seg type="syll" part="M">ri</seg>
+                    <seg type="syll" part="F">us</seg>
+                  </w>
+                  <w>
+                    <seg type="syll">si</seg>
+                  </w>
+                </lem>
+                <rdg wit="cod. HSB"><w>Si</w><w>futuram</w></rdg>
+              </app>
+              <w>
+                <seg type="syll" part="I">cer</seg>
+                <seg type="syll" part="M">ne</seg>
+                <seg type="syll" part="F">ret</seg>
+              </w>
+            </seg>
+            <seg type="hemistich">
+              <app type="text">
+                <lem wit="V">
+                  <w>
+                    <seg type="syll">qua</seg>
+                  </w>
+                  <w>
+                    <seg type="syll" part="I">be</seg>
+                    <seg type="syll" part="F">or</seg>
+                  </w>
+                </lem>
+                <rdg wit="cod."><w>cum</w><w>beor</w></rdg>
+                <rdg wit="HSB"><w>Mulciber</w></rdg>
+              </app>
+              <w>
+                <seg type="syll" part="I">a</seg>
+                <seg type="syll" part="M">mi</seg>
+                <seg type="syll" part="F">cam</seg>
+              </w>
+              <pc resp="#editor">,</pc>
+            </seg>
+          </l>
+          <l n="2">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll">non</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">do</seg>
+                <seg type="syll" part="M">ta</seg>
+                <seg type="syll" part="F">ta</seg>
+              </w>
+              <app type="text">
+                <lem wit="HSB">
+                  <w>
+                    <seg type="syll" part="I">Fro</seg>
+                    <seg type="syll" part="M">ne</seg>
+                    <seg type="syll" part="F">si</seg>
+                  </w>
+                </lem>
+                <rdg wit="cod. V"><w>Fronesis</w></rdg>
+              </app>
+            </seg>
+            <seg type="hemistich">
+              <app type="text">
+                <lem wit="HSB V">
+                  <w>
+                    <seg type="syll" part="I">scan</seg>
+                    <seg type="syll" part="M">de</seg>
+                    <seg type="syll" part="F">ret</seg>
+                  </w>
+                </lem>
+                <rdg wit="cod."><w>cederent</w></rdg>
+              </app>
+              <w>
+                <seg type="syll" part="I">lec</seg>
+                <seg type="syll" part="M">ti</seg>
+                <seg type="syll" part="F">cam</seg>
+              </w>
+              <pc resp="#editor">,</pc>
+            </seg>
+          </l>
+          <l n="3">
+            <seg type="hemistich">
+              <app type="text">
+                <lem>
+                  <w>
+                    <seg type="syll" part="I">il</seg>
+                    <seg type="syll" part="F">lam</seg>
+                  </w>
+                </lem>
+                <rdg wit="HSB V"><w>sed</w><w>illam</w></rdg>
+                <rdg wit="cod."><w>si</w><w>illam</w></rdg>
+              </app>
+              <w>
+                <seg type="syll" part="I">que</seg>
+                <seg type="syll" part="F">rens</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">con</seg>
+                <seg type="syll" part="M">iun</seg>
+                <seg type="syll" part="F">gem</seg>
+              </w>
+            </seg>
+            <seg type="hemistich">
+              <app type="text">
+                <lem>
+                  <w>
+                    <seg type="syll" part="I">lin</seg>
+                    <seg type="syll" part="M">que</seg>
+                    <seg type="syll" part="F">ret</seg>
+                  </w>
+                </lem>
+                <rdg wit="HSB V"><w>relinqueret</w></rdg>
+                <rdg wit="cod."><w>relinquor</w></rdg>
+              </app>
+              <app type="text">
+                <lem>
+                  <w>
+                    <seg type="syll" part="I">an</seg>
+                    <seg type="syll" part="M">ti</seg>
+                    <seg type="syll" part="F">quam</seg>
+                  </w>
+                </lem>
+                <note>corr. ex <w>anticam</w> s. l. man. r. cod.</note>
+              </app>
+              <pc resp="#editor">.</pc>
+            </seg>
+          </l>
+        </lg>
+        <lg type="strophe" n="XIII" met="7pp+6p/7pp+6p/7pp+6p" rhyme="a/a/a">
+          <l n="1">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">So</seg>
+                <seg type="syll" part="F">lus</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">so</seg>
+                <seg type="syll" part="F">lam</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">di</seg>
+                <seg type="syll" part="M">li</seg>
+                <seg type="syll" part="F">go</seg>
+              </w>
+              <pc resp="#editor">,</pc>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll">sic</seg>
+              </w>
+              <w>
+                <seg type="syll">me</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">so</seg>
+                <seg type="syll" part="F">la</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">so</seg>
+                <seg type="syll" part="F">lum</seg>
+              </w>
+              <pc resp="#editor">;</pc>
+            </seg>
+          </l>
+          <l n="2">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll">non</seg>
+              </w>
+              <w>
+                <seg type="syll">est</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">cu</seg>
+                <seg type="syll" part="F">i</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">li</seg>
+                <seg type="syll" part="M">ce</seg>
+                <seg type="syll" part="F">at</seg>
+              </w>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">in</seg>
+                <seg type="syll" part="M">mi</seg>
+                <seg type="syll" part="M">sce</seg>
+                <seg type="syll" part="F">re</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">do</seg>
+                <seg type="syll" part="F">lum</seg>
+              </w>
+              <pc resp="#editor">,</pc>
+            </seg>
+          </l>
+          <l n="3">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll">non</seg>
+              </w>
+              <w>
+                <seg type="syll">in</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">va</seg>
+                <seg type="syll" part="F">num</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">va</seg>
+                <seg type="syll" part="M">ri</seg>
+                <seg type="syll" part="F">ant</seg>
+              </w>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">nos</seg>
+                <seg type="syll" part="F">tra</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">si</seg>
+                <seg type="syll" part="F">gna</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">po</seg>
+                <seg type="syll" part="F">lum</seg>
+              </w>
+              <pc resp="#editor">.</pc>
+            </seg>
+          </l>
+        </lg>
+        <lg type="strophe" n="XIV" met="7pp+6p/7pp+6p/7pp+6p" rhyme="a/a/a">
+          <l n="1">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">Ob</seg>
+                <seg type="syll" part="M">i</seg>
+                <seg type="syll" part="F">cit</seg>
+              </w>
+              <pc resp="#editor">:</pc>
+              <pc resp="#editor" pre="true">«</pc>
+              <w>
+                <seg type="syll">ab</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">a</seg>
+                <seg type="syll" part="M">li</seg>
+                <seg type="syll" part="F">o</seg>
+              </w>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">for</seg>
+                <seg type="syll" part="M">si</seg>
+                <seg type="syll" part="F">tan</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">a</seg>
+                <seg type="syll" part="M">ma</seg>
+                <seg type="syll" part="F">tur</seg>
+              </w>
+              <pc resp="#editor">,»</pc>
+            </seg>
+          </l>
+          <l n="2">
+            <seg type="hemistich">
+              <app type="text">
+                <lem wit="HSB T">
+                  <w>
+                    <seg type="syll">ut</seg>
+                  </w>
+                  <w>
+                    <seg type="syll">quod</seg>
+                  </w>
+                  <pc resp="#editor" pre="true">«</pc>
+                  <w>
+                    <seg type="syll" part="I">so</seg>
+                    <seg type="syll" part="F">lus</seg>
+                  </w>
+                  <pc resp="#editor">»</pc>
+                </lem>
+                <rdg wit="cod. V"><w>et</w><w>que</w><w>semel</w></rdg>
+                <rdg wit="Pn1"><w>set</w><w>ut</w><w>solus</w></rdg>
+              </app>
+              <w>
+                <seg type="syll" part="I">di</seg>
+                <seg type="syll" part="M">xe</seg>
+                <seg type="syll" part="F">rim</seg>
+              </w>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">i</seg>
+                <seg type="syll" part="F">ta</seg>
+              </w>
+              <app type="text">
+                <lem wit="Pn1 HSB V T">
+                  <w>
+                    <seg type="syll" part="I">re</seg>
+                    <seg type="syll" part="M">fel</seg>
+                    <seg type="syll" part="M">la</seg>
+                    <seg type="syll" part="F">tur</seg>
+                  </w>
+                </lem>
+                <rdg wit="cod."><w>revelatur</w></rdg>
+              </app>
+              <pc resp="#editor">;</pc>
+            </seg>
+          </l>
+          <l n="3">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll">sed</seg>
+              </w>
+              <w>
+                <seg type="syll">ut</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">dic</seg>
+                <seg type="syll" part="F">tum</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">va</seg>
+                <seg type="syll" part="M">le</seg>
+                <seg type="syll" part="F">at</seg>
+              </w>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll">mox</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">de</seg>
+                <seg type="syll" part="M">ter</seg>
+                <seg type="syll" part="M">mi</seg>
+                <seg type="syll" part="M">na</seg>
+                <seg type="syll" part="F">tur</seg>
+              </w>
+              <pc resp="#editor">.</pc>
+            </seg>
+          </l>
+        </lg>
+        <lg type="strophe" n="XV" met="7pp+6p/7pp+6p/7pp+6p" rhyme="a/a/a">
+          <l n="1">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll">Est</seg>
+              </w>
+              <w>
+                <seg type="syll">hoc</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">ver</seg>
+                <seg type="syll" part="F">bum</seg>
+              </w>
+              <pc resp="#editor" pre="true">«</pc>
+              <w>
+                <seg type="syll" part="I">di</seg>
+                <seg type="syll" part="M">li</seg>
+                <seg type="syll" part="F">go</seg>
+              </w>
+              <pc resp="#editor">»</pc>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">ver</seg>
+                <seg type="syll" part="F">bum</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">trans</seg>
+                <seg type="syll" part="M">i</seg>
+                <seg type="syll" part="M">ti</seg>
+                <seg type="syll" part="F">vum</seg>
+              </w>
+              <pc resp="#editor">,</pc>
+            </seg>
+          </l>
+          <l n="2">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll">nec</seg>
+              </w>
+              <w>
+                <seg type="syll">est</seg>
+              </w>
+              <app type="text">
+                <lem>
+                  <w>
+                    <seg type="syll">per</seg>
+                  </w>
+                </lem>
+                <note>add. man. r. cod.</note>
+              </app>
+              <w>
+                <seg type="syll">quod</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">trans</seg>
+                <seg type="syll" part="M">e</seg>
+                <seg type="syll" part="F">at</seg>
+              </w>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">ni</seg>
+                <seg type="syll" part="F">si</seg>
+              </w>
+              <w>
+                <seg type="syll">per</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">pas</seg>
+                <seg type="syll" part="M">si</seg>
+                <seg type="syll" part="F">vum</seg>
+              </w>
+              <pc resp="#editor">;</pc>
+            </seg>
+          </l>
+          <l n="3">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">er</seg>
+                <seg type="syll" part="F">go</seg>
+              </w>
+              <w>
+                <seg type="syll">cum</seg>
+              </w>
+              <w>
+                <seg type="syll">nil</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">pa</seg>
+                <seg type="syll" part="M">ti</seg>
+                <seg type="syll" part="F">tur</seg>
+              </w>
+              <pc resp="#editor">,</pc>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll">nil</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">va</seg>
+                <seg type="syll" part="F">let</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">ac</seg>
+                <seg type="syll" part="M">ti</seg>
+                <seg type="syll" part="F">vum</seg>
+              </w>
+              <pc resp="#editor">.</pc>
+            </seg>
+          </l>
+        </lg>
+        <lg type="strophe" n="XVI" met="7pp+6p/7pp+6p/7pp+6p" rhyme="a/a/a">
+          <l n="1">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll">Qui</seg>
+              </w>
+              <w>
+                <seg type="syll">vult</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">sci</seg>
+                <seg type="syll" part="F">re</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">di</seg>
+                <seg type="syll" part="F">em</seg>
+              </w>
+              <w>
+                <seg type="syll">hanc</seg>
+              </w>
+            </seg>
+            <seg type="hemistich">
+              <app type="text">
+                <lem>
+                  <w>
+                    <seg type="syll">hec</seg>
+                  </w>
+                </lem>
+                <note>corr. ex <w>nec</w> cod.</note>
+              </app>
+              <w>
+                <seg type="syll">est</seg>
+              </w>
+              <app type="text">
+                <lem wit="HSB V">
+                  <w>
+                    <seg type="syll" part="I">Ma</seg>
+                    <seg type="syll" part="F">io</seg>
+                  </w>
+                  <w>
+                    <seg type="syll" part="I">de</seg>
+                    <seg type="syll" part="F">na</seg>
+                  </w>
+                </lem>
+                <rdg wit="cod."><w>maior</w><w>dea</w></rdg>
+              </app>
+              <pc resp="#editor">,</pc>
+            </seg>
+          </l>
+          <l n="2">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll">in</seg>
+              </w>
+              <w>
+                <seg type="syll">qua</seg>
+              </w>
+              <app type="text">
+                <lem>
+                  <w>
+                    <seg type="syll" part="I">vir</seg>
+                    <seg type="syll" part="F">go</seg>
+                  </w>
+                </lem>
+                <note>corr. ex <w>virgi</w> man. r. cod.</note>
+              </app>
+              <w>
+                <seg type="syll" part="I">pas</seg>
+                <seg type="syll" part="F">sa</seg>
+              </w>
+              <w>
+                <seg type="syll">est</seg>
+              </w>
+              <pc resp="#editor">:</pc>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll">o</seg>
+              </w>
+              <w>
+                <seg type="syll">quam</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">dul</seg>
+                <seg type="syll" part="F">cis</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">pe</seg>
+                <seg type="syll" part="F">na</seg>
+              </w>
+              <pc resp="#editor">!</pc>
+            </seg>
+          </l>
+          <l n="3">
+            <seg type="hemistich">
+              <w>
+                <seg type="syll">His</seg>
+              </w>
+              <w>
+                <seg type="syll">ad</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">pre</seg>
+                <seg type="syll" part="F">sens</seg>
+              </w>
+              <app type="text">
+                <lem wit="HSB V">
+                  <w>
+                    <seg type="syll" part="I">pul</seg>
+                    <seg type="syll" part="M">ti</seg>
+                    <seg type="syll" part="F">bus</seg>
+                  </w>
+                </lem>
+                <rdg wit="cod."><w>pluribus</w></rdg>
+              </app>
+            </seg>
+            <seg type="hemistich">
+              <w>
+                <seg type="syll" part="I">gau</seg>
+                <seg type="syll" part="M">de</seg>
+                <seg type="syll" part="F">at</seg>
+              </w>
+              <w>
+                <seg type="syll">hec</seg>
+              </w>
+              <w>
+                <seg type="syll" part="I">ce</seg>
+                <seg type="syll" part="F">na</seg>
+              </w>
+              <pc resp="#editor">!</pc>
+            </seg>
+          </l>
+        </lg>
+      </div>
+    </body>
+  </text>
+</TEI>

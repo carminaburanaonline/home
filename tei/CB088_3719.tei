@@ -1,10 +1,10 @@
 <TEI>
-  <teiHeader/>
+  <teiHeader></teiHeader>
   <text>
     <body>
-      <div type="poem" met="3x(7pp+6p)">
-        <lg type="strophe" met="7pp+6p/7pp+6p/7pp+6p" rhyme="a/a/a" xml:id="CB088_3719-lg-1">
-          <l n="1" xml:id="CB088_3719-l-1">
+      <div type="poem" met="I-IV:3x(7pp+6p)">
+        <lg type="strophe" n="I" met="7pp+6p/7pp+6p/7pp+6p" rhyme="a/a/a">
+          <l n="1">
             <seg type="hemistich">
               <w>Iove</w>
               <w>cum</w>
@@ -15,7 +15,7 @@
               <w>tenente</w>
             </seg>
           </l>
-          <l n="2" xml:id="CB088_3719-l-2">
+          <l n="2">
             <seg type="hemistich">
               <w>et</w>
               <w>a</w>
@@ -27,9 +27,9 @@
               <w>expellente</w>
             </seg>
           </l>
-          <l n="3" xml:id="CB088_3719-l-3">
+          <l n="3">
             <seg type="hemistich">
-              <w>Virgo</w>
+              <w>virgo</w>
               <w>nostra</w>
               <w>nascitur</w>
             </seg>
@@ -37,6 +37,169 @@
               <w>Tauro</w>
               <w>tunc</w>
               <w>latente</w>
+              <pc resp="#editor">.</pc>
+            </seg>
+          </l>
+        </lg>
+        <lg type="strophe" n="II" met="7pp+6p/7pp+6p/7pp+6p" rhyme="a/a/a">
+          <l n="1">
+            <seg type="hemistich">
+              <w>Natus</w>
+              <w>ego</w>
+              <w>pariter</w>
+            </seg>
+            <seg type="hemistich">
+              <w>sub</w>
+              <w>eisdem</w>
+              <w>signis</w>
+              <pc resp="#editor">,</pc>
+            </seg>
+          </l>
+          <l n="2">
+            <seg type="hemistich">
+              <w>pari</w>
+              <w>par</w>
+              <w>coniunctus</w>
+              <w>sum</w>
+            </seg>
+            <seg type="hemistich">
+              <w>legibus</w>
+              <w>benignis</w>
+              <pc resp="#editor">.</pc>
+            </seg>
+          </l>
+          <l n="3">
+            <seg type="hemistich">
+              <app type="text">
+                <lem>
+                  <w>paribus</w>
+                  <w>est</w>
+                  <w>signibus</w>
+                  <pc resp="#editor">:</pc>
+                </lem>
+                <rdg wit="cod. HSB T"><w>paribus</w><w>est</w><w>ignibus</w></rdg>
+                <rdg wit="CB V"><w>par</w><w>par</w><w>pari</w><w>ignibus</w></rdg>
+              </app>
+            </seg>
+            <seg type="hemistich">
+              <w>par</w>
+              <w>accensus</w>
+              <w>ignis</w>
+              <pc resp="#editor">.</pc>
+            </seg>
+          </l>
+        </lg>
+        <lg type="strophe" n="III" met="7pp+6p/7pp+6p/7pp+6p" rhyme="a/a/a">
+          <l n="1">
+            <seg type="hemistich">
+              <w>Solus</w>
+              <w>solam</w>
+              <w>diligo</w>
+              <pc resp="#editor">,</pc>
+            </seg>
+            <seg type="hemistich">
+              <app type="text">
+                <lem wit="CB HSB V T">
+                  <w>sic</w>
+                  <w>me</w>
+                </lem>
+                <rdg wit="cod."><w>quia</w></rdg>
+              </app>
+              <w>sola</w>
+              <w>solum</w>
+              <pc resp="#editor">;</pc>
+            </seg>
+          </l>
+          <l n="2">
+            <seg type="hemistich">
+              <w>nec</w>
+              <w>est</w>
+              <w>cui</w>
+              <w>liceat</w>
+            </seg>
+            <seg type="hemistich">
+              <w>immiscere</w>
+              <w>dolum</w>
+              <pc resp="#editor">,</pc>
+            </seg>
+          </l>
+          <l n="3">
+            <seg type="hemistich">
+              <w>non</w>
+              <w>in</w>
+              <w>vanum</w>
+              <w>variant</w>
+            </seg>
+            <seg type="hemistich">
+              <w>signa</w>
+              <w>nostra</w>
+              <w>polum</w>
+              <pc resp="#editor">.</pc>
+            </seg>
+          </l>
+        </lg>
+        <lg type="strophe" n="IV" met="7pp+6p/7pp+6p/7pp+6p" rhyme="a/a/a">
+          <l n="1">
+            <seg type="hemistich">
+              <w>Obicit</w>
+              <pc resp="#editor">:</pc>
+              <pc resp="#editor" pre="true">«</pc>
+              <w>ab</w>
+              <w>alio</w>
+            </seg>
+            <seg type="hemistich">
+              <w>forsitan</w>
+              <w>amatur</w>
+              <pc resp="#editor">»,</pc>
+            </seg>
+          </l>
+          <l n="2">
+            <seg type="hemistich">
+              <app type="text">
+                <lem wit="HSB T">
+                  <w>ut</w>
+                  <w>quod</w>
+                </lem>
+                <rdg wit="cod."><w>sed</w><w>ut</w></rdg>
+                <rdg wit="CB V"><w>et</w><w>que</w></rdg>
+              </app>
+              <pc resp="#editor" pre="true">«</pc>
+              <w>solus</w>
+              <pc resp="#editor">»</pc>
+              <w>dixerim</w>
+            </seg>
+            <seg type="hemistich">
+              <w>ita</w>
+              <w>refellatur</w>
+              <pc resp="#editor">;</pc>
+            </seg>
+          </l>
+          <l n="3">
+            <seg type="hemistich">
+              <app type="text">
+                <lem wit="CB HSB V T">
+                  <w>sed</w>
+                  <w>ut</w>
+                </lem>
+                <rdg wit="cod."><w>quod</w><w>ut</w></rdg>
+              </app>
+              <app type="text">
+                <lem wit="CB HSB V T">
+                  <w>dictum</w>
+                </lem>
+                <rdg wit="cod."><w>dicto</w></rdg>
+              </app>
+              <app type="text">
+                <lem wit="CB V T">
+                  <w>valeat</w>
+                </lem>
+                <rdg wit="cod. HSB"><w>maneat</w></rdg>
+              </app>
+            </seg>
+            <seg type="hemistich">
+              <w>sic</w>
+              <w>determinatur</w>
+              <pc resp="#editor">.</pc>
             </seg>
           </l>
         </lg>
