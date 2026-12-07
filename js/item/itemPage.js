@@ -100,6 +100,7 @@ export async function renderItemPage() {
     document.getElementById("pdf-download-text-container").classList.remove("hidden");
     document.getElementById("download-music-label").classList.remove("hidden");
     document.getElementById("pdf-download-text").addEventListener("click", () => {
+      document.getElementById(`openText-${itemId}`).click();
       exportDivToPdf(document.querySelector(`#mainContainer-${itemId}`), `${itemId}.pdf`);
     });
   } else {

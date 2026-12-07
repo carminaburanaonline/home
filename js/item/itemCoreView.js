@@ -145,8 +145,10 @@ function wireViewSwitch(container, itemId) {
   const openText = container.querySelector(`#openText-${itemId}`);
   const svg = container.querySelector(`#svg-${itemId}`);
   const text = container.querySelector(`#text-${itemId}`);
+  const searchInput = container.querySelector(`#searchInput-${itemId}`)
 
   openSvg?.addEventListener('click', () => {
+    searchInput?.classList.add('hidden');
     svg?.classList.remove('hidden');
     text?.classList.add('hidden');
     openSvg.classList.add('active');
@@ -154,6 +156,7 @@ function wireViewSwitch(container, itemId) {
   });
 
   openText?.addEventListener('click', () => {
+    searchInput?.classList.remove('hidden');
     text?.classList.remove('hidden');
     svg?.classList.add('hidden');
     openText.classList.add('active');
