@@ -23,9 +23,12 @@
         <div id="metadata" style="flex: 2"></div>
         <div id="download" style="flex: 1; padding: 5px;">
           <h4 data-i18n="downloadOptions"></h4>
-          <a id="tei-download"><img class="download-logo" src="img/TEI_Logo.svg" /></a>
-          <a id="html-download"><img class="download-logo" src="img/HTML_Logo.svg" /></a>
-          <a id="pdf-download" style="cursor: pointer;"><img class="download-logo" src="img/PDF_Logo.svg" /></a>
+          <div class="download-container">
+            <div><a id="tei-download"><img class="download-logo" src="img/TEI_Logo.svg" /></a></div>
+            <div><a id="html-download"><img class="download-logo" src="img/HTML_Logo.svg" /></a></div>
+            <div><a id="pdf-download"><img class="download-logo" src="img/PDF_Logo.svg" /></a><p id="download-music-label" class="hidden" data-i18n="music" style="font-size: 0.8rem; margin: -2px 0 0 5px;"></p></div>
+            <div id="pdf-download-text-container" class="hidden"><a id="pdf-download-text"><img class="download-logo" src="img/PDF_Logo.svg" /></a><p id="download-text-label" data-i18n="text" style="font-size: 0.8rem; margin: -2px 0 0 8px;"></p></div>
+          </div>
           <h5 data-i18n="frenchTranslation"></h5>
           <a id="tei-download-french"><img class="download-logo" src="img/TEI_Logo.svg" /></a>
           <a id="html-download-french"><img class="download-logo" src="img/HTML_Logo.svg" /></a>

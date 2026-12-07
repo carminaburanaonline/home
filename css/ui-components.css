@@ -96,7 +96,12 @@ button:focus {
   display: block;
 }
 
+.download-container {
+  display: flex;
+}
+
 img.download-logo {
+  cursor: pointer;
   height: 40px;
   width: 40px;
 }
