@@ -31,7 +31,6 @@ export function applyTranslations() {
 
   // Hide elements in other languages
   document.querySelectorAll('[data-lang]').forEach(el => {
-    console.log(el);
     if (el.dataset.lang != currentLang) {
       el.classList.add('hidden');
     }

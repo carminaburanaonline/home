@@ -8,8 +8,7 @@ import { initResizer } from '../ui/resizer.js';
 import { initMirador } from './initMirador.js';
 import { XSLtransform } from '../xml/xslRenderer.js';
 import { normalizeVerseNumbers } from '../editorial/verseNumbers.js';
-import { exportSvgToPdf } from './svgPdf.js';
-import { exportDivToPdf } from './exportDivToPdf.js';
+import { exportDivToPdf, exportSvgToPdf } from './pdfExports.js';
 import { indentVersesFromDataIndent } from '../editorial/indentVerses.js'
 
 export async function renderItemPage() {
