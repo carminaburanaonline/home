@@ -118,6 +118,17 @@ main {
   border-bottom: 1px solid #ddd;
 }
 
+.construction-banner {
+  background-color: #ffb101;
+  color: #111111;
+  text-align: center;
+  /*padding: 10px 16px;*/
+  font-size: 16px;
+  font-weight: 600;
+  width: 100%;
+  box-sizing: border-box;
+}
+
 .header-logos {
   height: 70px;
   display: flex;
