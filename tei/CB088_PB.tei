@@ -1,158 +1,159 @@
 <TEI>
-  <teiHeader></teiHeader>
+  <teiHeader/>
   <text>
     <body>
       <div type="poem">
-        <lg type="strophe" n="I">
-          <l n="1">
-            <seg type="hemistich">Je joue avec Cécile,</seg>
+        <lg type="strophe" n="I" xml:id="CB088_PB-lg-1">
+          <l n="1" xml:id="CB088_PB-l-1">
+            <seg type="hemistich">Je joue avec C&#233;cile,</seg>
             <seg type="hemistich">mais ne craignez rien :</seg>
           </l>
-          <l n="2">
-            <seg type="hemistich">je suis de son âge fragile</seg>
+          <l n="2" xml:id="CB088_PB-l-2">
+            <seg type="hemistich">je suis de son &#226;ge fragile</seg>
             <seg type="hemistich">comme le gardien, </seg>
           </l>
-          <l n="3">
-            <seg type="hemistich">pour que ne flétrissent les lys</seg>
-            <seg type="hemistich">de sa chasteté. </seg>
+          <l n="3" xml:id="CB088_PB-l-3">
+            <seg type="hemistich">pour que ne fl&#233;trissent les lys</seg>
+            <seg type="hemistich">de sa chastet&#233;. </seg>
           </l>
         </lg>
-        <lg type="strophe" n="II">
-          <l n="1">
+        <lg type="strophe" n="II" xml:id="CB088_PB-lg-2">
+          <l n="1" xml:id="CB088_PB-l-4">
             <seg type="hemistich">Je veux seulement jouer,</seg>
-            <seg type="hemistich">c’est-à-dire regarder,</seg>
+            <seg type="hemistich">c&#8217;est-&#224;-dire regarder,</seg>
           </l>
-          <l n="2">
-            <seg type="hemistich">parler de près, caresser,</seg>
+          <l n="2" xml:id="CB088_PB-l-5">
+            <seg type="hemistich">parler de pr&#232;s, caresser,</seg>
             <seg type="hemistich">enfin embrasser ;</seg>
           </l>
-          <l n="3">
-            <seg type="hemistich">la suite, passer à l’action,</seg>
-            <seg type="hemistich">chassez ce soupçon !</seg>
+          <l n="3" xml:id="CB088_PB-l-6">
+            <seg type="hemistich">la suite, passer &#224; l&#8217;action,</seg>
+            <seg type="hemistich">chassez ce soup&#231;on !</seg>
           </l>
         </lg>
-        <lg type="strophe" n="III">
-          <l n="1">
-            <seg type="hemistich">Cueillir une fleur n’est pas,</seg>
-            <seg type="hemistich">n’est pas chose sûre.</seg>
+        <lg type="strophe" n="III" xml:id="CB088_PB-lg-3">
+          <l n="1" xml:id="CB088_PB-l-7">
+            <seg type="hemistich">Cueillir une fleur n&#8217;est pas,</seg>
+            <seg type="hemistich">n&#8217;est pas chose s&#251;re.</seg>
           </l>
-          <l n="2">
+          <l n="2" xml:id="CB088_PB-l-8">
             <seg type="hemistich">Laissons pousser le raisin</seg>
-            <seg type="hemistich">en attendant qu’il soit mûr.</seg>
+            <seg type="hemistich">en attendant qu&#8217;il soit m&#251;r.</seg>
           </l>
-          <l n="3">
-            <seg type="hemistich">L’espoir me fait demeurer</seg>
+          <l n="3" xml:id="CB088_PB-l-9">
+            <seg type="hemistich">L&#8217;espoir me fait demeurer</seg>
             <seg type="hemistich">dans la joie du fruit futur.</seg>
           </l>
         </lg>
-        <lg type="strophe" n="IV">
-          <l n="1">
-            <seg type="hemistich">À l’extrême il est plaisant,</seg>
+        <lg type="strophe" n="IV" xml:id="CB088_PB-lg-4">
+          <l n="1" xml:id="CB088_PB-l-10">
+            <seg type="hemistich">&#192; l&#8217;extr&#234;me il est plaisant,</seg>
             <seg type="hemistich">le jeu de cette fillette,</seg>
           </l>
-          <l n="2">
+          <l n="2" xml:id="CB088_PB-l-11">
             <seg type="hemistich">et ses tendres sentiments</seg>
-            <seg type="hemistich">sont dépourvus de fiel,</seg>
+            <seg type="hemistich">sont d&#233;pourvus de fiel,</seg>
           </l>
-          <l n="3">
-            <seg type="hemistich">les baisers qu’elle dispense</seg>
+          <l n="3" xml:id="CB088_PB-l-12">
+            <seg type="hemistich">les baisers qu&#8217;elle dispense</seg>
             <seg type="hemistich">sont doux plus que du miel.</seg>
           </l>
-          <l n="4"> </l>
-          <l n="5">
-            <seg type="hemistich">L’amour mène les êtres tendres</seg>
-            <seg type="hemistich">d’un lien pas trop serré,</seg>
+        </lg>
+        <lg type="strophe" n="V" xml:id="CB088_PB-lg-5">
+          <l n="1" xml:id="CB088_PB-l-13">
+            <seg type="hemistich">L&#8217;amour m&#232;ne les &#234;tres tendres</seg>
+            <seg type="hemistich">d&#8217;un lien pas trop serr&#233;,</seg>
           </l>
-          <l n="6">
+          <l n="2" xml:id="CB088_PB-l-14">
             <seg type="hemistich">mais brise les fiers et sauvages</seg>
             <seg type="hemistich">en les pliant durement ;</seg>
           </l>
-          <l n="7">
+          <l n="3" xml:id="CB088_PB-l-15">
             <seg type="hemistich">Licorne se laisse prendre</seg>
-            <seg type="hemistich">dans le giron d’une vierge.</seg>
+            <seg type="hemistich">dans le giron d&#8217;une vierge.</seg>
           </l>
         </lg>
-        <lg type="strophe" n="V">
-          <l n="1">
-            <seg type="hemistich">L’Amour possède les dieux :</seg>
+        <lg type="strophe" n="VI" xml:id="CB088_PB-lg-6">
+          <l n="1" xml:id="CB088_PB-l-16">
+            <seg type="hemistich">L&#8217;Amour poss&#232;de les dieux :</seg>
             <seg type="hemistich">Junon aime Jupiter,</seg>
           </l>
-          <l n="2">
+          <l n="2" xml:id="CB088_PB-l-17">
             <seg type="hemistich">narguant les ouragans,</seg>
-            <seg type="hemistich">il commande à Neptune,</seg>
+            <seg type="hemistich">il commande &#224; Neptune,</seg>
           </l>
-          <l n="3">
+          <l n="3" xml:id="CB088_PB-l-18">
             <seg type="hemistich">Pluton qui tient les enfers</seg>
-            <seg type="hemistich">ne s’adoucit que par lui	.</seg>
+            <seg type="hemistich">ne s&#8217;adoucit que par lui	.</seg>
           </l>
         </lg>
-        <lg type="strophe" n="VI">
-          <l n="1">
+        <lg type="strophe" n="VII" xml:id="CB088_PB-lg-7">
+          <l n="1" xml:id="CB088_PB-l-19">
             <seg type="hemistich">Je me plais avec les vierges,</seg>
-            <seg type="hemistich">j’ai horreur des dessalées,</seg>
+            <seg type="hemistich">j&#8217;ai horreur des dessal&#233;es,</seg>
           </l>
-          <l n="2">
-            <seg type="hemistich">autant que les prostituées,</seg>
-            <seg type="hemistich">je hais les femmes mariées ;</seg>
+          <l n="2" xml:id="CB088_PB-l-20">
+            <seg type="hemistich">autant que les prostitu&#233;es,</seg>
+            <seg type="hemistich">je hais les femmes mari&#233;es ;</seg>
           </l>
-          <l n="3">
+          <l n="3" xml:id="CB088_PB-l-21">
             <seg type="hemistich">car en pareilles amours</seg>
-            <seg type="hemistich">la volupté est honteuse.</seg>
+            <seg type="hemistich">la volupt&#233; est honteuse.</seg>
           </l>
         </lg>
-        <lg type="strophe" n="VII">
-          <l n="1">
-            <seg type="hemistich">Qu’autrui fasse comme il veut,</seg>
+        <lg type="strophe" n="VIII" xml:id="CB088_PB-lg-8">
+          <l n="1" xml:id="CB088_PB-l-22">
+            <seg type="hemistich">Qu&#8217;autrui fasse comme il veut,</seg>
             <seg type="hemistich">menons donc notre affaire </seg>
           </l>
-          <l n="2">
+          <l n="2" xml:id="CB088_PB-l-23">
             <seg type="hemistich">en en faisant un jeu</seg>
-            <seg type="hemistich">tel qu’il convient qu’il soit : </seg>
+            <seg type="hemistich">tel qu&#8217;il convient qu&#8217;il soit : </seg>
           </l>
-          <l n="3">
+          <l n="3" xml:id="CB088_PB-l-24">
             <seg type="hemistich">Nous sommes tendres tous deux,</seg>
             <seg type="hemistich">que tendre soit notre jeu.</seg>
           </l>
         </lg>
-        <lg type="strophe" n="VIII">
-          <l n="1">Jupiter avec Mercure occupait les Gémeaux</l>
-          <l n="2">et Vénus poussait Mars hors de la Balance</l>
-          <l n="3">le Taureau disparaissant, quand Cécile naquit.</l>
+        <lg type="strophe" n="IX" xml:id="CB088_PB-lg-9">
+          <l n="1" xml:id="CB088_PB-l-25">Jupiter avec Mercure occupait les G&#233;meaux</l>
+          <l n="2" xml:id="CB088_PB-l-26">et V&#233;nus poussait Mars hors de la Balance</l>
+          <l n="3" xml:id="CB088_PB-l-27">le Taureau disparaissant, quand C&#233;cile naquit.</l>
         </lg>
-        <lg type="strophe" n="IX">
-          <l n="1">Étant né également, moi, sous ces mêmes signes, </l>
-          <l n="2">je lui suis lié à égalité par des lois bien douces,</l>
-          <l n="3">pour des signes pareils s’allume flamme égale.</l>
+        <lg type="strophe" n="X" xml:id="CB088_PB-lg-10">
+          <l n="1" xml:id="CB088_PB-l-28">&#201;tant n&#233; &#233;galement, moi, sous ces m&#234;mes signes, </l>
+          <l n="2" xml:id="CB088_PB-l-29">je lui suis li&#233; &#224; &#233;galit&#233; par des lois bien douces,</l>
+          <l n="3" xml:id="CB088_PB-l-30">pour des signes pareils s&#8217;allume flamme &#233;gale.</l>
         </lg>
-        <lg type="strophe" n="X">
-          <l n="1">Si Zeuxis avait pu contempler celle-ci,</l>
-          <l n="2">lorsqu’il voulait représenter la fille de Tyndare,</l>
-          <l n="3">ses cinq modèles l’auraient cédé à ce parfait modèle-ci.</l>
+        <lg type="strophe" n="XI" xml:id="CB088_PB-lg-11">
+          <l n="1" xml:id="CB088_PB-l-31">Si Zeuxis avait pu contempler celle-ci,</l>
+          <l n="2" xml:id="CB088_PB-l-32">lorsqu&#8217;il voulait repr&#233;senter la fille de Tyndare,</l>
+          <l n="3" xml:id="CB088_PB-l-33">ses cinq mod&#232;les l&#8217;auraient c&#233;d&#233; &#224; ce parfait mod&#232;le-ci.</l>
         </lg>
-        <lg type="strophe" n="XI">
-          <l n="1">Si Mercure avait vu l’amie qui me comble,</l>
-          <l n="2">jamais Philologie ne serait montée dans son char,</l>
-          <l n="3">il eût laissé l’ancienne épouse pour rechercher celle-ci.</l>
+        <lg type="strophe" n="XII" xml:id="CB088_PB-lg-12">
+          <l n="1" xml:id="CB088_PB-l-34">Si Mercure avait vu l&#8217;amie qui me comble,</l>
+          <l n="2" xml:id="CB088_PB-l-35">jamais Philologie ne serait mont&#233;e dans son char,</l>
+          <l n="3" xml:id="CB088_PB-l-36">il e&#251;t laiss&#233; l&#8217;ancienne &#233;pouse pour rechercher celle-ci.</l>
         </lg>
-        <lg type="strophe" n="XII">
-          <l n="1">Seul je l’aime elle seule, comme elle seule m’aime seul ;</l>
-          <l n="2">personne n’a le droit d’y glisser quelque embûche,</l>
-          <l n="3">ce n’est pas pour rien que nos signes sont écrits au ciel.</l>
+        <lg type="strophe" n="XIII" xml:id="CB088_PB-lg-13">
+          <l n="1" xml:id="CB088_PB-l-37">Seul je l&#8217;aime elle seule, comme elle seule m&#8217;aime seul ;</l>
+          <l n="2" xml:id="CB088_PB-l-38">personne n&#8217;a le droit d&#8217;y glisser quelque emb&#251;che,</l>
+          <l n="3" xml:id="CB088_PB-l-39">ce n&#8217;est pas pour rien que nos signes sont &#233;crits au ciel.</l>
         </lg>
-        <lg type="strophe" n="XIII">
-          <l n="1">On objecte : « Peut-être un autre l’aime »,</l>
-          <l n="2">et cela démentit que j’aie dit « moi seul ».</l>
-          <l n="3">Mais que mon dit soit valide est bientôt démontré :</l>
+        <lg type="strophe" n="XIV" xml:id="CB088_PB-lg-14">
+          <l n="1" xml:id="CB088_PB-l-40">On objecte : &#171; Peut-&#234;tre un autre l&#8217;aime &#187;,</l>
+          <l n="2" xml:id="CB088_PB-l-41">et cela d&#233;mentit que j&#8217;aie dit &#171; moi seul &#187;.</l>
+          <l n="3" xml:id="CB088_PB-l-42">Mais que mon dit soit valide est bient&#244;t d&#233;montr&#233; :</l>
         </lg>
-        <lg type="strophe" n="XIV">
-          <l n="1">Ce verbe « j’aime » est verbe transitif,</l>
-          <l n="2">et pour transitiver, il faut qu’il ait pour objet un passif,</l>
-          <l n="3">car si rien ne subit, l’actif est sans valeur.</l>
+        <lg type="strophe" n="XV" xml:id="CB088_PB-lg-15">
+          <l n="1" xml:id="CB088_PB-l-43">Ce verbe &#171; j&#8217;aime &#187; est verbe transitif,</l>
+          <l n="2" xml:id="CB088_PB-l-44">et pour transitiver, il faut qu&#8217;il ait pour objet un passif,</l>
+          <l n="3" xml:id="CB088_PB-l-45">car si rien ne subit, l&#8217;actif est sans valeur.</l>
         </lg>
-        <lg type="strophe" n="XV">
-          <l n="1">Qui veut savoir le jour, c’est le dix du mois de mai</l>
-          <l n="2">que ma vierge a subi l’action : o douce passion !</l>
-          <l n="3">Qu’à présent ce banquet jouisse de ces tambouilles !</l>
+        <lg type="strophe" n="XVI" xml:id="CB088_PB-lg-16">
+          <l n="1" xml:id="CB088_PB-l-46">Qui veut savoir le jour, c&#8217;est le dix du mois de mai</l>
+          <l n="2" xml:id="CB088_PB-l-47">que ma vierge a subi l&#8217;action : o douce passion !</l>
+          <l n="3" xml:id="CB088_PB-l-48">Qu&#8217;&#224; pr&#233;sent ce banquet jouisse de ces tambouilles !</l>
         </lg>
       </div>
     </body>

@@ -1,27 +1,27 @@
 <TEI>
-  <teiHeader></teiHeader>
+  <teiHeader/>
   <text>
     <body>
       <div type="poem">
-        <lg type="strophe" n="I">
-          <l n="1">Jupiter avec Mercure occupait les Gémeaux</l>
-          <l n="2">et Vénus poussait Mars hors de la Balance</l>
-          <l n="3">le Taureau disparaissant, quand Cécile naquit.</l>
+        <lg type="strophe" n="I" xml:id="CB088_3719_PB-lg-1">
+          <l n="1" xml:id="CB088_3719_PB-l-1">Jupiter avec Mercure occupait les G&#233;meaux</l>
+          <l n="2" xml:id="CB088_3719_PB-l-2">et V&#233;nus poussait Mars hors de la Balance</l>
+          <l n="3" xml:id="CB088_3719_PB-l-3">le Taureau disparaissant, quand C&#233;cile naquit.</l>
         </lg>
-        <lg type="strophe" n="II">
-          <l n="1">Étant né également, moi, sous ces mêmes signes,</l>
-          <l n="2">je lui suis lié à égalité par des lois bien douces,</l>
-          <l n="3">pour des signes pareils, égal embrasement.</l>
+        <lg type="strophe" n="II" xml:id="CB088_3719_PB-lg-2">
+          <l n="1" xml:id="CB088_3719_PB-l-4">&#201;tant n&#233; &#233;galement, moi, sous ces m&#234;mes signes,</l>
+          <l n="2" xml:id="CB088_3719_PB-l-5">je lui suis li&#233; &#224; &#233;galit&#233; par des lois bien douces,</l>
+          <l n="3" xml:id="CB088_3719_PB-l-6">pour des signes pareils, &#233;gal embrasement.</l>
         </lg>
-        <lg type="strophe" n="III">
-          <l n="1">Seul je l’aime elle seule, comme elle seule m’aime seul ;</l>
-          <l n="2">personne n’a le droit d’y glisser quelque embûche,</l>
-          <l n="3">ce n’est pas pour rien que nos signes sont écrits au ciel.</l>
+        <lg type="strophe" n="III" xml:id="CB088_3719_PB-lg-3">
+          <l n="1" xml:id="CB088_3719_PB-l-7">Seul je l&#8217;aime elle seule, comme elle seule m&#8217;aime seul ;</l>
+          <l n="2" xml:id="CB088_3719_PB-l-8">personne n&#8217;a le droit d&#8217;y glisser quelque emb&#251;che,</l>
+          <l n="3" xml:id="CB088_3719_PB-l-9">ce n&#8217;est pas pour rien que nos signes sont &#233;crits au ciel.</l>
         </lg>
-        <lg type="strophe" n="IV">
-          <l n="1">On objecte : « Peut-être un autre l’aime »,</l>
-          <l n="2">et cela démentit que j’aie dit « moi seul ».</l>
-          <l n="3">Mais que mon dit soit valide est ainsi démontré.</l>
+        <lg type="strophe" n="IV" xml:id="CB088_3719_PB-lg-4">
+          <l n="1" xml:id="CB088_3719_PB-l-10">On objecte : &#171; Peut-&#234;tre un autre l&#8217;aime &#187;,</l>
+          <l n="2" xml:id="CB088_3719_PB-l-11">et cela d&#233;mentit que j&#8217;aie dit &#171; moi seul &#187;.</l>
+          <l n="3" xml:id="CB088_3719_PB-l-12">Mais que mon dit soit valide est ainsi d&#233;montr&#233;.</l>
         </lg>
       </div>
     </body>

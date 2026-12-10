@@ -1471,7 +1471,7 @@
     "segments": [
       {
         "xml_id": "CB047_w1-lg-1",
-        "text": "crucifigat omnes domini crux altera perditur sepulchrum gens evertit extera violente plena gente sola sedet civitas agni fedus rapit hedus plorat dotas perditas sponsa syon immolatur ananias incurvatur cornu david flagellatur mundus ab iniustis abdicatur per quem iuste iudicatur mundus",
+        "text": "crucifigat omnes domini crux altera arbor salutifera perditur sepulchrum gens evertit extera violente plena gente sola sedet civitas agni fedus rapit hedus plorat dotas perditas sponsa syon immolatur ananias incurvatur cornu david flagellatur mundus ab iniustis abdicatur per quem iuste iudicatur mundus",
         "metre": "6p+7pp 6p+7pp 4p+4p 7pp 4p+4p 7pp 8p 8p 8p+2p 8p 8p+2p"
       }
     ]
@@ -1506,7 +1506,7 @@
   },
   {
     "abstract_item": "CB047",
-    "source": 34,
+    "source": 356,
     "title": "Crucifigat omnes",
     "foliation": "97r-97v",
     "id": "CB047_bulh",
@@ -1713,7 +1713,7 @@
       {
         "xml_id": "CB063_gb-lg-2",
         "text": "amor fame meritum deflorat amans tempus perditum non plorat sed temere diffluere sub venere laborat",
-        "metre": "7pp 3p 7pp 3p 4pp 4pp 4pp 3p"
+        "metre": "7pp 3p 7pp 3p 4pp+4pp 4pp+3p"
       },
       {
         "xml_id": "CB063_gb-lg-3",
@@ -1747,7 +1747,7 @@
       },
       {
         "xml_id": "CB063_gb-lg-9",
-        "text": "tantis floruerat laborum titulis quem blandis carcerat puella vinculis et dum lambit osculis nectar huic labellulis venereum propinat vir solutus otiis et gaudiis laborum memoriam et gloriam inclinat",
+        "text": "tantis floruerat laborum titulis quem blandis carcerat puella vinculis et dum lambit osculis nectar huic labellulis venereum propinat vir solutus otiis venereis laborum memoriam et gloriam inclinat",
         "metre": "6pp 6pp 6pp 6pp 7pp 7pp 7p 7pp 4pp 7pp 4pp+3p"
       },
       {
@@ -1782,7 +1782,7 @@
       {
         "xml_id": "CB063_plut-lg-2",
         "text": "amor fame meritum deflorat amans tempus perditum non plorat sed temere diffluere sub venere laborat",
-        "metre": "7pp 3p 7pp 3p 4pp 4pp 4pp 3p"
+        "metre": "7pp 3p 7pp 3p 4pp+4pp 4pp+3p"
       },
       {
         "xml_id": "CB063_plut-lg-3",
@@ -1850,21 +1850,16 @@
       },
       {
         "xml_id": "CB067_plut-lg-2",
-        "text": "que causas machine mundane suscitans de nostra virgine iam dudum cogitans plus hanc excoluit plus prebuit decoris dans privilegium et pretium laboris",
-        "metre": "6pp 6pp 6pp 6pp 6pp 4pp+3p 6pp 4pp+3p"
-      },
-      {
-        "xml_id": "CB067_plut-lg-3",
         "text": "in hac pre ceteris totius operis nature lucet opera tot munera nulli favoris contulit sed extulit hanc ultra cetera",
         "metre": "6pp 6pp 8pp 4pp 8pp 4pp 6pp"
       },
       {
-        "xml_id": "CB067_plut-lg-4",
+        "xml_id": "CB067_plut-lg-3",
         "text": "nature studio longe venustata contendit lilio rugis non crispata frons nivea simplices siderea luce micant ocelli",
         "metre": "6pp 6p 6pp 6p 4pp 7pp 7p"
       },
       {
-        "xml_id": "CB067_plut-lg-5",
+        "xml_id": "CB067_plut-lg-4",
         "text": "ab utriusque luminis confinio moderati libraminis iudicio naris eminentia producitur venuste quadam temperantia nec nimis erigitur nec premitur iniuste",
         "metre": "8pp 4pp 8pp 4pp 7pp 7p 7pp 7pp 4pp+3p"
       }
@@ -2147,6 +2142,95 @@
   },
   {
     "abstract_item": "CB088",
+    "source": 106,
+    "title": "Ludo cum Cecilia",
+    "foliation": "37r-38r",
+    "id": "CB088",
+    "segments": [
+      {
+        "xml_id": "CB088-lg-1",
+        "text": "ludo cum cecilia nichil timeatis sum quasi custodia fragilis etatis ne marcescant lilia sue castitatis",
+        "metre": "7pp+6p 7pp+6p 7pp+6p"
+      },
+      {
+        "xml_id": "CB088-lg-2",
+        "text": "tantum volo ludere id est contemplari presens loqui tangere tandem osculari quintum quod est agere noli suspicari",
+        "metre": "7pp+6p 7pp+6p 7pp+6p"
+      },
+      {
+        "xml_id": "CB088-lg-3",
+        "text": "non est florem tangere non est res secura uvam sino crescere donec sit matura spes me facit vivere letum re ventura",
+        "metre": "7pp+6p 7pp+6p 7pp+6p"
+      },
+      {
+        "xml_id": "CB088-lg-4",
+        "text": "gratus super omnia ludus est puelle et eius precordia omni carent felle sunt que prestant basia dulciora melle",
+        "metre": "7pp+6p 7pp+6p 7pp+6p"
+      },
+      {
+        "xml_id": "CB088-lg-5",
+        "text": "amor trahit teneros molliori nexu rigidos et asperos duro frangit flexu capitur rinoscerus virginis amplexu",
+        "metre": "7pp+6p 7pp+6p 7pp+6p"
+      },
+      {
+        "xml_id": "CB088-lg-6",
+        "text": "amor habet superos iovem amat iuno motus prebens efferos imperat neptuno pluto premens inferos mitis est hoc uno",
+        "metre": "7pp+6p 7pp+6p 7pp+6p"
+      },
+      {
+        "xml_id": "CB088-lg-7",
+        "text": "ludo cum virginibus horreo corruptas et cum meretricibus simul odi nuptas nam in istis talibus turpis est voluptas",
+        "metre": "7pp+6p 7pp+6p 7pp+6p"
+      },
+      {
+        "xml_id": "CB088-lg-8",
+        "text": "quicquid agant alii ergo nos agamus et quem decet fieri ludum faciamus ambo sumus teneri tenere ludamus",
+        "metre": "7pp+6p 7pp+6p 7pp+6p"
+      },
+      {
+        "xml_id": "CB088-lg-9",
+        "text": "iove cum mercurio geminos tenente et a libra venere martem expellente nata est cecilia thauro iam latente",
+        "metre": "7pp+6p 7pp+6p 7pp+6p"
+      },
+      {
+        "xml_id": "CB088-lg-10",
+        "text": "natus ego pariter sub eisdem signis par pari coniunctus sum legibus benignis paribus est signibus par accendit ignis",
+        "metre": "7pp+6p 7pp+6p 7pp+6p"
+      },
+      {
+        "xml_id": "CB088-lg-11",
+        "text": "si valeret zeuxis istam contemplari pictura tyndaridem volens imitari satis quinque cederent huic exemplari",
+        "metre": "7pp+6p 7pp+6p 7pp+6p"
+      },
+      {
+        "xml_id": "CB088-lg-12",
+        "text": "mercurius si cerneret qua beor amicam non dotata fronesi scanderet lecticam illam querens coniungem linqueret antiquam",
+        "metre": "7pp+6p 7pp+6p 7pp+6p"
+      },
+      {
+        "xml_id": "CB088-lg-13",
+        "text": "solus solam diligo sic me sola solum non est cui liceat inmiscere dolum non in vanum variant nostra signa polum",
+        "metre": "7pp+6p 7pp+6p 7pp+6p"
+      },
+      {
+        "xml_id": "CB088-lg-14",
+        "text": "obicit ab alio forsitan amatur ut quod solus dixerim ita refellatur sed ut dictum valeat mox determinatur",
+        "metre": "7pp+6p 7pp+6p 7pp+6p"
+      },
+      {
+        "xml_id": "CB088-lg-15",
+        "text": "est hoc verbum diligo verbum transitivum nec est per quod transeat nisi per passivum ergo cum nil patitur nil valet activum",
+        "metre": "7pp+6p 7pp+6p 7pp+6p"
+      },
+      {
+        "xml_id": "CB088-lg-16",
+        "text": "qui vult scire diem hanc hec est maio dena in qua virgo passa est o quam dulcis pena his ad presens pultibus gaudeat hec cena",
+        "metre": "7pp+6p 7pp+6p 7pp+6p"
+      }
+    ]
+  },
+  {
+    "abstract_item": "CB088",
     "source": 56,
     "title": "Iove cum Mercurio",
     "foliation": "28v",
@@ -2155,6 +2239,21 @@
       {
         "xml_id": "CB088_3719-lg-1",
         "text": "iove cum mercurio geminos tenente et a libra venere martem expellente virgo nostra nascitur tauro tunc latente",
+        "metre": "7pp+6p 7pp+6p 7pp+6p"
+      },
+      {
+        "xml_id": "CB088_3719-lg-2",
+        "text": "natus ego pariter sub eisdem signis pari par coniunctus sum legibus benignis paribus est signibus par accensus ignis",
+        "metre": "7pp+6p 7pp+6p 7pp+6p"
+      },
+      {
+        "xml_id": "CB088_3719-lg-3",
+        "text": "solus solam diligo sic me sola solum nec est cui liceat immiscere dolum non in vanum variant signa nostra polum",
+        "metre": "7pp+6p 7pp+6p 7pp+6p"
+      },
+      {
+        "xml_id": "CB088_3719-lg-4",
+        "text": "obicit ab alio forsitan amatur ut quod solus dixerim ita refellatur sed ut dictum valeat sic determinatur",
         "metre": "7pp+6p 7pp+6p 7pp+6p"
       }
     ]
@@ -3265,7 +3364,7 @@
       {
         "xml_id": "CB150-lg-4",
         "text": "ich pin cheiser ane chrone unde ane lant daz męine ich an dem muͦt ern gestuͦnt mir nie so schone wol ir lîbe diu mir sanfte tuͦt daz machet mir ein vrowe guͦt ih wil ir dienen iemmer mer ih engesah nie wip so wol gemuͦt",
-        "metre": "4- ..5 4- 5 .4 .4 ...4"
+        "metre": "4- ..5 4- 5 .4 .4 .5"
       }
     ]
   },
@@ -3659,7 +3758,7 @@
       {
         "xml_id": "CB166-lg-5",
         "text": "solde aver ich mit sorgen iemmer leben swenne ander luͤte weren fro guͦten trost wil ih mir selbeme geben unde min gemuͦte tragen hô also von rehte ęin selich man si sagent mir alle truͦren ste mir jęmerlichen an",
-        "metre": ".5 .4 5 .4 .3 .2-+5"
+        "metre": ".5 .4 5 .4 .4 .2-+5"
       }
     ]
   },
