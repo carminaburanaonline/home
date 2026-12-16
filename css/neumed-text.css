@@ -23,6 +23,11 @@
   break-inside: avoid;
 }
 
+.paragraph > .word {
+  vertical-align: bottom;
+}
+
+
 .strophe, .refrain { margin-bottom: 24px; }
 
 .lg-heading {
