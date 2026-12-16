@@ -527,7 +527,7 @@
                   </seg>
                 </w>
               </lem>
-              <rdg wit="cod. CB1 E HSB V"><w>virgines</w></rdg>
+              <rdg wit="cod. CB1 Es HSB V"><w>virgines</w></rdg>
             </app>
             <w>
               <seg type="syll">dant<notatedMusic>
@@ -536,7 +536,7 @@
               </seg>
             </w>
             <app type="text">
-              <lem wit="cod. CB1 E V D T">
+              <lem wit="cod. CB1 Es V D T">
                 <w>
                   <app type="neume">
                     <lem>
@@ -567,7 +567,7 @@
           </l>
           <l n="3" xml:id="CB159-l-13">
             <app type="text">
-              <lem wit="E D HSB T">
+              <lem wit="Es D HSB T">
                 <w>
                   <seg type="syll" part="I">sum<notatedMusic>
                     <neume fontname="buranus" glyph.num="31" label="ep"/>

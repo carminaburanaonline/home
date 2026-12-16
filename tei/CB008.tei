@@ -636,8 +636,8 @@
                   <seg type="syll" part="F">sus</seg>
                 </w>
               </lem>
-              <rdg wit="cod. Ca CM Wr V"><w>rerum</w><w>mersus</w></rdg>
-              <rdg wit="E1 P To"><w>rerum</w><w>versus</w></rdg>
+              <rdg wit="cod. Ca Cm Wr V"><w>rerum</w><w>mersus</w></rdg>
+              <rdg wit="Ev1 P To"><w>rerum</w><w>versus</w></rdg>
             </app>
             <w>
               <seg type="syll">in</seg>
@@ -733,7 +733,7 @@
           </l>
           <l n="2" xml:id="CB008-l-42">
             <app type="text">
-              <lem wit="A Ca CM E1 O To Wr Z HSB V Tc T">
+              <lem wit="Ar Ca Cm Ev1 O To Wr Zw HSB V Tc T">
                 <w>
                   <seg type="syll" part="I">ti</seg>
                   <seg type="syll" part="F">ment</seg>
@@ -742,7 +742,7 @@
               <rdg wit="cod."><w>timet</w></rdg>
             </app>
             <app type="text">
-              <lem wit="A Ca CM E1 O To Wr Z HSB Tc">
+              <lem wit="Ar Ca Cm Ev1 O To Wr Zw HSB Tc">
                 <w>
                   <seg type="syll" part="I">an</seg>
                   <seg type="syll" part="F">nos</seg>
@@ -760,7 +760,7 @@
           </l>
           <l n="3" xml:id="CB008-l-43">
             <app type="text">
-              <lem wit="Z">
+              <lem wit="Zw">
                 <w>
                   <seg type="syll">nec</seg>
                 </w>
@@ -772,7 +772,7 @@
                   <seg type="syll" part="F">ma</seg>
                 </w>
               </lem>
-              <rdg wit="cod. Ca CM E1 O To Wr HSB V Tc T"><w>ne</w><w>fortuna</w></rdg>
+              <rdg wit="cod. Ca Cm Ev1 O To Wr HSB V Tc T"><w>ne</w><w>fortuna</w></rdg>
             </app>
             <w>
               <seg type="syll" part="I">de</seg>
@@ -788,14 +788,14 @@
               <seg type="syll" part="F">sit</seg>
             </w>
             <app type="text">
-              <lem wit="A Ca CM O To Wr Z HSB V Tc T">
+              <lem wit="Ar Ca Cm O To Wr Zw HSB V Tc T">
                 <w>
                   <seg type="syll" part="I">e</seg>
                   <seg type="syll" part="F">is</seg>
                 </w>
               </lem>
               <rdg wit="cod."><w>ei</w></rdg>
-              <rdg wit="E1"><w>illis</w></rdg>
+              <rdg wit="Ev1"><w>illis</w></rdg>
             </app>
             <w>
               <seg type="syll" part="I">splen</seg>
@@ -816,7 +816,7 @@
               <seg type="syll">dum</seg>
             </w>
             <app type="text">
-              <lem wit="A Ca CM E1O Wr Z HSB V Tc T">
+              <lem wit="Ar Ca Cm Ev1 O Wr Zw HSB V Tc T">
                 <w>
                   <seg type="syll" part="I">que</seg>
                   <seg type="syll" part="F">runt</seg>
@@ -835,14 +835,14 @@
           </l>
           <l n="6" xml:id="CB008-l-46">
             <app type="text">
-              <lem wit="A Ca E1 O To Z HSB V Tc T">
+              <lem wit="Ar Ca Ev1 O To Zw HSB V Tc T">
                 <w>
                   <seg type="syll" part="I">ver</seg>
                   <seg type="syll" part="F">gunt</seg>
                 </w>
               </lem>
               <rdg wit="cod."><w>vergit</w></rdg>
-              <rdg wit="CM"><w>ruunt</w></rdg>
+              <rdg wit="Cm"><w>ruunt</w></rdg>
               <rdg wit="Wr"><w>vertunt</w></rdg>
             </app>
             <w>
@@ -874,7 +874,7 @@
           </l>
           <l n="8" xml:id="CB008-l-48">
             <app type="text">
-              <lem wit="Ca CM E1 To HSB Tc T">
+              <lem wit="Ca Cm Ev1 To HSB Tc T">
                 <w>
                   <seg type="syll" part="I">spe</seg>
                   <seg type="syll" part="M">ci</seg>
@@ -882,7 +882,7 @@
                 </w>
               </lem>
               <rdg wit="cod. O V"><w>spetiem</w></rdg>
-              <rdg wit="Z"><w>species</w></rdg>
+              <rdg wit="Zw"><w>species</w></rdg>
             </app>
             <w>
               <seg type="syll" part="I">vir</seg>

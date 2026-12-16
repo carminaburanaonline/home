@@ -77,7 +77,7 @@
               <note>vel <w>iam</w> cod.</note>
             </app>
             <app type="text">
-              <lem wit="CB Cv K O Ri HSB V T">
+              <lem wit="CB Cm Kl O Ri2 HSB V T">
                 <w>sancte</w>
               </lem>
               <rdg wit="cod."><w>sancta</w></rdg>
@@ -92,7 +92,7 @@
           </l>
           <l n="5" xml:id="CB037_ripoll-l-14">
             <app type="text">
-              <lem wit="CB Cv K O Ri HSB V T">
+              <lem wit="CB Cm Kl O Ri2 HSB V T">
                 <w>Preposteratur</w>
               </lem>
               <rdg wit="cod."><w>preposteratus</w></rdg>
@@ -107,7 +107,7 @@
           <l n="7" xml:id="CB037_ripoll-l-16">
             <w>dum</w>
             <app type="text">
-              <lem wit="CB Cv K O Ri HSB V T">
+              <lem wit="CB Cm Kl O Ri2 HSB V T">
                 <w>movet</w>
               </lem>
               <rdg wit="cod."><w>movent</w></rdg>
@@ -162,9 +162,9 @@
               <lem wit="CB V">
                 <w>an</w>
               </lem>
-              <rdg wit="K O HSB T"><w>et</w></rdg>
+              <rdg wit="Kl O HSB T"><w>et</w></rdg>
               <rdg wit="cod."><w>non</w></rdg>
-              <note>non leg. Ri</note>
+              <note>non leg. Ri2</note>
             </app>
             <w>furor</w>
             <w>laicalis</w>
@@ -283,7 +283,7 @@
             <w>qui</w>
             <w>tacet</w>
             <app type="text">
-              <lem wit="K O HSB V T">
+              <lem wit="Kl O HSB V T">
                 <w>et</w>
                 <w>miratur</w>
               </lem>
@@ -344,10 +344,10 @@
           <l n="6" xml:id="CB037_ripoll-l-51">
             <w>et</w>
             <app type="text">
-              <lem wit="CB K HSB V T">
+              <lem wit="CB Kl HSB V T">
                 <w>opus</w>
               </lem>
-              <rdg wit="cod. Ri"><w>opes</w></rdg>
+              <rdg wit="cod. Ri2"><w>opes</w></rdg>
             </app>
             <w>Salomonis</w>
           </l>
@@ -357,8 +357,8 @@
                 <w>fraude</w>
                 <w>rapis</w>
               </lem>
-              <rdg wit="cod. Ri"><w>fraus</w><w>decepit</w></rdg>
-              <rdg wit="K"><w>fraude</w><w>diripit</w></rdg>
+              <rdg wit="cod. Ri2"><w>fraus</w><w>decepit</w></rdg>
+              <rdg wit="Kl"><w>fraude</w><w>diripit</w></rdg>
             </app>
             <w>predonis</w>
             <pc resp="#editor">,</pc>
@@ -370,18 +370,18 @@
                 <w>certius</w>
                 <w>inspiciam</w>
               </lem>
-              <rdg wit="K V"><w>si</w><w>certius</w><w>inspicias</w></rdg>
-              <rdg wit="cod. Ri"><w>cede</w><w>ad</w><w>ignominiam</w></rdg>
+              <rdg wit="Kl V"><w>si</w><w>certius</w><w>inspicias</w></rdg>
+              <rdg wit="cod. Ri2"><w>cede</w><w>ad</w><w>ignominiam</w></rdg>
             </app>
           </l>
           <l n="9" xml:id="CB037_ripoll-l-54">
             <app type="text">
-              <lem wit="CB K HSB V T">
+              <lem wit="CB Kl HSB V T">
                 <w>ad</w>
                 <w>rem</w>
                 <w>conditionis</w>
               </lem>
-              <rdg wit="cod. Ri"><w>nostre</w><w>conditionis</w></rdg>
+              <rdg wit="cod. Ri2"><w>nostre</w><w>conditionis</w></rdg>
             </app>
             <pc resp="#editor">!</pc>
           </l>

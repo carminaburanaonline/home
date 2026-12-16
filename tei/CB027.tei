@@ -117,7 +117,7 @@
               <seg type="syll">spem</seg>
             </w>
             <app type="text">
-              <lem wit="D F SAu O HSB T">
+              <lem wit="Da F Sau O HSB T">
                 <w>
                   <seg type="syll" part="I">con</seg>
                   <seg type="syll" part="M">ci</seg>
@@ -131,7 +131,7 @@
           </l>
           <l n="8" xml:id="CB027-l-8">
             <app type="text">
-              <lem wit="D F SAu O HSB V T">
+              <lem wit="Da F Sau O HSB V T">
                 <w>
                   <seg type="syll">te</seg>
                 </w>
@@ -148,7 +148,7 @@
           </l>
           <l n="9" xml:id="CB027-l-9">
             <app type="text">
-              <lem wit="D F Sau HSB V T">
+              <lem wit="Da F Sau HSB V T">
                 <w>
                   <seg type="syll">et</seg>
                 </w>
@@ -188,7 +188,7 @@
               <seg type="syll">Quid</seg>
             </w>
             <app type="text">
-              <lem wit="F O SAu HSB V T">
+              <lem wit="F O Sau HSB V T">
                 <w>
                   <seg type="syll">in</seg>
                 </w>
@@ -197,10 +197,10 @@
                   <seg type="syll" part="F">pum</seg>
                 </w>
               </lem>
-              <rdg wit="cod. D"><w>inopum</w></rdg>
+              <rdg wit="cod. Da"><w>inopum</w></rdg>
             </app>
             <app type="text">
-              <lem wit="D F O HSB V T">
+              <lem wit="Da F O HSB V T">
                 <w>
                   <seg type="syll" part="I">ag</seg>
                   <seg type="syll" part="M">ge</seg>
@@ -208,12 +208,12 @@
                 </w>
               </lem>
               <rdg wit="cod. H"><w>agere</w></rdg>
-              <rdg wit="SAu"><w>exacgere</w></rdg>
+              <rdg wit="Sau"><w>exacgere</w></rdg>
             </app>
           </l>
           <l n="12" xml:id="CB027-l-12">
             <app type="text">
-              <lem wit="D F O HSB V T">
+              <lem wit="Da F O HSB V T">
                 <w>
                   <seg type="syll" part="I">ex</seg>
                   <seg type="syll" part="M">ag</seg>
@@ -223,7 +223,7 @@
               </lem>
               <rdg wit="cod."><w>vel</w><w>exagere</w></rdg>
               <rdg wit="H"><w>exageras</w></rdg>
-              <rdg wit="SAu"><w>exacgeras</w></rdg>
+              <rdg wit="Sau"><w>exacgeras</w></rdg>
             </app>
             <w>
               <seg type="syll" part="I">pec</seg>

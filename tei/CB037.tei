@@ -77,7 +77,7 @@
               <seg type="syll" part="F">dat</seg>
             </w>
             <app type="text">
-              <lem wit="Cv K O R HSB V T">
+              <lem wit="Cm Kl O Ri1 HSB V T">
                 <w>
                   <seg type="syll" part="I">pa</seg>
                   <seg type="syll" part="M">le</seg>
@@ -419,7 +419,7 @@
           </l>
           <l n="7" xml:id="CB037-l-25">
             <app type="text">
-              <lem wit="K R HSB T">
+              <lem wit="Kl Ri1 HSB T">
                 <w>
                   <seg type="syll">et</seg>
                 </w>
@@ -431,7 +431,7 @@
                   <seg type="syll" part="F">mat</seg>
                 </w>
               </lem>
-              <rdg wit="Ri"><w>vel</w><w>quod</w><w>format</w></rdg>
+              <rdg wit="Ri2"><w>vel</w><w>quod</w><w>format</w></rdg>
               <rdg wit="O"><w>neque</w><w>forma</w></rdg>
               <rdg wit="cod. V"><w>nec</w><w>confirmat</w></rdg>
             </app>
@@ -552,14 +552,14 @@
           </l>
           <l n="5" xml:id="CB037-l-32">
             <app type="text">
-              <lem wit="cod. R Ri V">
+              <lem wit="cod. Ri1 Ri2 V">
                 <w>
                   <seg type="syll" part="I">di</seg>
                   <seg type="syll" part="M">vi</seg>
                   <seg type="syll" part="F">num</seg>
                 </w>
               </lem>
-              <rdg wit="K O HSB T"><w>humanum</w></rdg>
+              <rdg wit="Kl O HSB T"><w>humanum</w></rdg>
             </app>
             <w>
               <seg type="syll">est</seg>
@@ -677,7 +677,7 @@
               <seg type="syll">in</seg>
             </w>
             <app type="text">
-              <lem wit="K R Ri HSB">
+              <lem wit="Kl Ri1 Ri2 HSB">
                 <w>
                   <seg type="syll" part="I">ma</seg>
                   <seg type="syll" part="F">nu</seg>
@@ -799,7 +799,7 @@
                   <seg type="syll" part="F">am</seg>
                 </w>
               </lem>
-              <rdg wit="cod. K V"><w>inspicias</w></rdg>
+              <rdg wit="cod. Kl V"><w>inspicias</w></rdg>
             </app>
           </l>
           <l n="9" xml:id="CB037-l-45">
