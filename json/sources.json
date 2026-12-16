@@ -17,7 +17,8 @@
     "links": {
       "catalogue": "https://resolver.obvsg.at/urn:nbn:at:at-ubg:2-24760",
       "images": "https://unipub.uni-graz.at/urn:nbn:at:at-ubg:2-24760",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=110"
     },
     "notes": "missale Seckau"
   },
@@ -43,7 +44,8 @@
     "links": {
       "catalogue": "https://resolver.obvsg.at/urn:nbn:at:at-ubg:2-65617",
       "images": "https://resolver.obvsg.at/urn:nbn:at:at-ubg:2-30641",
-      "iiif": "https://unipub.uni-graz.at/i3f/v20/6760813/manifest"
+      "iiif": "https://unipub.uni-graz.at/i3f/v20/6760813/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=111"
     },
     "notes": null
   },
@@ -65,7 +67,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=30280",
       "images": "https://www.scriptoria.at/mss_pdf/AT3500/AT3500-112.pdf",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=112"
     },
     "notes": null
   },
@@ -87,7 +90,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=7596",
       "images": "https://diglib.uibk.ac.at/urn:nbn:at:at-ubi:5-14",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=113"
     },
     "notes": null
   },
@@ -109,7 +113,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=7876",
       "images": "https://diglib.uibk.ac.at/urn/urn:nbn:at:at-ubi:5-2203",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=114"
     },
     "notes": null
   },
@@ -131,7 +136,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/_scripts/php/cat2pdf.php?cat=haidinger_2&ID=333",
       "images": "https://manuscripta.at/hs_detail.php?ID=333",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=115"
     },
     "notes": "a few images only"
   },
@@ -153,7 +159,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=757",
       "images": "https://manuscripta.at/diglit/AT5000-574/0001",
-      "iiif": "https://manuscripta.at/diglit/iiif/AT5000-574/manifest.json"
+      "iiif": "https://manuscripta.at/diglit/iiif/AT5000-574/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=27"
     },
     "notes": "Theological manuscript, composite manuscript. Origin: Klosterneuburg Augustiner-Chorherrenstift. Description: https://manuscripta.at/hs_detail.php?ID=757. The f. 139b to 144b contain historiae, antiphonae, responsoria, lectiones cum neumis de sancto Thomas, ordo paschalis."
   },
@@ -179,7 +186,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=956",
       "images": "https://manuscripta.at/diglit/AT5000-740/0001",
-      "iiif": "https://manuscripta.at/diglit/iiif/AT5000-740/manifest.json"
+      "iiif": "https://manuscripta.at/diglit/iiif/AT5000-740/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=116"
     },
     "notes": null
   },
@@ -201,7 +209,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=8568",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=117"
     },
     "notes": null
   },
@@ -227,7 +236,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=8691",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=118"
     },
     "notes": null
   },
@@ -253,7 +263,8 @@
     "links": {
       "catalogue": "https://permalink.obvsg.at/UKL/AC06034264",
       "images": "https://ubdocs.aau.at/open/voll/handschriften/AC06034264.pdf",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=26"
     },
     "notes": "Composite manuscript. Information on the ms.: https://manuscripta.at/hs_detail.php?ID=33018, http://18.235.151.129/detail.php?msid=13368, https://permalink.obvsg.at/UKL/AC06034264"
   },
@@ -275,7 +286,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=32355",
       "images": "https://www.manuscriptorium.com/apis/resolver-api/en/catalog/default/detail/manuscriptorium%7CLILIEN-SLA___HS_147______149UF47-en",
-      "iiif": "https://collectiones.manuscriptorium.com/assorted/LILIEN/SLA___/7/LILIEN-SLA___HS_147______149UF47-en/?lang=en"
+      "iiif": "https://collectiones.manuscriptorium.com/assorted/LILIEN/SLA___/7/LILIEN-SLA___HS_147______149UF47-en/?lang=en",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=119"
     },
     "notes": null
   },
@@ -297,7 +309,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=33976",
       "images": "https://digi.landesbibliothek.at/viewer/image/324/1/",
-      "iiif": "https://digi.landesbibliothek.at/viewer/api/v1/records/324/manifest/"
+      "iiif": "https://digi.landesbibliothek.at/viewer/api/v1/records/324/manifest/",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=28"
     },
     "notes": "Composite manuscript. The piece is notation as a 13th-century addition on the very last folio. Origin: Garsten abbey (Austria). Description: https://digi.landesbibliothek.at/viewer/fullscreen/324/172/, https://manuscripta.at/hs_detail.php?ID=33976"
   },
@@ -319,7 +332,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=33975",
       "images": "https://digi.landesbibliothek.at/viewer/image/329/1/",
-      "iiif": "https://digi.landesbibliothek.at/viewer/api/v1/records/329/manifest/"
+      "iiif": "https://digi.landesbibliothek.at/viewer/api/v1/records/329/manifest/",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=120"
     },
     "notes": null
   },
@@ -341,7 +355,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=34144 ",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=121"
     },
     "notes": "Described in Konrad Schiffmann, Die Handschriften der öffentl. Studienbibliothek in Linz, p. 182 (https://digi.landesbibliothek.at/viewer/resolver?urn=urn:nbn:at:AT-OOeLB-1547261)"
   },
@@ -363,7 +378,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=35643",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=124"
     },
     "notes": null
   },
@@ -389,7 +405,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=27718",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=125"
     },
     "notes": null
   },
@@ -411,7 +428,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=38212",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=122"
     },
     "notes": null
   },
@@ -433,7 +451,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=39016",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=123"
     },
     "notes": null
   },
@@ -455,7 +474,8 @@
     "links": {
       "catalogue": "http://www.vorauer-katalog.at/codex_12.html",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=126"
     },
     "notes": null
   },
@@ -481,7 +501,8 @@
     "links": {
       "catalogue": "http://www.vorauer-katalog.at/codex_33.html",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=127"
     },
     "notes": null
   },
@@ -503,7 +524,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=32638",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=146"
     },
     "notes": "15th century, see also Otto Grillnberger, Die Handschriften der Stiftsbibliothek zu Wilhering, in: Die Handschriften-Verzeichnisse der Cistercienser-Stifte, Bd. 2, Wien 1891, 1-114: 58, online:  https://manuscripta.at/_scripts/php/cat2pdf.php?cat=grillnberger&ms_code=AT9400-IX101"
   },
@@ -525,7 +547,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=32644",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=147"
     },
     "notes": "15th century, see also Otto Grillnberger, Die Handschriften der Stiftsbibliothek zu Wilhering, in: Die Handschriften-Verzeichnisse der Cistercienser-Stifte, Bd. 2, Wien 1891, 1-114: 58, online:  https://manuscripta.at/_scripts/php/cat2pdf.php?cat=grillnberger&ms_code=AT9400-IX107"
   },
@@ -547,7 +570,8 @@
     "links": {
       "catalogue": "http://data.onb.ac.at/rec/AC13947717",
       "images": "https://data.onb.ac.at/rep/13221A68",
-      "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13221A68"
+      "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13221A68",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=29"
     },
     "notes": "This ms. fragment of 8 fol. contains the so-called \"Wiener Passionsspiel\" or \"Ludus paschalis latino-germanicus notis modulisque musicis instructus\". Concordances with CB have to be checked. Origin: Niederalemannien. Notation: lotharingian neumes cf. Rhenull neumes, f and c clefs, b flat. Catalogues: https://handschriftencensus.de/3644, https://search.onb.ac.at/permalink/f/sb7jht/ONB_alma21295918700003338"
   },
@@ -573,7 +597,8 @@
     "links": {
       "catalogue": "http://data.onb.ac.at/rec/AC13961570",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=136"
     },
     "notes": null
   },
@@ -595,7 +620,8 @@
     "links": {
       "catalogue": "https://search.onb.ac.at/permalink/f/sb7jht/ONB_alma21295895000003338",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=137"
     },
     "notes": null
   },
@@ -617,7 +643,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=11658",
       "images": "https://data.onb.ac.at/rep/131ABDAB",
-      "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/131ABDAB"
+      "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/131ABDAB",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=138"
     },
     "notes": null
   },
@@ -639,7 +666,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=9702",
       "images": "https://data.onb.ac.at/rep/131AF92F",
-      "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/131AF92F"
+      "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/131AF92F",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=128"
     },
     "notes": null
   },
@@ -661,7 +689,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=4885",
       "images": "https://data.onb.ac.at/rep/10008AED",
-      "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/10008AED"
+      "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/10008AED",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=139"
     },
     "notes": null
   },
@@ -691,7 +720,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=5320",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=129"
     },
     "notes": null
   },
@@ -713,7 +743,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=9776",
       "images": "https://data.onb.ac.at/rep/131AD442",
-      "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/131AD442"
+      "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/131AD442",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=130"
     },
     "notes": null
   },
@@ -735,7 +766,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=12735",
       "images": "https://data.onb.ac.at/rep/10B814FA",
-      "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/10B814FA"
+      "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/10B814FA",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=140"
     },
     "notes": null
   },
@@ -757,7 +789,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=12937",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=141"
     },
     "notes": null
   },
@@ -779,7 +812,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=5170",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=142"
     },
     "notes": null
   },
@@ -801,7 +835,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=1468",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=143"
     },
     "notes": null
   },
@@ -823,7 +858,8 @@
     "links": {
       "catalogue": "https://search.onb.ac.at/permalink/f/sb7jht/ONB_alma21303613540003338",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=144"
     },
     "notes": null
   },
@@ -849,7 +885,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=9961",
       "images": "https://data.onb.ac.at/rep/10048AA5",
-      "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/10048AA5"
+      "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/10048AA5",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=131"
     },
     "notes": null
   },
@@ -871,7 +908,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=10190",
       "images": "https://data.onb.ac.at/rep/131ABEA8",
-      "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/131ABEA8"
+      "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/131ABEA8",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=132"
     },
     "notes": null
   },
@@ -897,7 +935,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=10212",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=133"
     },
     "notes": null
   },
@@ -919,7 +958,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=10226",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=134"
     },
     "notes": null
   },
@@ -941,7 +981,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=5184",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=135"
     },
     "notes": null
   },
@@ -963,7 +1004,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=28743",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=145"
     },
     "notes": null
   },
@@ -985,7 +1027,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=31910",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=148"
     },
     "notes": "12th-13th cent., see also Stefan Rössler, Verzeichniss der Handschriften der Bibliothek des Stiftes Zwettl, Wien, 1891, p. 401-402."
   },
@@ -1007,7 +1050,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=31961",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=149"
     },
     "notes": "12th-13th cent., see also Stefan Rössler, Verzeichniss der Handschriften der Bibliothek des Stiftes Zwettl, Wien, 1891, p. 422-423."
   },
@@ -1029,7 +1073,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=31660",
       "images": "https://manuscripta.at/diglit/AT9800-49/0001",
-      "iiif": "https://manuscripta.at/diglit/iiif/AT9800-49/manifest.json"
+      "iiif": "https://manuscripta.at/diglit/iiif/AT9800-49/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=30"
     },
     "notes": "Composite manuscript. CB008 copied at the end of the first part, containing texts by Florus Lugdunensis, datation last quarter of the 12th cent. See also Stefan Rössler, Verzeichniss der Handschriften der Bibliothek des Stiftes Zwettl, Wien, 1891, p. 320-321. Manuscript description: https://manuscripta.at/hs_detail.php?ID=31660, http://18.235.151.129/detail.php?msid=7028"
   },
@@ -1051,7 +1096,8 @@
     "links": {
       "catalogue": "https://uurl.kbr.be/bib/10748048",
       "images": "https://uurl.kbr.be/2106777",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=151"
     },
     "notes": "Graduale from the abbey of Tongres, 14th cent."
   },
@@ -1073,7 +1119,8 @@
     "links": {
       "catalogue": "https://uurl.kbr.be/bib/10735390",
       "images": "https://uurl.kbr.be/1787391",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=152"
     },
     "notes": "Missale from Saint-Martinkerk in Quenast, 13th cent. (superbe exemple de notation messine sur lignes)"
   },
@@ -1095,7 +1142,8 @@
     "links": {
       "catalogue": "https://uurl.kbr.be/bib/10737278",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=153"
     },
     "notes": "13th cent, from Stavelot (benedictine abbey)"
   },
@@ -1117,7 +1165,8 @@
     "links": {
       "catalogue": "https://uurl.kbr.be/bib/10740012",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=150"
     },
     "notes": "Missale from Hal (Brabant). Not digitized"
   },
@@ -1139,7 +1188,8 @@
     "links": {
       "catalogue": "https://uurl.kbr.be/bib/10704548",
       "images": "https://uurl.kbr.be/2227769",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=31"
     },
     "notes": "13th cent, from Villers-la-Ville (cistercian abbey). Ad cor tuum revertere (CB 26) à la fin du manuscrit avant deux arbres représentants les  vices et les vertus."
   },
@@ -1169,7 +1219,8 @@
     "links": {
       "catalogue": null,
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=154"
     },
     "notes": "HSB, vol. I.3, p. 9: destroyed by fire in 1940."
   },
@@ -1191,7 +1242,8 @@
     "links": {
       "catalogue": null,
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=155"
     },
     "notes": "HSB, vol. I.3, p. 131: 13th century, second half, from Toscany. Destroyed by fire in 1940, only reproductions available in Gragger, R. Eine altungarische Marienklage, Berlin-Leipzig 1923. "
   },
@@ -1213,7 +1265,8 @@
     "links": {
       "catalogue": "http://www.cicweb.be/fr/manuscrit.php?id=211&idi=51",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=156"
     },
     "notes": "15th cent., fol. 77r. Provenance: abbey of Floreffe ( Liège diocese, Premonstratensians), see P. Faider, Catalogue des manuscrits conservés à Namur, Gembloux, 1934, p. 185-190."
   },
@@ -1235,7 +1288,8 @@
     "links": {
       "catalogue": null,
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=359"
     },
     "notes": "HS: \"Eintrag von 1691\". Zitiert in J. Werner, Beiträge zur Kunde der lat. Lit. des MA., Aarau 1905, p. 211- Not a medieval ms ? Not in Charlotte Bretscher-Gisiger and Rudolf Gamper, Katalog der mittelalterlichen Handschriften des Klosters Wettingen. Katalog der mittelalterlichen Handschriften in Aarau, Laufenburg, Lenzburg, Rheinfelden und Zofingen, Dietikon-Zürich 2009 "
   },
@@ -1269,7 +1323,8 @@
     "links": {
       "catalogue": "https://gallica.bnf.fr/ark:/12148/bpt6k5490664f/f337.item",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=371"
     },
     "notes": "Hermann Hagen, Catalogus codicum Bernensium… Bern 1878, p. 256-260"
   },
@@ -1291,7 +1346,8 @@
     "links": {
       "catalogue": null,
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=372"
     },
     "notes": null
   },
@@ -1313,7 +1369,8 @@
     "links": {
       "catalogue": null,
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=360"
     },
     "notes": null
   },
@@ -1335,7 +1392,8 @@
     "links": {
       "catalogue": "https://archive.org/details/p1diehandschrift01univuoft/page/6/mode/2up",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=361"
     },
     "notes": null
   },
@@ -1357,7 +1415,8 @@
     "links": {
       "catalogue": "https://basel.swisscovery.ch/permalink/41SLSP_UBS/tocbsk/alma9972432203005504",
       "images": "https://www.e-manuscripta.ch/doi/10.7891/e-manuscripta-175464",
-      "iiif": "https://www.e-manuscripta.ch/i3f/v20/4832765/manifest"
+      "iiif": "https://www.e-manuscripta.ch/i3f/v20/4832765/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=369"
     },
     "notes": null
   },
@@ -1403,7 +1462,8 @@
     "links": {
       "catalogue": "https://basel.swisscovery.ch/permalink/41SLSP_UBS/tocbsk/alma9972426663205504",
       "images": "https://www.e-manuscripta.ch/doi/10.7891/e-manuscripta-187250",
-      "iiif": "https://www.e-manuscripta.ch/i3f/v20/5434164/manifest"
+      "iiif": "https://www.e-manuscripta.ch/i3f/v20/5434164/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=100"
     },
     "notes": "Not digitized. Provenance: Charterhouse of Basel. Contains among other things a florilegium proverbiorum, the concordance with CB is in this part, toward the end of the manuscript. Description: https://archive.org/details/p1diehandschrift01univuoft/page/332/mode/2up?view=theater"
   },
@@ -1425,7 +1485,8 @@
     "links": {
       "catalogue": "https://basel.swisscovery.ch/permalink/41SLSP_UBS/tocbsk/alma9972438449105504",
       "images": "https://www.e-manuscripta.ch/doi/10.7891/e-manuscripta-188120",
-      "iiif": "https://www.e-manuscripta.ch/i3f/v20/5506712/manifest"
+      "iiif": "https://www.e-manuscripta.ch/i3f/v20/5506712/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=362"
     },
     "notes": "https://ub.unibas.ch/digi/a100/kataloge/mscr/mscr_div_gr/BAU_9972438449105504_cat.pdf"
   },
@@ -1447,7 +1508,8 @@
     "links": {
       "catalogue": "https://bilder.manuscripta-mediaevalia.de/hs/katalogseiten/HSK0503b_b0329_jpg.htm",
       "images": "https://www.e-manuscripta.ch/doi/10.7891/e-manuscripta-175070",
-      "iiif": "https://www.e-manuscripta.ch/i3f/v20/4810588/manifest"
+      "iiif": "https://www.e-manuscripta.ch/i3f/v20/4810588/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=99"
     },
     "notes": "Datation: 13-14 for this part of the manuscript. Provenance: charterhouse of Basel. Detailed description in the print catalogue by MEYER, Gustav and Max BURCKHARDT: Die mittelalterlichen Handschriften der Universitätsbibliothek Basel. Beschreibendes Verzeichnis. Abteilung B: Theologische Pergamenthandschriften. Zweiter Band: Signaturen B VIII 11 - B XI 26. - Basel: Verlag der Universitätsbibliothek, 1966:  https://bilder.manuscripta-mediaevalia.de/hs/katalogseiten/HSK0503b_b0329_jpg.htm Alternative URL for the digital images: https://www.e-manuscripta.ch/bau/content/zoom/4810737"
   },
@@ -1469,7 +1531,8 @@
     "links": {
       "catalogue": "https://basel.swisscovery.ch/permalink/41SLSP_UBS/tocbsk/alma9972412114605504",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=363"
     },
     "notes": null
   },
@@ -1491,7 +1554,8 @@
     "links": {
       "catalogue": "https://basel.swisscovery.ch/permalink/41SLSP_UBS/tocbsk/alma9972428264305504",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=364"
     },
     "notes": "https://ub.unibas.ch/digi/a100/kataloge/mscr/mscr_f/BAU_5_000117121_cat.pdf"
   },
@@ -1513,7 +1577,8 @@
     "links": {
       "catalogue": "https://basel.swisscovery.ch/permalink/41SLSP_UBS/tocbsk/alma9972428248505504",
       "images": "https://www.e-manuscripta.ch/doi/10.7891/e-manuscripta-187269",
-      "iiif": "https://www.e-manuscripta.ch/i3f/v20/5444732/manifest"
+      "iiif": "https://www.e-manuscripta.ch/i3f/v20/5444732/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=365"
     },
     "notes": "https://ub.unibas.ch/digi/a100/kataloge/mscr/mscr_f/BAU_5_000117234_cat.pdf"
   },
@@ -1535,7 +1600,8 @@
     "links": {
       "catalogue": "https://basel.swisscovery.ch/permalink/41SLSP_UBS/tocbsk/alma9972428249005504",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=370"
     },
     "notes": "https://ub.unibas.ch/digi/a100/kataloge/mscr/mscr_f/BAU_5_000117223_cat.pdf"
   },
@@ -1557,7 +1623,8 @@
     "links": {
       "catalogue": "https://basel.swisscovery.ch/permalink/41SLSP_UBS/tocbsk/alma9972432651405504",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=366"
     },
     "notes": "https://ub.unibas.ch/digi/a100/kataloge/mscr/mscr_f/BAU_5_000110368_cat.pdf"
   },
@@ -1579,7 +1646,8 @@
     "links": {
       "catalogue": "https://basel.swisscovery.ch/permalink/41SLSP_UBS/tocbsk/alma9972428413205504",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=367"
     },
     "notes": "https://ub.unibas.ch/digi/a100/kataloge/mscr/mscr_f/BAU_5_000117314_cat.pdf"
   },
@@ -1601,7 +1669,8 @@
     "links": {
       "catalogue": "https://basel.swisscovery.ch/permalink/41SLSP_UBS/tocbsk/alma9972432814205504",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=368"
     },
     "notes": "https://ub.unibas.ch/digi/a100/kataloge/mscr/mscr03/BAU_5_000109743_cat.pdf"
   },
@@ -1627,7 +1696,8 @@
     "links": {
       "catalogue": "https://www.handschriftencensus.de/7079",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=373"
     },
     "notes": null
   },
@@ -1649,7 +1719,8 @@
     "links": {
       "catalogue": "https://handschriftencensus.de/1553",
       "images": "https://www.e-codices.ch/en/list/one/bke/1003",
-      "iiif": "https://www.e-codices.unifr.ch/metadata/iiif/bke-1003/manifest.json"
+      "iiif": "https://www.e-codices.unifr.ch/metadata/iiif/bke-1003/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=101"
     },
     "notes": "Description on the website e-codices: https://www.e-codices.unifr.ch/en/list/one/bke/1003 Provenance and origin: Engelberg"
   },
@@ -1671,7 +1742,8 @@
     "links": {
       "catalogue": "https://www.e-codices.unifr.ch/en/searchresult/list/one/csg/0321",
       "images": "https://www.e-codices.unifr.ch/en/csg/0321/98",
-      "iiif": " https://www.e-codices.unifr.ch/metadata/iiif/csg-0321/manifest.json"
+      "iiif": " https://www.e-codices.unifr.ch/metadata/iiif/csg-0321/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=374"
     },
     "notes": null
   },
@@ -1693,7 +1765,8 @@
     "links": {
       "catalogue": "https://www.e-codices.unifr.ch/fr/list/one/csg/0383",
       "images": "https://www.e-codices.unifr.ch/fr/csg/0383/158",
-      "iiif": "https://www.e-codices.unifr.ch/metadata/iiif/csg-0383/manifest.json"
+      "iiif": "https://www.e-codices.unifr.ch/metadata/iiif/csg-0383/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=102"
     },
     "notes": "Clausus Chronos Tropaire séquentiaire. Manuscrit copié avant 1250 dans l'ouest de la Suisse"
   },
@@ -1715,7 +1788,8 @@
     "links": {
       "catalogue": null,
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=376"
     },
     "notes": null
   },
@@ -1737,7 +1811,8 @@
     "links": {
       "catalogue": "https://www.e-codices.unifr.ch/en/searchresult/list/one/csg/0767",
       "images": "https://www.e-codices.unifr.ch/en/list/one/csg/0767",
-      "iiif": "https://www.e-codices.unifr.ch/metadata/iiif/csg-0767/manifest.json"
+      "iiif": "https://www.e-codices.unifr.ch/metadata/iiif/csg-0767/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=375"
     },
     "notes": null
   },
@@ -1759,7 +1834,8 @@
     "links": {
       "catalogue": "https://handschriftencensus.de/7046",
       "images": "https://www.e-codices.unifr.ch/de/list/one/zbz/C0101",
-      "iiif": "https://www.e-codices.unifr.ch/metadata/iiif/zbz-C0101/manifest.json"
+      "iiif": "https://www.e-codices.unifr.ch/metadata/iiif/zbz-C0101/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=377"
     },
     "notes": "Leo Cunibert Mohlberg, Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1932-1952, p. 52-53 https://uzb.swisscovery.slsp.ch/discovery/delivery/41SLSP_UZB:UZB/12462233200005508?lang=en&viewerServiceCode=DigitalViewer"
   },
@@ -1781,7 +1857,8 @@
     "links": {
       "catalogue": "https://handschriftencensus.de/23703",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=378"
     },
     "notes": "Leo Cunibert Mohlberg, Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1932-1952, p. 31  https://uzb.swisscovery.slsp.ch/discovery/delivery/41SLSP_UZB:UZB/12462233200005508?lang=en&viewerServiceCode=DigitalViewer"
   },
@@ -1827,7 +1904,8 @@
     "links": {
       "catalogue": "https://handschriftencensus.de/1282",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=103"
     },
     "notes": "Leo Cunibert Mohlberg, Mittelalterliche Handschriften (Katalog der Handschriften der Zentralbibliothek Zürich I), Zürich 1932-1952, p. 31-33 : https://uzb.swisscovery.slsp.ch/discovery/delivery/41SLSP_UZB:UZB/12462233200005508?lang=en&viewerServiceCode=DigitalViewer"
   },
@@ -1849,7 +1927,8 @@
     "links": {
       "catalogue": null,
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=379"
     },
     "notes": "Cunibert p. 79 : https://uzb.swisscovery.slsp.ch/discovery/delivery/41SLSP_UZB:UZB/12462233200005508?lang=en&viewerServiceCode=DigitalViewer"
   },
@@ -1871,7 +1950,8 @@
     "links": {
       "catalogue": null,
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=164"
     },
     "notes": "Not on manuscripta.cz"
   },
@@ -1909,7 +1989,8 @@
     "links": {
       "catalogue": null,
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=165"
     },
     "notes": "15th cent.  Not on manuscripta.cz"
   },
@@ -1931,7 +2012,8 @@
     "links": {
       "catalogue": null,
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=157"
     },
     "notes": "Recensé ici : https://fama.irht.cnrs.fr/manuscrit/33100"
   },
@@ -1953,7 +2035,8 @@
     "links": {
       "catalogue": "https://manuscripta.cz/manuscript/APH-KMK_B_62/",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=159"
     },
     "notes": "Late 14th cent. Petrus Riga: Aurora; Johannes de Garlandia etc. See Adolf Patera –⁠ Antonín Podlaha, Soupis rukopisů knihovny Metropolitní kapitoly pražské. První část. A–E, Praha 1910 p. 219 : https://sources.cms.flu.cas.cz/src/index.php?s=v&action=jdi&bookid=366&page=219"
   },
@@ -1975,7 +2058,8 @@
     "links": {
       "catalogue": "https://manuscripta.cz/manuscript/APH-KMK_F_14/",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=160"
     },
     "notes": "14th cent., second half. See Antonín Podlaha, Soupis rukopisů knihovny Metropolitní kapitoly pražské. Druhá část. F–P, Praha 1922. p.16 : https://sources.cms.flu.cas.cz/src/index.php?s=v&action=jdi&bookid=367&page=16"
   },
@@ -1997,7 +2081,8 @@
     "links": {
       "catalogue": null,
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=158"
     },
     "notes": null
   },
@@ -2019,7 +2104,8 @@
     "links": {
       "catalogue": "https://manuscripta.cz/manuscript/NK_III_C_18/",
       "images": "https://www.manuscriptorium.com/apis/resolver-api/en/catalog/default/detail/manuscriptorium%7CAIPDIG-NKCR__III_C_18____49RJYH9-cs",
-      "iiif": "https://collectiones.manuscriptorium.com/assorted/AIPDIG/NKCR__/9/AIPDIG-NKCR__III_C_18____49RJYH9-cs/"
+      "iiif": "https://collectiones.manuscriptorium.com/assorted/AIPDIG/NKCR__/9/AIPDIG-NKCR__III_C_18____49RJYH9-cs/",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=161"
     },
     "notes": "14th-15th cent. See  Truhlář Josef, Catalogus codicum manu scriptorum latinorum qui in c. r. bibliotheca publica atque Universitatis Pragensis asservantur. Tomus I, Praha 1905 p.176 : https://sources.cms.flu.cas.cz/src/index.php?s=v&action=jdi&bookid=369&page=176"
   },
@@ -2041,7 +2127,8 @@
     "links": {
       "catalogue": "https://manuscripta.cz/manuscript/NK_V_G_17/",
       "images": "https://www.manuscriptorium.com/hub/catalog/default/detail/single/manuscriptorium%7CAIPDIG-NKCR__V_G_17______1IYS289-cs?lang=en",
-      "iiif": "https://collectiones.manuscriptorium.com/assorted/AIPDIG/NKCR__/9/AIPDIG-NKCR__V_G_17______1IYS289-cs/?lang=en"
+      "iiif": "https://collectiones.manuscriptorium.com/assorted/AIPDIG/NKCR__/9/AIPDIG-NKCR__V_G_17______1IYS289-cs/?lang=en",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=162"
     },
     "notes": "1419-1422, see Truhlář Josef, Catalogus codicum manu scriptorum latinorum qui in c. r. bibliotheca publica atque Universitatis Pragensis asservantur. Tomus I, Praha 1905 p.403 : https://sources.cms.flu.cas.cz/src/index.php?s=v&action=jdi&bookid=369&page=403"
   },
@@ -2063,7 +2150,8 @@
     "links": {
       "catalogue": "https://manuscripta.cz/manuscript/NK_VIII_C_13/",
       "images": "https://www.manuscriptorium.com/hub/catalog/default/detail/single/manuscriptorium%7CAIPDIG-NKCR__VIII_C_13___1WVP336-cs?lang=cs",
-      "iiif": "https://collectiones.manuscriptorium.com/assorted/AIPDIG/NKCR__/6/AIPDIG-NKCR__VIII_C_13___1WVP336-cs/?lang=cs"
+      "iiif": "https://collectiones.manuscriptorium.com/assorted/AIPDIG/NKCR__/6/AIPDIG-NKCR__VIII_C_13___1WVP336-cs/?lang=cs",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=104"
     },
     "notes": "15th cent., see  Truhlář Josef, Catalogus codicum manu scriptorum latinorum qui in c. r. bibliotheca publica atque Universitatis Pragensis asservantur. Tomus I, Praha 1905 p.546 : https://sources.cms.flu.cas.cz/src/index.php?s=v&action=jdi&bookid=369&page=546"
   },
@@ -2085,7 +2173,8 @@
     "links": {
       "catalogue": "https://manuscripta.cz/manuscript/NK_XII_D_8a/",
       "images": "https://www.manuscriptorium.com/apis/resolver-api/en/catalog/default/detail/manuscriptorium%7CAIPDIG-NKCR__XII_D_8A____0M79F84-cs",
-      "iiif": "https://collectiones.manuscriptorium.com/assorted/AIPDIG/NKCR__/4/AIPDIG-NKCR__XII_D_8A____0M79F84-cs/"
+      "iiif": "https://collectiones.manuscriptorium.com/assorted/AIPDIG/NKCR__/4/AIPDIG-NKCR__XII_D_8A____0M79F84-cs/",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=105"
     },
     "notes": "1300-1315. Breviarum de tempore. Possible origin: St. George's convent, castle of Prague. See Truhlář Josef, Catalogus codicum manu scriptorum latinorum qui in c. r. bibliotheca publica atque Universitatis Pragensis asservantur. Tomus II, Praha 1906 p.189 : https://sources.cms.flu.cas.cz/src/index.php?s=v&action=jdi&bookid=370&page=189"
   },
@@ -2107,7 +2196,8 @@
     "links": {
       "catalogue": "https://manuscripta.cz/manuscript/NK_XIV_G_45/",
       "images": "https://www.manuscriptorium.com/apis/resolver-api/cs/catalog/default/detail/manuscriptorium%7CAIPDIG-NKCR__XIV_G_45____0Z973GD-cs",
-      "iiif": "https://collectiones.manuscriptorium.com/assorted/AIPDIG/NKCR__/D/AIPDIG-NKCR__XIV_G_45____0Z973GD-cs/"
+      "iiif": "https://collectiones.manuscriptorium.com/assorted/AIPDIG/NKCR__/D/AIPDIG-NKCR__XIV_G_45____0Z973GD-cs/",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=163"
     },
     "notes": "1400-1425. See  Truhlář Josef, Catalogus codicum manu scriptorum latinorum qui in c. r. bibliotheca publica atque Universitatis Pragensis asservantur. Tomus II, Praha 1906 p.338 : https://sources.cms.flu.cas.cz/src/index.php?s=v&action=jdi&bookid=370&page=338"
   },
@@ -2129,7 +2219,8 @@
     "links": {
       "catalogue": "https://handschriftencensus.de/16473",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=229"
     },
     "notes": null
   },
@@ -2151,7 +2242,8 @@
     "links": {
       "catalogue": "https://bilder.manuscripta-mediaevalia.de/hs/katalogseiten/HSK0479_b044_JPG.htm",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=231"
     },
     "notes": "Not digitized. "
   },
@@ -2173,7 +2265,8 @@
     "links": {
       "catalogue": "https://bilder.manuscripta-mediaevalia.de/hs/katalogseiten/HSK0479_b017_JPG.htm",
       "images": "http://resolver.staatsbibliothek-berlin.de/SBB0002C85400000000",
-      "iiif": "https://content.staatsbibliothek-berlin.de/dc/1700099558/manifest"
+      "iiif": "https://content.staatsbibliothek-berlin.de/dc/1700099558/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=232"
     },
     "notes": "Italy"
   },
@@ -2195,7 +2288,8 @@
     "links": {
       "catalogue": "https://www.handschriftencensus.de/1222",
       "images": "http://resolver.staatsbibliothek-berlin.de/SBB00009B3C00000000",
-      "iiif": "https://content.staatsbibliothek-berlin.de/dc/721570089/manifest"
+      "iiif": "https://content.staatsbibliothek-berlin.de/dc/721570089/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=3"
     },
     "notes": "Composite manuscript with epic texts and songs (among others Neidhart Songs). Origin: Niederösterreich. Catalogue: https://stabikat.de/Record/721570089 See also: https://handschriftencensus.de/1222"
   },
@@ -2217,7 +2311,8 @@
     "links": {
       "catalogue": "https://handschriftencensus.de/7032",
       "images": "http://resolver.staatsbibliothek-berlin.de/SBB00009B3900000000",
-      "iiif": "https://content.staatsbibliothek-berlin.de/dc/721568572/manifest"
+      "iiif": "https://content.staatsbibliothek-berlin.de/dc/721568572/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=2"
     },
     "notes": "Manuscript c of the Minnesang tradition. Content: Thüring von Ringoltingen: Melusine - Albrecht von Eyb: Ehebüchlein - Neidhart von Reuental: Lieder. Origin: Nürnberg? Manuscript description: https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN721568572&PHYSID=PHYS_0385&DMDID=DMDLOG_0003&view=overview-info Composite manuscript,"
   },
@@ -2239,7 +2334,8 @@
     "links": {
       "catalogue": "https://handschriftencensus.de/9306",
       "images": "https://resolver.staatsbibliothek-berlin.de/SBB00033E3E00000000",
-      "iiif": "https://content.staatsbibliothek-berlin.de/dc/1823994547/manifest"
+      "iiif": "https://content.staatsbibliothek-berlin.de/dc/1823994547/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=233"
     },
     "notes": null
   },
@@ -2261,7 +2357,8 @@
     "links": {
       "catalogue": "https://www.handschriftencensus.de/21417",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=243"
     },
     "notes": null
   },
@@ -2283,7 +2380,8 @@
     "links": {
       "catalogue": "https://resolver.staatsbibliothek-berlin.de/HSP000477DA00000000",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=234"
     },
     "notes": null
   },
@@ -2305,7 +2403,8 @@
     "links": {
       "catalogue": "https://resolver.staatsbibliothek-berlin.de/HSP00047B7000000000",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=235"
     },
     "notes": null
   },
@@ -2327,7 +2426,8 @@
     "links": {
       "catalogue": "https://bilder.manuscripta-mediaevalia.de/hs/katalogseiten/HSK0709_c0397_jpg.htm",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=236"
     },
     "notes": null
   },
@@ -2349,7 +2449,8 @@
     "links": {
       "catalogue": "https://bilder.manuscripta-mediaevalia.de/hs/katalogseiten/HSK0709_c0430_jpg.htm",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=237"
     },
     "notes": null
   },
@@ -2371,7 +2472,8 @@
     "links": {
       "catalogue": "https://bilder.manuscripta-mediaevalia.de/hs/katalogseiten/HSK0709_c0130_jpg.htm",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=238"
     },
     "notes": null
   },
@@ -2393,7 +2495,8 @@
     "links": {
       "catalogue": "https://bilder.manuscripta-mediaevalia.de/hs/katalogseiten/HSK0704_b0367_jpg.htm",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=239"
     },
     "notes": null
   },
@@ -2415,7 +2518,8 @@
     "links": {
       "catalogue": "https://bilder.manuscripta-mediaevalia.de/hs/katalogseiten/HSK0704_b0131_jpg.htm",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=240"
     },
     "notes": null
   },
@@ -2437,7 +2541,8 @@
     "links": {
       "catalogue": "https://bilder.manuscripta-mediaevalia.de/hs/katalogseiten/HSK0705_b0986_jpg.htm",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=241"
     },
     "notes": null
   },
@@ -2459,7 +2564,8 @@
     "links": {
       "catalogue": "https://bilder.manuscripta-mediaevalia.de/hs/katalogseiten/HSK0704_b0263_jpg.htm",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=242"
     },
     "notes": null
   },
@@ -2481,7 +2587,8 @@
     "links": {
       "catalogue": "https://bilder.manuscripta-mediaevalia.de/hs/katalogseiten/HSK0704_b0267_jpg.htm",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=244"
     },
     "notes": null
   },
@@ -2503,7 +2610,8 @@
     "links": {
       "catalogue": "https://resolver.staatsbibliothek-berlin.de/HSP0004E90200000000",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=230"
     },
     "notes": null
   },
@@ -2525,7 +2633,8 @@
     "links": {
       "catalogue": "https://handschriftencensus.de/24386",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=307"
     },
     "notes": "Lost manuscript. -DO 882, 175v–177v. Microfilm in Würzburg Brüno-Stäblein Archiv"
   },
@@ -2559,7 +2668,8 @@
     "links": {
       "catalogue": "https://resolver.staatsbibliothek-berlin.de/HSP00034C5800000000",
       "images": "http://tudigit.ulb.tu-darmstadt.de/show/Hs-2777",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=4"
     },
     "notes": "Composite manuscript. 13th cent., Tongres"
   },
@@ -2581,7 +2691,8 @@
     "links": {
       "catalogue": null,
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=247"
     },
     "notes": "cf. https://fabian.sub.uni-goettingen.de/fabian?Dombibliothek_(Erfurt)"
   },
@@ -2603,7 +2714,8 @@
     "links": {
       "catalogue": "https://resolver.staatsbibliothek-berlin.de/HSP0005F75000000000",
       "images": "https://nbn-resolving.org/urn:nbn:de:urmel-ufb-186358",
-      "iiif": "https://dhb.thulb.uni-jena.de/api/iiif/presentation/v2/ufb_derivate_00018635/manifest"
+      "iiif": "https://dhb.thulb.uni-jena.de/api/iiif/presentation/v2/ufb_derivate_00018635/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=248"
     },
     "notes": null
   },
@@ -2625,7 +2737,8 @@
     "links": {
       "catalogue": "https://resolver.staatsbibliothek-berlin.de/HSP0005F7A300000000",
       "images": null,
-      "iiif": "https://dhb.thulb.uni-jena.de/api/iiif/presentation/v2/ufb_derivate_00018777/manifest"
+      "iiif": "https://dhb.thulb.uni-jena.de/api/iiif/presentation/v2/ufb_derivate_00018777/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=249"
     },
     "notes": null
   },
@@ -2647,7 +2760,8 @@
     "links": {
       "catalogue": "https://resolver.staatsbibliothek-berlin.de/HSP0005F72300000000",
       "images": "https://nbn-resolving.org/urn:nbn:de:urmel-ufb-229975",
-      "iiif": "https://dhb.thulb.uni-jena.de/api/iiif/presentation/v2/ufb_derivate_00022997/manifest"
+      "iiif": "https://dhb.thulb.uni-jena.de/api/iiif/presentation/v2/ufb_derivate_00022997/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=7"
     },
     "notes": "Catalogue: http://bilder.manuscripta-mediaevalia.de/hs//katalogseiten/HSK0495_b0698_jpg.htm Also here printed catalogue: https://dhb.thulb.uni-jena.de/rsc/viewer/ufb_derivate_00022997/CA-8-00032_0007.tif?logicalDiv=log_1ce749-e534-dbd6-f787be3b9 Composite manuscript. Origin at least for f. 88-89v: France (?) On f. 88r the Crusade song Chevalier mult estes guariz (picard scripta with k etc.). End of 12th cent. West Frankish neumes on staff, clef b/b square. On f. 89v-89r the addition of Axe Phebus is a later one, 13th cent. The neume notation is also different (still West Frankish neumes on staff, g and c clefs)"
   },
@@ -2669,7 +2783,8 @@
     "links": {
       "catalogue": "https://resolver.staatsbibliothek-berlin.de/HSP0005F71100000000",
       "images": "https://nbn-resolving.org/urn:nbn:de:urmel-ufb-185215",
-      "iiif": "https://dhb.thulb.uni-jena.de/api/iiif/presentation/v2/ufb_derivate_00018521/manifest"
+      "iiif": "https://dhb.thulb.uni-jena.de/api/iiif/presentation/v2/ufb_derivate_00018521/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=251"
     },
     "notes": null
   },
@@ -2691,7 +2806,8 @@
     "links": {
       "catalogue": "https://resolver.staatsbibliothek-berlin.de/HSP0005F75200000000",
       "images": "https://nbn-resolving.org/urn:nbn:de:urmel-ufb-186400",
-      "iiif": "https://dhb.thulb.uni-jena.de/api/iiif/presentation/v2/ufb_derivate_00018640/manifest"
+      "iiif": "https://dhb.thulb.uni-jena.de/api/iiif/presentation/v2/ufb_derivate_00018640/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=250"
     },
     "notes": null
   },
@@ -2713,7 +2829,8 @@
     "links": {
       "catalogue": "https://resolver.staatsbibliothek-berlin.de/HSP0005F6E700000000",
       "images": "https://handschriftenportal.de/workspace?type=iiif%3Amanifest&id=https%3A%2F%2Fdhb.thulb.uni-jena.de%2Fapi%2Fiiif%2Fpresentation%2Fv2%2Fufb_derivate_00023571%2Fmanifest&page=1",
-      "iiif": "https://dhb.thulb.uni-jena.de/api/iiif/presentation/v2/ufb_derivate_00023571/manifest"
+      "iiif": "https://dhb.thulb.uni-jena.de/api/iiif/presentation/v2/ufb_derivate_00023571/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=252"
     },
     "notes": "couldn't be identified"
   },
@@ -2735,7 +2852,8 @@
     "links": {
       "catalogue": "https://bilder.manuscripta-mediaevalia.de/hs/katalogseiten/HSK0474_c102_JPG.htm",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=245"
     },
     "notes": null
   },
@@ -2757,7 +2875,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/de/view/bsb00045615?page=250&q=Hilg",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=246"
     },
     "notes": null
   },
@@ -2779,7 +2898,8 @@
     "links": {
       "catalogue": "https://sammlungen.ub.uni-frankfurt.de/kataloge/purn/urn:nbn:de:hebis:30:2-292-p0106-7",
       "images": "https://nbn-resolving.org/urn:nbn:de:hebis:30:2-274391",
-      "iiif": "https://sammlungen.ub.uni-frankfurt.de/i3f/v20/8342218/manifest"
+      "iiif": "https://sammlungen.ub.uni-frankfurt.de/i3f/v20/8342218/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=8"
     },
     "notes": "Notre-Dame manuscript fragment, contains 3 Conductus-Fragmente, 3-part settings."
   },
@@ -2801,7 +2921,8 @@
     "links": {
       "catalogue": "https://sammlungen.ub.uni-frankfurt.de/kataloge/content/pageview/1553902",
       "images": "https://sammlungen.ub.uni-frankfurt.de/msma/content/pageview/7904946",
-      "iiif": "https://sammlungen.ub.uni-frankfurt.de/i3f/v20/7904935/manifest"
+      "iiif": "https://sammlungen.ub.uni-frankfurt.de/i3f/v20/7904935/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=308"
     },
     "notes": "https://handschriftenportal.de/search?hspobjectid=HSP-38abf96f-5261-3488-b03b-928faec580ce&q=Fragm.+lat.+II+6&hl=true"
   },
@@ -2827,7 +2948,8 @@
     "links": {
       "catalogue": "https://sammlungen.ub.uni-frankfurt.de/kataloge/purn/urn:nbn:de:hebis:30:2-11351-p0175-3",
       "images": "urn:nbn:de:hebis:30:2-17228",
-      "iiif": "https://sammlungen.ub.uni-frankfurt.de/i3f/v20/3915773/manifest"
+      "iiif": "https://sammlungen.ub.uni-frankfurt.de/i3f/v20/3915773/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=253"
     },
     "notes": "15th. Century. Theology, moral philosophy"
   },
@@ -2853,7 +2975,8 @@
     "links": {
       "catalogue": "https://fuldig.hs-fulda.de/viewer/image/PPN291353959/141/LOG_0098/",
       "images": "urn:nbn:de:hebis:66:fuldig-7801724",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=9"
     },
     "notes": "Composite ms. (\"humanistische Sammelhandschrift). Origin: Weingarten abbey, former shelfmark K 45. Online catalogue description: https://fuldig.hs-fulda.de/viewer/!metadata/PPN446275026/663/-/"
   },
@@ -2875,7 +2998,8 @@
     "links": {
       "catalogue": "https://bilder.manuscripta-mediaevalia.de/hs/katalogseiten/HSK0717_b320_jpg.htm",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=254"
     },
     "notes": null
   },
@@ -2921,7 +3045,8 @@
     "links": {
       "catalogue": "https://www.bilder.manuscripta-mediaevalia.de/hs/katalogseiten/HSK0718_b493_jpg.htm",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=255"
     },
     "notes": null
   },
@@ -2959,7 +3084,8 @@
     "links": {
       "catalogue": "https://www.bilder.manuscripta-mediaevalia.de/hs/katalogseiten/HSK0717_b030_jpg.htm",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=256"
     },
     "notes": null
   },
@@ -2985,7 +3111,8 @@
     "links": {
       "catalogue": "https://www.bilder.manuscripta-mediaevalia.de/hs/katalogseiten/HSK0717_b038_jpg.htm",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=257"
     },
     "notes": null
   },
@@ -3007,7 +3134,8 @@
     "links": {
       "catalogue": "https://www.bilder.manuscripta-mediaevalia.de/hs/katalogseiten/HSK0718_b351_jpg.htm",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=258"
     },
     "notes": null
   },
@@ -3041,7 +3169,8 @@
     "links": {
       "catalogue": "https://digi.ub.uni-heidelberg.de/diglit/miller2007/0268/image,info",
       "images": "https://doi.org/10.11588/diglit.164",
-      "iiif": "https://digi.ub.uni-heidelberg.de/diglit/iiif3/cpg357/manifest"
+      "iiif": "https://digi.ub.uni-heidelberg.de/diglit/iiif3/cpg357/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=10"
     },
     "notes": "Kleine Heidelberger Liederhandschrift A. Origin: Alsace (Strasbourg?) Date: 1270-1280. Catalogue description: https://digi.ub.uni-heidelberg.de/diglit/miller2007/0268/image,info"
   },
@@ -3091,7 +3220,8 @@
     "links": {
       "catalogue": "https://digi.ub.uni-heidelberg.de/diglit/miller2016/0739/image,info",
       "images": "https://doi.org/10.11588/diglit.2222",
-      "iiif": "https://digi.ub.uni-heidelberg.de/diglit/iiif3/cpg848/manifest"
+      "iiif": "https://digi.ub.uni-heidelberg.de/diglit/iiif3/cpg848/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=11"
     },
     "notes": "Grosse Heidelberger Liederhandschrift (Codex Manesse). Origin: Zürich. Date: ca. 1300. Description in printed catalogue: https://digi.ub.uni-heidelberg.de/diglit/miller2016/0739/image,info"
   },
@@ -3117,7 +3247,8 @@
     "links": {
       "catalogue": "https://resolver.staatsbibliothek-berlin.de/HSP000668A100000000",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=259"
     },
     "notes": "f. 72r: hic volucres referam sermone fideli Ista sunt nomina ferarum (CB 133)."
   },
@@ -3139,7 +3270,8 @@
     "links": {
       "catalogue": null,
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=260"
     },
     "notes": null
   },
@@ -3161,7 +3293,8 @@
     "links": {
       "catalogue": "https://bilder.manuscripta-mediaevalia.de/hs/katalogseiten/HSK0484_c279_JPG.htm",
       "images": "https://collections.thulb.uni-jena.de/receive/HisBest_cbu_00019561",
-      "iiif": "https://collections.thulb.uni-jena.de/api/iiif/presentation/v2/HisBest_derivate_00004864/manifest"
+      "iiif": "https://collections.thulb.uni-jena.de/api/iiif/presentation/v2/HisBest_derivate_00004864/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=12"
     },
     "notes": "Valentin Voith's Meistergesangbuch. See: Franzjosef Pensel: Verzeichnis der altdeutschen und ausgewählter neuerer deutscher Handschriften in der Universitätsbibliothek Jena, Berlin 1986 (Deutsche Texte des Mittelalters 70/2; Verzeichnisse altdeutscher Handschriften in der Deutschen Demokratischen Republik; 2), S. 279-307. Origin: Mitteldeutschland (Magdeburg). Date: 1558 (vollendet)"
   },
@@ -3183,7 +3316,8 @@
     "links": {
       "catalogue": "https://handschriftenportal.de/search?hspobjectid=HSP-e43e80a5-05ac-39ca-afac-7e80cd54c879&q=Karlsruhe+Aug.+36&hl=true",
       "images": "https://digital.blb-karlsruhe.de/urn/urn:nbn:de:bsz:31-68013",
-      "iiif": "https://digital.blb-karlsruhe.de/i3f/v20/3510987/manifest"
+      "iiif": "https://digital.blb-karlsruhe.de/i3f/v20/3510987/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=261"
     },
     "notes": "Orationale Augensie. From Reichenau. Paper ms. "
   },
@@ -3205,7 +3339,8 @@
     "links": {
       "catalogue": "https://digital.blb-karlsruhe.de/blbhs/content/titleinfo/3377683",
       "images": "https://digital.blb-karlsruhe.de/blbhs/content/pageview/3388706",
-      "iiif": "https://digital.blb-karlsruhe.de/i3f/v20/3377683/manifest"
+      "iiif": "https://digital.blb-karlsruhe.de/i3f/v20/3377683/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=262"
     },
     "notes": null
   },
@@ -3227,7 +3362,8 @@
     "links": {
       "catalogue": "https://digital.blb-karlsruhe.de/blbhs/content/titleinfo/574428",
       "images": "https://nbn-resolving.org/urn:nbn:de:bsz:31-27623/fragment/page=792980",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=309"
     },
     "notes": null
   },
@@ -3249,7 +3385,8 @@
     "links": {
       "catalogue": "https://handschriftencensus.de/5051",
       "images": "https://digital.blb-karlsruhe.de/blbhs/content/pageview/1190778",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=6"
     },
     "notes": "Part of the \"Erlauer Marienklage\" (german and latin songs). The ms. contains also a \"Donaueschinger (sübairisches) Magdalenenspiel\" (f. 7r and after). Origin: a region where a south Bavarian dialect was spoken. Date: ca. 1420-1425"
   },
@@ -3271,7 +3408,8 @@
     "links": {
       "catalogue": "https://www.handschriftencensus.de/22728",
       "images": "https://apertus.rlp.de/index.php?PLINK=1&ID=200109f1-5e13-432e-af7b-01bb79ed599e",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=263"
     },
     "notes": "1420-1435, Koblenz? Dominicans?"
   },
@@ -3293,7 +3431,8 @@
     "links": {
       "catalogue": "https://resolver.staatsbibliothek-berlin.de/HSP0005CA2000000000",
       "images": "https://handschriftenportal.de/workspace?type=iiif%3Amanifest&id=https%3A%2F%2Fiiif.ub.uni-leipzig.de%2F0000010439%2Fmanifest.json&page=1",
-      "iiif": "https://iiif.ub.uni-leipzig.de/0000010439/manifest.json"
+      "iiif": "https://iiif.ub.uni-leipzig.de/0000010439/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=264"
     },
     "notes": "1480s"
   },
@@ -3315,7 +3454,8 @@
     "links": {
       "catalogue": "https://resolver.staatsbibliothek-berlin.de/HSP0005C8FC00000000",
       "images": "https://nbn-resolving.org/urn:nbn:de:bsz:15-0012-361681",
-      "iiif": "https://iiif.ub.uni-leipzig.de/0000032952/manifest.json"
+      "iiif": "https://iiif.ub.uni-leipzig.de/0000032952/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=310"
     },
     "notes": "f. 165r"
   },
@@ -3337,7 +3477,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/view/bsb00106377?page=104%2C105",
       "images": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00061176-3",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00061176/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00061176/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=266"
     },
     "notes": null
   },
@@ -3359,7 +3500,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/view/bsb00106375?page=94%2C95",
       "images": "https://www.digitale-sammlungen.de/view/bsb00079144?page=%2C1",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00079144/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00079144/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=16"
     },
     "notes": "Cantionale, Geistliche Lieder mit Melodien. Münchner Marienklage. Contains latin monophonic and polyphonic pieces, also german sacred songs (marian songs). Provenance: Tegernsee, benedictine abbey. Date: third third of the 15th century. Rism catalogue description: https://opac.rism.info/rism/Record/rism456052828"
   },
@@ -3381,7 +3523,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/view/bsb00106375?page=392%2C393",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=267"
     },
     "notes": "1490-1524"
   },
@@ -3415,7 +3558,8 @@
     "links": {
       "catalogue": "https://bilder.manuscripta-mediaevalia.de/hs/katalogseiten/HSK0240_b222_JPG.htm",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=268"
     },
     "notes": "1575, from Liesborn?"
   },
@@ -3437,7 +3581,8 @@
     "links": {
       "catalogue": "https://bilder.manuscripta-mediaevalia.de/hs/katalogseiten/HSK0535a_a040_jpg.htm",
       "images": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00035055-7",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00035055/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00035055/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=294"
     },
     "notes": null
   },
@@ -3459,7 +3604,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/en/view/bsb00093400?page=300,301",
       "images": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00046579-9",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00046579/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00046579/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=295"
     },
     "notes": null
   },
@@ -3481,7 +3627,8 @@
     "links": {
       "catalogue": "https://resolver.staatsbibliothek-berlin.de/HSP0005895F00000000",
       "images": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00109335-0",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00109335/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00109335/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=269"
     },
     "notes": null
   },
@@ -3503,7 +3650,8 @@
     "links": {
       "catalogue": "https://resolver.staatsbibliothek-berlin.de/HSP0005895F00000000",
       "images": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00109414-9",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00109414/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00109414/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=270"
     },
     "notes": null
   },
@@ -3525,7 +3673,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/view/bsb00008253?page=244%2C245",
       "images": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00060096-9",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00060096/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00060096/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=271"
     },
     "notes": null
   },
@@ -3555,7 +3704,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/view/bsb00008254?page=30%2C31",
       "images": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00079066-6",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00079066/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00079066/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=296"
     },
     "notes": null
   },
@@ -3577,7 +3727,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/view/bsb00008254?page=56%2C57",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=272"
     },
     "notes": null
   },
@@ -3599,7 +3750,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/view/bsb00008254?page=74%2C75",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=273"
     },
     "notes": null
   },
@@ -3625,7 +3777,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/view/bsb00008254?page=92%2C93",
       "images": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00026280-7",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00026280/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00026280/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=274"
     },
     "notes": null
   },
@@ -3647,7 +3800,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/view/bsb00008254?page=92%2C93",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=275"
     },
     "notes": null
   },
@@ -3677,7 +3831,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/view/bsb00008254?page=96%2C97",
       "images": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00142217-2",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00142217/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00142217/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=276"
     },
     "notes": null
   },
@@ -3699,7 +3854,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/view/bsb00046212?page=122%2C123",
       "images": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00161975-1",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00161975/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00161975/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=14"
     },
     "notes": "See Catalogue: https://opacplus.bsb-muenchen.de/title/BV037455752 Haimo von Auxerre: In apocalypsin. Date: 11th cent., 2nd quarter for the main part of the ms. The piece is an addition in the right margin of the first main folio. Difficult to give a datation but not prior to the late 12th century or early 13th since this is a poem by Ph. the Chancellor (1160?-1236). Origin: Tegernsee (benedictine abbey). Manuscript description (doesn't say a word about the musical addition): https://daten.digitale-sammlungen.de/0004/bsb00046212/images/index.html?id=00046212&groesser=&fip=193.174.98.30&no=&seite=123"
   },
@@ -3721,7 +3877,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/view/bsb00008254?page=226%2C227",
       "images": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00137260-1",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00137260/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00137260/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=277"
     },
     "notes": null
   },
@@ -3747,7 +3904,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/view/bsb00008254?page=228%2C229",
       "images": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00140034-6",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00140034/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00140034/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=278"
     },
     "notes": null
   },
@@ -3769,7 +3927,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/view/bsb00008254?page=250%2C251",
       "images": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00008249-9",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00008249/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00008249/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=279"
     },
     "notes": null
   },
@@ -3791,7 +3950,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/view/bsb00008254?page=256%2C257",
       "images": null,
-      "iiif": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00092129-6"
+      "iiif": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00092129-6",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=280"
     },
     "notes": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00092129/manifest"
   },
@@ -3825,7 +3985,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/view/bsb00008254?page=258%2C259",
       "images": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00060111-0",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00060111/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00060111/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=281"
     },
     "notes": null
   },
@@ -3847,7 +4008,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/view/bsb00008255?page=74%2C75",
       "images": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00017414-2",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00017414/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00017414/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=282"
     },
     "notes": null
   },
@@ -3873,7 +4035,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/view/bsb00067252?page=166%2C167",
       "images": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00126948-6",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00126948/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00126948/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=297"
     },
     "notes": null
   },
@@ -3895,7 +4058,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/view/bsb00008251?page=110%2C111",
       "images": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00120921-8",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00120921/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00120921/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=283"
     },
     "notes": null
   },
@@ -3917,7 +4081,8 @@
     "links": {
       "catalogue": "https://resolver.staatsbibliothek-berlin.de/HSP0005CA5D00000000",
       "images": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00106277-4",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00106277/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00106277/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=311"
     },
     "notes": null
   },
@@ -3939,7 +4104,8 @@
     "links": {
       "catalogue": "https://resolver.staatsbibliothek-berlin.de/HSP0005CA5700000000",
       "images": "https://www.digitale-sammlungen.de/en/view/bsb00106354",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00106354/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00106354/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=312"
     },
     "notes": "graduale Augsburg"
   },
@@ -3961,7 +4127,8 @@
     "links": {
       "catalogue": "https://resolver.staatsbibliothek-berlin.de/HSP0005CA5B00000000",
       "images": "https://nbn-resolving.org/urn:nbn:de:bvb:12-bsb00106358-4",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00106358/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00106358/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=313"
     },
     "notes": null
   },
@@ -3991,7 +4158,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/view/bsb00008252?page=198%2C199",
       "images": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00127829-9",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00127829/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00127829/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=284"
     },
     "notes": null
   },
@@ -4017,7 +4185,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/view/bsb00008251?page=134%2C135",
       "images": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00083095-9",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00083095/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00083095/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=285"
     },
     "notes": null
   },
@@ -4039,7 +4208,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/view/bsb00106370?page=188%2C189",
       "images": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00140156-2",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00140156/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00140156/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=17"
     },
     "notes": "Cantica canticorum cum glossis. Petrus Riga, Aurora. Date for the main parts of the ms: late 12th century or first half of the 13th. CB100 is copied as an addition, according to the printed catalogue in the 2nd half of the 13th cent. https://daten.digitale-sammlungen.de/~db/0010/bsb00106370/images/index.html Provenance: Benediktbeuren (former shelfmark Bened. 98)."
   },
@@ -4061,7 +4231,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/view/bsb00106370?page=198%2C199",
       "images": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00047291-8",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00047291/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00047291/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=286"
     },
     "notes": null
   },
@@ -4078,7 +4249,8 @@
     "links": {
       "catalogue": "https://resolver.staatsbibliothek-berlin.de/HSP0005A80200000000",
       "images": "https://www.digitale-sammlungen.de/view/bsb00085130?page=%2C1",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00085130/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00085130/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=106"
     },
     "notes": null
   },
@@ -4095,7 +4267,8 @@
     "links": {
       "catalogue": "https://resolver.staatsbibliothek-berlin.de/HSP0005A80200000000",
       "images": "https://www.digitale-sammlungen.de/view/bsb00085131?page=4%2C5",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00085131/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00085131/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=107"
     },
     "notes": null
   },
@@ -4121,7 +4294,8 @@
     "links": {
       "catalogue": "https://bilder.manuscripta-mediaevalia.de/hs/katalogseiten/HSK0535a_a150_jpg.htm",
       "images": "https://www.digitale-sammlungen.de/de/view/bsb00079147?page=,1",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00079147/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00079147/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=15"
     },
     "notes": "Tractatus de arte musica. Carmina liturgica s. hymni. Date : c. 1400. Origin: Regensburg (cathedral?) Provenance: Augustiner-Chorherrenstift Diessen (arrived there in the 15th century). RISM description https://rism.online/sources/456052945 + Göllner 1993"
   },
@@ -4147,7 +4321,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/view/bsb00008251?page=168%2C169",
       "images": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00152722-1",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00152722/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00152722/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=287"
     },
     "notes": null
   },
@@ -4169,7 +4344,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/view/bsb00008251?page=174%2C175",
       "images": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00051568-4",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00051568/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00051568/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=288"
     },
     "notes": null
   },
@@ -4191,7 +4367,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/view/bsb00008251?page=180%2C181",
       "images": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00069155-5",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00069155/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00069155/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=289"
     },
     "notes": null
   },
@@ -4213,7 +4390,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/view/bsb00008267?page=130%2C131",
       "images": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00114984-1",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00114984/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00114984/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=290"
     },
     "notes": null
   },
@@ -4235,7 +4413,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/view/bsb00008267?page=136%2C137",
       "images": "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00114996-3",
-      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00114996/manifest"
+      "iiif": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00114996/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=291"
     },
     "notes": null
   },
@@ -4261,7 +4440,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/view/bsb00008267?page=188%2C189",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=292"
     },
     "notes": null
   },
@@ -4283,7 +4463,8 @@
     "links": {
       "catalogue": "https://www.digitale-sammlungen.de/view/bsb00008267?page=216%2C217",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=293"
     },
     "notes": null
   },
@@ -4305,7 +4486,8 @@
     "links": {
       "catalogue": "https://bilder.manuscripta-mediaevalia.de/hs/katalogseiten/HSK0563_b115_jpg.htm",
       "images": "https://archiv.ub.uni-marburg.de/eb/2022/0026",
-      "iiif": "https://archiv.ub.uni-marburg.de/eb/2022/0026/manifest.json"
+      "iiif": "https://archiv.ub.uni-marburg.de/eb/2022/0026/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=265"
     },
     "notes": null
   },
@@ -4331,7 +4513,8 @@
     "links": {
       "catalogue": "https://www.handschriftencensus.de/6441",
       "images": "https://epub.ub.uni-muenchen.de/10638/1/Cim._4.pdf",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=18"
     },
     "notes": "\"Hausbuch Michaels de Leone, 2nd vol. (\"Würzburger Liederhandschrift\"). Composite ms. with Latin and German texts. Origin: Würzburg. Date: mid-14th century (c. 1345-1354). Catalogue description: https://www.handschriftencensus.de/6441"
   },
@@ -4353,7 +4536,8 @@
     "links": {
       "catalogue": "https://handschriftencensus.de/2416",
       "images": "https://nbn-resolving.org/urn:nbn:de:urmel-4749bc73-624c-4c6a-9e28-1d2126e447ac7",
-      "iiif": "https://collections.thulb.uni-jena.de/api/iiif/presentation/v2/HisBest_derivate_00001263/manifest"
+      "iiif": "https://collections.thulb.uni-jena.de/api/iiif/presentation/v2/HisBest_derivate_00001263/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=19"
     },
     "notes": "Walther von der Vogelweide. Ms. description: https://collections.thulb.uni-jena.de/receive/HisBest_cbu_00008634 Origin: Mitteldeutschland/Niederdeutschland Date: 14th century, first quarter. Das zweispaltige Doppelblatt, das nicht das innerste Doppelblatt einer Lage bildet, überliefert neben 26 Walther-Strophen auch eine vollständige (Palästinalied) und drei fragmentarische Strophen-Melodien (zu Cormeau 115; zweiter Stollen des König-Friedrich-Tones; erster Stollen des 2. Philippstones) in gotischer deutscher Choralnotation und bildet damit die \"wichtigste Quelle für Melodien Walthers\" (Horst Brunner)."
   },
@@ -4391,7 +4575,8 @@
     "links": {
       "catalogue": "https://resolver.staatsbibliothek-berlin.de/HSP0006340A00000000",
       "images": "http://digital.wlb-stuttgart.de/purl/bsz339701315",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=21"
     },
     "notes": "Cantionarium. Date: 13th century. Origin: Weingarten or (cf. Purcell-Joiner PhD 2017) Engelberg. Ms. description in print catalogue of the library: https://handschriftenportal.de/workspace?type=undefined&id=https%3A%2F%2Fiiif.ub.uni-leipzig.de%2F0000034986%2Fmanifest.json&page=183"
   },
@@ -4417,7 +4602,8 @@
     "links": {
       "catalogue": "https://resolver.staatsbibliothek-berlin.de/HSP0005FDD300000000",
       "images": "http://digital.wlb-stuttgart.de/purl/bsz319421317",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=20"
     },
     "notes": "Weingartner Liederhandschrift. Origin: Constance. Date: 1320s. Ms. description on Handschriftenportal: https://resolver.staatsbibliothek-berlin.de/HSP0005FDD300000000"
   },
@@ -4443,7 +4629,8 @@
     "links": {
       "catalogue": "https://www.hss-census-rlp.ub.uni-mainz.de/trier-ba-abt-95-nr-93/",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=298"
     },
     "notes": "Nikolaus Irsch, Der Dom zu Trier (Die Kunstdenkmäler der Rheinprovinz 13, Die Kunstdenkmäler der Stadt Trier 1,1), Düsseldorf 1931."
   },
@@ -4465,7 +4652,8 @@
     "links": {
       "catalogue": "http://bilder.manuscripta-mediaevalia.de/hs/katalogseiten/HSK0734_a276_jpg.htm",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=22"
     },
     "notes": "Provenance: S. Simeon (entered the Treves library in 1802). Composite manuscript, the last part (f. 136-159) contains \"gereimte lat. Gedichte\", copied in the 15th century.  See Keuffer, Max und Kentenich, Gottfried: Beschreibendes Verzeichnis der Handschriften der Stadtbibliothek zu Trier. Achtes Heft. Handschriften des historischen Archivs. Unveränderter Nachdruck der Ausgabe von 1914. Wiesbaden: Harrassowitz, 1973. Description in vol. 8, page 276 of the Trier Handschriftenkatalog: http://bilder.manuscripta-mediaevalia.de/hs/katalogseiten/HSK0734_a276_jpg.htm"
   },
@@ -4487,7 +4675,8 @@
     "links": {
       "catalogue": "https://diglib.hab.de/?db=mss&list=ms&id=33-1-aug-2f&catalog=Heinemann",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=300"
     },
     "notes": "Sermones, historiae rhythmicae, tractatus, hymni, preces etc. de s. Anna, de s. Maria virgine, de Jesu Christo salvatore nostro, de Jacobo mai. apostolo, de Cosmo et Damiano etc (Cod. Guelf. 33.1 Aug. 2°; Heinemann-Nr. 2338) — Signaturdokument"
   },
@@ -4509,7 +4698,8 @@
     "links": {
       "catalogue": "https://diglib.hab.de/?db=mss&list=ms&id=162-gud-lat&catalog=Milchsack",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=301"
     },
     "notes": null
   },
@@ -4531,7 +4721,8 @@
     "links": {
       "catalogue": "https://diglib.hab.de/?db=mss&list=ms&id=162-gud-lat&catalog=Milchsack&hi=Gud.%20lat.%20162",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=302"
     },
     "notes": null
   },
@@ -4566,7 +4757,8 @@
     "links": {
       "catalogue": "https://diglib.hab.de/?db=mss&list=ms&id=1099-helmst&catalog=Heinemann&hi=Helmst.%201099",
       "images": "http://diglib.hab.de/mss/1099-helmst/start.htm",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=23"
     },
     "notes": "Ms. W2 of the Notre Dame sources. Online ms. description : http://diglib.hab.de/?db=mss&list=ms&id=1099-helmst&catalog=Heinemann"
   },
@@ -4588,7 +4780,8 @@
     "links": {
       "catalogue": "https://diglib.hab.de/?db=mss&list=ms&id=1198-helmst&catalog=Heinemann&hi=Helmst.%201198",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=303"
     },
     "notes": null
   },
@@ -4614,7 +4807,8 @@
     "links": {
       "catalogue": "https://diglib.hab.de/?db=mss&list=ms&id=303-helmst&catalog=Lesser&hi=Helmst.%20303%20(337)",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=304"
     },
     "notes": null
   },
@@ -4636,7 +4830,8 @@
     "links": {
       "catalogue": "https://diglib.hab.de/?db=mss&list=ms&id=446-helmst&catalog=Lesser&hi=Helmst.%20446",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=305"
     },
     "notes": null
   },
@@ -4678,7 +4873,8 @@
     "links": {
       "catalogue": "https://diglib.hab.de/?db=mss&list=ms&id=628-helmst&catalog=Heinemann&hi=Helmst.%20628",
       "images": "http://diglib.hab.de/mss/628-helmst/start.htm",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=24"
     },
     "notes": "Manuscript W2 of the Notre Dame sources. Online description: http://diglib.hab.de/drucke/15-4f-10-1b-2/start.htm?image=00109"
   },
@@ -4700,7 +4896,8 @@
     "links": {
       "catalogue": "https://resolver.staatsbibliothek-berlin.de/HSP0005F28900000000",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=306"
     },
     "notes": null
   },
@@ -4726,7 +4923,8 @@
     "links": {
       "catalogue": "https://handschriftencensus.de/7166",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=299"
     },
     "notes": "lost after 1945"
   },
@@ -4752,7 +4950,8 @@
     "links": {
       "catalogue": null,
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=166"
     },
     "notes": "Arnamagnæan Collection, Nordisk forskningsinstitut, University of Copenhagen. 1549, parchment. Icelandic. CB 219 and CB 191 partially copied p. 12."
   },
@@ -4774,7 +4973,8 @@
     "links": {
       "catalogue": null,
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=167"
     },
     "notes": null
   },
@@ -4796,7 +4996,8 @@
     "links": {
       "catalogue": null,
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=168"
     },
     "notes": "15th cent., 1456. See Ellen Jørgensen, Catalogus codicum latinorum medii aevi bibliothecae regiae Hafniensis, fasc. II, Copenhagen, 1926, p. 261."
   },
@@ -4818,7 +5019,8 @@
     "links": {
       "catalogue": null,
       "images": "http://pares.mcu.es/ParesBusquedas20/catalogo/show/2322041?nm",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=34"
     },
     "notes": null
   },
@@ -4840,7 +5042,8 @@
     "links": {
       "catalogue": null,
       "images": "http://pares.mcu.es/ParesBusquedas20/catalogo/show/2323679?nm",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=33"
     },
     "notes": null
   },
@@ -4874,7 +5077,8 @@
     "links": {
       "catalogue": "https://www.diamm.ac.uk/sources/857/",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=356"
     },
     "notes": "Codex Las Huelgas"
   },
@@ -4896,7 +5100,8 @@
     "links": {
       "catalogue": null,
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=358"
     },
     "notes": "HS: s. 14, fol. 9v, Üb.: Incipit de bona gubernacione hominis. Impossible to find in catalogues of the Escorial. Patrum latinorum Hispaniensis, S. 469; Nachforschungen nach der Hs., die L. Bieler 1968 anstellte, blieben erfolglos"
   },
@@ -4918,7 +5123,8 @@
     "links": {
       "catalogue": null,
       "images": "https://rbme.patrimonionacional.es/s/rbme/item/14308#?xywh=-1520%2C-130%2C4693%2C2598",
-      "iiif": "https://rbdigital.realbiblioteca.es/files/manifests/esc_Z-II-2.json"
+      "iiif": "https://rbdigital.realbiblioteca.es/files/manifests/esc_Z-II-2.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=35"
     },
     "notes": "Codex de Cardona; Fuero Juzgo"
   },
@@ -4956,7 +5162,8 @@
     "links": {
       "catalogue": "https://catalogo.bne.es/permalink/34BNE_INST/95vni4/alma991002378829708606",
       "images": "http://bdh-rd.bne.es/viewer.vm?id=0000005661&page=1",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=37"
     },
     "notes": "One of the main Notre Dame sources. Sigle RISM = Ma, Sigle HS = T. Origin : Toledo. Datation : 13th century. See description here: https://www.diamm.ac.uk/sources/879/#/"
   },
@@ -4978,7 +5185,8 @@
     "links": {
       "catalogue": "https://catalogo.bne.es/discovery/fulldisplay?docid=alma991026561199708606&context=L&vid=34BNE_INST:CATALOGO&lang=es&search_scope=MyInstitution&adaptor=Local%20Search%20Engine&tab=LibraryCatalog&query=any,contains,MSS%2F6463",
       "images": "https://bnedigital.bne.es/bd/card?id=ecf99543-f539-40fd-9593-8c305698fc1c",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=357"
     },
     "notes": null
   },
@@ -5004,7 +5212,8 @@
     "links": {
       "catalogue": "http://hdl.handle.net/10366/126519",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=38"
     },
     "notes": "Origin: France? Bifolio with music pieces added to an incomplete copy of the Historia scholastica by Petrus Comestor, chancellor of Notre-Dame of Paris in the 1160s. Contains four monophonic conducti and one two-part motet, all belonging to the Notre-Dame repertoire. Most of the texts have medieval attribution to Philippe the Chancellor (d. 1236) in other sources. The manuscript does not seem to have originated in Spain. In fact, both handwritings do not display Spanish features and are rather closer to French scripts of the 13th century. See description in https://www.diamm.ac.uk/sources/3967/#/ Bevilacque:  \"messine neumes\". Note CC: ?? The axis of the notation and the shapes of the neumes are not at all lotharingian."
   },
@@ -5030,7 +5239,8 @@
     "links": {
       "catalogue": "https://archive.org/details/cataloguegnr27fran/page/208/mode/2up",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=169"
     },
     "notes": "14th cent., 1st half. Chartreuse de Villeneuve-lès-Avignon. Collection with De Miseria humanae conditionis and poems. See Léon Honoré Labande, Catalogue sommaire des manuscrits de la bibliothèque d'Avignon (Musée-Calvet), Avignon, 1802, p. 41 : https://www.digitale-sammlungen.de/view/bsb11577814?page=52%2C53. Not digitised: https://arca.irht.cnrs.fr/ark:/63955/md32d791sj0v"
   },
@@ -5052,7 +5262,8 @@
     "links": {
       "catalogue": "https://ccfr.bnf.fr/portailccfr/ark:/16871/004D01050017",
       "images": "https://cecilia.mediatheques.grand-albigeois.fr/idurl/1/119",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=39"
     },
     "notes": "Diurnale-rituale. Provenance: Albi cathedral, chapter library. Notation: diastematic neumes, Aquitanian, c clef, custos"
   },
@@ -5074,7 +5285,8 @@
     "links": {
       "catalogue": "https://emmsm.unicaen.fr/emmsm/bvmsm/Avranches/Manuscrits/01-BVMSM-Avranches_mss.xml/Avranches_BM_213.html",
       "images": "https://emmsm.unicaen.fr/emmsm/bvmsm/mirador/?link=https://emmsm.unicaen.fr/manifests/Avranches_BM_213.json&canvasId=&canvasIndex=57",
-      "iiif": "https://emmsm.unicaen.fr/manifests/Avranches_BM_213.json"
+      "iiif": "https://emmsm.unicaen.fr/manifests/Avranches_BM_213.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=171"
     },
     "notes": null
   },
@@ -5096,7 +5308,8 @@
     "links": {
       "catalogue": "https://emmsm.unicaen.fr/emmsm/bvmsm/Avranches/Manuscrits/01-BVMSM-Avranches_mss.xml/Avranches_BM_66.html ",
       "images": "https://emmsm.unicaen.fr/emmsm/bvmsm/mirador/?link=https://emmsm.unicaen.fr/manifests/Avranches_BM_66.json",
-      "iiif": "https://emmsm.unicaen.fr/manifests/Avranches_BM_66.json"
+      "iiif": "https://emmsm.unicaen.fr/manifests/Avranches_BM_66.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=170"
     },
     "notes": "See CGM: https://archive.org/details/cataloguegnrald03natigoog/page/38/mode/2up"
   },
@@ -5118,7 +5331,8 @@
     "links": {
       "catalogue": "https://archive.org/details/cataloguegnr23fran/page/158/mode/2up",
       "images": "https://arca.irht.cnrs.fr/ark:/63955/md90dv142f3k",
-      "iiif": "https://api.irht.cnrs.fr/ark:/63955/fnxdzwmdqu0k/manifest.json"
+      "iiif": "https://api.irht.cnrs.fr/ark:/63955/fnxdzwmdqu0k/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=172"
     },
     "notes": "14th cent. See CGM = https://archive.org/details/cataloguegnr23fran/page/158/mode/2up"
   },
@@ -5140,7 +5354,8 @@
     "links": {
       "catalogue": "https://archive.org/details/cataloguegnr17fran/page/172/mode/2up",
       "images": "https://arca.irht.cnrs.fr/ark:/63955/md88cf95mm5z",
-      "iiif": "https://api.irht.cnrs.fr/ark:/63955/fuqx9ax74h7j/manifest.json"
+      "iiif": "https://api.irht.cnrs.fr/ark:/63955/fuqx9ax74h7j/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=173"
     },
     "notes": "Partial digitisation only"
   },
@@ -5162,7 +5377,8 @@
     "links": {
       "catalogue": "https://portail.biblissima.fr/fr/ark:/43093/mdata26fc6176ceaa6c415d9de5e5391523f968e6423a",
       "images": "https://arca.irht.cnrs.fr/ark:/63955/md096682x62d",
-      "iiif": "https://portail.biblissima.fr/iiif/collection/ark:/43093/mdata26fc6176ceaa6c415d9de5e5391523f968e6423a"
+      "iiif": "https://portail.biblissima.fr/iiif/collection/ark:/43093/mdata26fc6176ceaa6c415d9de5e5391523f968e6423a",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=174"
     },
     "notes": null
   },
@@ -5184,7 +5400,8 @@
     "links": {
       "catalogue": "https://chartres.irht.cnrs.fr/fr/manuscrits/chartres-bm-ms-223",
       "images": "https://arca.irht.cnrs.fr/ark:/63955/md731257dd35",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=41"
     },
     "notes": "Manuscript destroyed in 1944. Pictures of fragments on the IRHT website, but nothing survives from the fol. with CB 119 except a photography taken by Yves Delaporte (1927) and held at the Bibliothèque diocésaine of Chartres / Solesmes. Composite manuscript, add. on f. 66v dated c. 1300. Provenance: Chartres cathedral, chapter library. Notation: Breton neumes, four-line staff, f clef. Some West Frankish neumes mixed with the Breton forms (clivis). Description of the ms. in the CGM: https://ccfr.bnf.fr/portailccfr/jsp/index_view_direct_anonymous.jsp?record=eadcgm:EADC:D1701128, online catalogue of the Chartres manuscripts: https://www.manuscrits-de-chartres.fr//fr/manuscrits/chartres-bm-ms-223"
   },
@@ -5206,7 +5423,8 @@
     "links": {
       "catalogue": "https://archive.org/details/catalogue05fran/page/604/mode/2up",
       "images": "https://arca.irht.cnrs.fr/ark:/63955/md214m90h24q",
-      "iiif": "https://api.irht.cnrs.fr/ark:/63955/fiqt9lwqle6n/manifest.json"
+      "iiif": "https://api.irht.cnrs.fr/ark:/63955/fiqt9lwqle6n/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=176"
     },
     "notes": null
   },
@@ -5232,7 +5450,8 @@
     "links": {
       "catalogue": "https://archive.org/details/catalogue05fran/page/626/mode/2up",
       "images": "https://arca.irht.cnrs.fr/ark:/63955/md62s4655p3z",
-      "iiif": "https://api.irht.cnrs.fr/ark:/63955/f5q6lpiv9vqq/manifest.json"
+      "iiif": "https://api.irht.cnrs.fr/ark:/63955/f5q6lpiv9vqq/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=40"
     },
     "notes": "JOHANNES DAMASCENUS (Ps.), Vita ss. Barlaam et Josaphat, trad. anon. ; Translatio sancti Jacobi apostoli ; BEDA ; etc. Provenance: a cistercian abbey (https://initiale.irht.cnrs.fr/codex/1470) Reproduction IRHT Arca (scan from microfilm)."
   },
@@ -5254,7 +5473,8 @@
     "links": {
       "catalogue": "https://archive.org/details/catalogue05fran/page/658/mode/2up",
       "images": "https://arca.irht.cnrs.fr/ark:/63955/md03cz30rp28",
-      "iiif": "https://api.irht.cnrs.fr/ark:/63955/fzyvlcps33u2/manifest.json"
+      "iiif": "https://api.irht.cnrs.fr/ark:/63955/fzyvlcps33u2/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=177"
     },
     "notes": null
   },
@@ -5276,7 +5496,8 @@
     "links": {
       "catalogue": "https://archive.org/details/catalogue05fran/page/556/mode/2up",
       "images": "https://arca.irht.cnrs.fr/ark:/63955/md91fj238b1t",
-      "iiif": "https://api.irht.cnrs.fr/ark:/63955/f1khbcv2ym0h/manifest.json"
+      "iiif": "https://api.irht.cnrs.fr/ark:/63955/f1khbcv2ym0h/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=175"
     },
     "notes": null
   },
@@ -5298,7 +5519,8 @@
     "links": {
       "catalogue": "https://archive.org/details/cataloguegnrald01natigoog/page/166/mode/2up",
       "images": "https://arca.irht.cnrs.fr/ark:/63955/md46qz20t02w",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=178"
     },
     "notes": "12th cent. Ms. with Isidore's Etymologies. Partial digitisation only"
   },
@@ -5320,7 +5542,8 @@
     "links": {
       "catalogue": "https://archive.org/details/cataloguegnrald01natigoog/page/202/mode/2up",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=182"
     },
     "notes": null
   },
@@ -5342,7 +5565,8 @@
     "links": {
       "catalogue": "https://archive.org/details/cataloguegnrald01natigoog/page/486/mode/2up",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=179"
     },
     "notes": null
   },
@@ -5364,7 +5588,8 @@
     "links": {
       "catalogue": "https://archive.org/details/cataloguegnrald01natigoog/page/500/mode/2up",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=180"
     },
     "notes": null
   },
@@ -5386,7 +5611,8 @@
     "links": {
       "catalogue": "https://archive.org/details/cataloguegnrald01natigoog/page/636/mode/2up",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=181"
     },
     "notes": null
   },
@@ -5412,7 +5638,8 @@
     "links": {
       "catalogue": "https://archive.org/details/catalogueg8502fran/page/402/mode/2up",
       "images": "https://www.diamm.ac.uk/sources/3868/#/images",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=42"
     },
     "notes": "Composite manuscript, contains Sermons; patristic and classical excerpts; proverbs; computational table; Latin songs. Notation: West-Frankish neumes on red four-line staves, c, g, clefs. Biblio: Brewer, Charles Everett. 2013. Two Fragmentary Latin Song Collections from Thirteenth-Century Normandy. Cantus Planus: Papers read at the 15th meeting [I.M.S. Study Group on Chant] Dobogókő, Hungary 2009, I:315-38. Ottawa: The Institute for Mediæval Music. Jeudy, Colette, and Yves-François Riou (editors). 1989. Manuscrits classiques latins des bibliothèques publiques de France.  Paris: CNRS. Pages: vol. 1: 622-628. The description of the ms. in DIAMM is incomplete and partly wrong: https://www.diamm.ac.uk/sources/3868/#/ There is actually no polyphony on fols. 2v to 6. The Inventory is incomplete: https://www.diamm.ac.uk/sources/3868/#/inventory. According to DIAMM: Origin: England. Owner: Lyre abbey. Copied by several hands; material is arranged with distinct layouts and inconsistent quire numbering. May be connected to English dependencies of Lyre Abbey (notes of English names and a colophon recorded travel to England in 1246) CGM indicates the presence of \"hymnes, avec musique notée\" (f. 2v-6) - Dic qui gaudes prosperis et veste purpurea - Ego mundi timens naufragium - Ave, virgo Maria, Dei plena gratia - Planctus ante nescia - Licet eger cum egrotis - Est tonus sic, ut, re, ut, aut re, mi, re"
   },
@@ -5434,7 +5661,8 @@
     "links": {
       "catalogue": "https://archive.org/details/catalogueg8502fran/page/422/mode/2up",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=43"
     },
     "notes": "Notation: square notation, still close to the \"petits-carrés liés\" type, red four-line staves, c, g clefs. A bit later than F-EV lat. 2, but maybe also of English origin? Composite manuscript, according to IRHT/Arca (https://arca.irht.cnrs.fr/ark:/63955/md70zp38wn2x):\"Hymni, cum neumis ; PHILIPPUS CANCELLARIUS, Sermones abbreviati ; GREGORIUS ; AUGUSTINUS ; etc.\"CGM description: https://ccfr.bnf.fr/portailccfr/jsp/index_view_direct_anonymous.jsp?record=eadcgm:EADC:D08140238"
   },
@@ -5456,7 +5684,8 @@
     "links": {
       "catalogue": "https://archive.org/details/cataloguegnrald01livrgoog/page/448/mode/2up",
       "images": "https://arca.irht.cnrs.fr/ark:/63955/md95j9602g2g",
-      "iiif": "https://api.irht.cnrs.fr/ark:/63955/ft7i660vghah/manifest.json"
+      "iiif": "https://api.irht.cnrs.fr/ark:/63955/ft7i660vghah/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=44"
     },
     "notes": "Graduale of Alienor of Brittany. Provenance and use: Notre-Dame of Fontevraud, Fontevraud abbey. Notation: square notation, four red lines, c and F clefs, b flat"
   },
@@ -5478,7 +5707,8 @@
     "links": {
       "catalogue": "https://archive.org/details/cataloguegnr301fran/page/166/mode/2up",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=45"
     },
     "notes": "Seen 30.03.24, photos taken in person. Miscellanea (devotion, spirituality). Provenance: Notre Dame of Clairvaux (cistercian). Origin: France, East. A few reproductions here: https://arca.irht.cnrs.fr/ark:/63955/md67wm118346, CGM catalogue: https://ccfr.bnf.fr/portailccfr/jsp/index_view_direct_anonymous.jsp?record=eadcgm:EADC:D33A11487"
   },
@@ -5500,7 +5730,8 @@
     "links": {
       "catalogue": "https://archive.org/details/catalogue05fran/page/222/mode/2up",
       "images": "https://arca.irht.cnrs.fr/ark:/63955/md46d217r45k",
-      "iiif": "https://api.irht.cnrs.fr/ark:/63955/fgvc1i698pc6/manifest.json"
+      "iiif": "https://api.irht.cnrs.fr/ark:/63955/fgvc1i698pc6/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=184"
     },
     "notes": "15th cent. Célestins de Metz"
   },
@@ -5522,7 +5753,8 @@
     "links": {
       "catalogue": "https://archive.org/details/cataloguegnr15fran/page/96/mode/2up",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=183"
     },
     "notes": "14th cent. "
   },
@@ -5544,7 +5776,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc84177t",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b55006913x",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b55006913x/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b55006913x/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=61"
     },
     "notes": "Chansonnier. Catalogue description: https://archivesetmanuscrits.bnf.fr/ark:/12148/cc84177t"
   },
@@ -5566,7 +5799,8 @@
     "links": {
       "catalogue": "https://archive.org/details/cataloguedesman08funcgoog/page/160/mode/2up",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=60"
     },
     "notes": "Manuscript containing Pierre Riga's Aurora. CB008 placed on the very last folio of the manuscript. Manuscript description: https://archivesetmanuscrits.bnf.fr/ark:/12148/cc801416"
   },
@@ -5588,7 +5822,8 @@
     "links": {
       "catalogue": "https://calames.abes.fr/pub/mazarine.aspx#details?id=MAZA14400",
       "images": "https://bibnum.institutdefrance.fr/ark:/61562/mz26790",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=186"
     },
     "notes": "Description plus complète dans CGM : https://archive.org/details/cataloguedesma01bibl/page/500/mode/2up"
   },
@@ -5614,7 +5849,8 @@
     "links": {
       "catalogue": "https://calames.abes.fr/pub/mazarine.aspx#details?id=MAZC11863",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=185"
     },
     "notes": "Recueil de poésies latines, 14th cent.  CGM https://archive.org/details/cataloguedesmanu03pari/page/210/mode/2up"
   },
@@ -5631,7 +5867,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc43802t",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b60007945",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=51"
     },
     "notes": "Chansonnier de Noailles, 13th cent."
   },
@@ -5661,7 +5898,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc45158c",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b8454675g",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b8454675g/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b8454675g/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=52"
     },
     "notes": "Manuscript of the Roman de Fauvel."
   },
@@ -5683,7 +5921,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc51652b",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b60009580",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b60009580/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b60009580/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=57"
     },
     "notes": "Hebet sydus / Roter mund ist said to have the same form than CB151, so it has been considered as possibly sung on the same Quand je voi l'erbe melody. Chansonnier de Saint-Germain-des-Prés. Catalogue description: https://archivesetmanuscrits.bnf.fr/ark:/12148/cc51652b"
   },
@@ -5700,7 +5939,8 @@
     "links": {
       "catalogue": " https://archivesetmanuscrits.bnf.fr/ark:/12148/cc510924",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b84192440",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=50"
     },
     "notes": "Manuscrit du Roi. Catalogue description: https://archivesetmanuscrits.bnf.fr/ark:/12148/cc510924"
   },
@@ -5722,7 +5962,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc59066k",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b6000946s",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b6000946s/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b6000946s/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=54"
     },
     "notes": "Versarium Saint-Martial de Limoges. Notation: Aquitanian neumes, nearly diastematic. Catalogue description: https://archivesetmanuscrits.bnf.fr/ark:/12148/cc59066k"
   },
@@ -5760,7 +6001,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc73290g",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b90667289",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90667289/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90667289/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=49"
     },
     "notes": "This is a parallel source of items transmitted only without melody. Manuscript P of Hilka / Schumann. Composite manuscript, late 13th century. Catalogue description: https://archivesetmanuscrits.bnf.fr/ark:/12148/cc73290g"
   },
@@ -5782,7 +6024,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc74492f",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b107215744",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b107215744/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b107215744/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=187"
     },
     "notes": "Composite ms., 13th cent. "
   },
@@ -5804,7 +6047,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc74511q",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b90683704",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90683704/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90683704/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=188"
     },
     "notes": null
   },
@@ -5826,7 +6070,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc75493t",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b100343505",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b100343505/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b100343505/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=189"
     },
     "notes": null
   },
@@ -5848,7 +6093,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc756523",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b90661287",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90661287/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90661287/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=190"
     },
     "notes": null
   },
@@ -5870,7 +6116,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc75722n",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b90670160",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90670160/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90670160/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=208"
     },
     "notes": null
   },
@@ -5896,7 +6143,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc75844q",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b10033137c",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10033137c/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10033137c/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=191"
     },
     "notes": "1270. Grécisme glosé."
   },
@@ -5918,7 +6166,8 @@
     "links": {
       "catalogue": "http://archivesetmanuscrits.bnf.fr/ark:/12148/cc75850z",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b8432457p",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b8432457p/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b8432457p/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=53"
     },
     "notes": "Composite manuscript, 12-14th cent. 13th century for the musical items specified here. Origin: France, North. Provenance: Paris, St.-Victor abbey. Catalogue description: https://archivesetmanuscrits.bnf.fr/ark:/12148/cc73290g"
   },
@@ -5940,7 +6189,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc75866m",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b90672514",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90672514/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90672514/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=209"
     },
     "notes": null
   },
@@ -5962,7 +6212,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc75874b",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b10032860s",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10032860s/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10032860s/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=58"
     },
     "notes": "In the previous and following folios there are other pieces notated with small square notation or even some late sort of French neumes on staves (15-16 cent.), particularly a prose for St. Victor (for the susceptio of his relics, 17 june): De profundis proclamemus et devote collaudemus... (f. 236). Composite manuscript. Provenance: Paris, St. Victor abbey. Catalogue description: https://archivesetmanuscrits.bnf.fr/ark:/12148/cc75874b"
   },
@@ -5984,7 +6235,8 @@
     "links": {
       "catalogue": "http://archivesetmanuscrits.bnf.fr/ark:/12148/cc76681m",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b52504709d",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b52504709d/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b52504709d/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=192"
     },
     "notes": null
   },
@@ -6006,7 +6258,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc76725h",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b90766858",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90766858/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90766858/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=210"
     },
     "notes": null
   },
@@ -6028,7 +6281,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc59784q/cd0e272",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=211"
     },
     "notes": null
   },
@@ -6050,7 +6304,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc693126",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b10507283v",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10507283v/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10507283v/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=212"
     },
     "notes": null
   },
@@ -6072,7 +6327,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc59812z",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b9078168n",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b9078168n/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b9078168n/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=193"
     },
     "notes": null
   },
@@ -6094,7 +6350,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc60680f",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b90724660",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90724660/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90724660/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=213"
     },
     "notes": null
   },
@@ -6120,7 +6377,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc61094q",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b104642391",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=47"
     },
     "notes": null
   },
@@ -6142,7 +6400,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc61417g",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b52522800p",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b52522800p/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b52522800p/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=59"
     },
     "notes": "Composite manuscript, \" Miscellanea theologica\" Catalogue description: https://archivesetmanuscrits.bnf.fr/ark:/12148/cc61417g"
   },
@@ -6164,7 +6423,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc614796",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b10507222x",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10507222x/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10507222x/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=55"
     },
     "notes": "This manuscript is one of the Aquitanian versaria containing Nova cantica and polyphonic pieces. Catalogue description: https://archivesetmanuscrits.bnf.fr/ark:/12148/cc614796 Notation: Aquitanian neumes, four dry-point lines, c and f clefs."
   },
@@ -6186,7 +6446,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc615834",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b10033327q",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10033327q/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10033327q/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=48"
     },
     "notes": "Bernardus Morlanensis et alii, Versus ad honorem b. Mariae. Catalogue description: https://archivesetmanuscrits.bnf.fr/ark:/12148/cc615834"
   },
@@ -6224,7 +6485,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc61666m",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b52502489w",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b52502489w/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b52502489w/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=56"
     },
     "notes": "This manuscript is one of the Aquitanian versaria containing Nova cantica and polyphonic pieces. Catalogue description: https://archivesetmanuscrits.bnf.fr/ark:/12148/cc61666m Notation: Aquitanian neumes, dry-point lines, c and f clefs."
   },
@@ -6246,7 +6508,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc62872b",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b9065949v",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b9065949v/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b9065949v/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=194"
     },
     "notes": null
   },
@@ -6268,7 +6531,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc63083j",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b10033038f",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10033038f/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10033038f/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=195"
     },
     "notes": null
   },
@@ -6298,7 +6562,8 @@
     "links": {
       "catalogue": "https://gallica.bnf.fr/ark:/12148/btv1b100346007",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b100346007",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b100346007/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b100346007/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=46"
     },
     "notes": "Composite manuscript, 14th cent. Manuscript description: https://archivesetmanuscrits.bnf.fr/ark:/12148/cc63756v Black & white reproduction only."
   },
@@ -6320,7 +6585,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc640354",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b10721271n",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10721271n/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10721271n/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=214"
     },
     "notes": null
   },
@@ -6342,7 +6608,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc64204m",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b9066508v",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b9066508v/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b9066508v/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=109"
     },
     "notes": "additions notation mixte franque-lotharingienne"
   },
@@ -6364,7 +6631,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc64840h",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b90783549",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90783549/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b90783549/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=196"
     },
     "notes": "1403"
   },
@@ -6386,7 +6654,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc675150/ca59717913723701",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b10035876x",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10035876x/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10035876x/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=197"
     },
     "notes": null
   },
@@ -6408,7 +6677,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc67702d",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b10028438c",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10028438c/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10028438c/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=198"
     },
     "notes": null
   },
@@ -6430,7 +6700,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc67707m",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=199"
     },
     "notes": "14th cent. Not digitized."
   },
@@ -6456,7 +6727,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc677733",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b10033260v",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10033260v/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10033260v/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=200"
     },
     "notes": null
   },
@@ -6478,7 +6750,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc677839",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b10034689k",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10034689k/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10034689k/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=201"
     },
     "notes": null
   },
@@ -6500,7 +6773,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc776659",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b9076695n",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b9076695n/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b9076695n/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=202"
     },
     "notes": null
   },
@@ -6522,7 +6796,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc69850d",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b10032253f",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10032253f/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10032253f/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=203"
     },
     "notes": null
   },
@@ -6552,7 +6827,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc69865t",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b10033677x",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10033677x/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10033677x/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=204"
     },
     "notes": null
   },
@@ -6574,7 +6850,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc70058t",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b10035326z",
-      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10035326z/manifest.json"
+      "iiif": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10035326z/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=205"
     },
     "notes": null
   },
@@ -6596,7 +6873,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc70400j",
       "images": "https://gallica.bnf.fr/ark:/12148/btv1b52512915d",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=206"
     },
     "notes": null
   },
@@ -6618,7 +6896,8 @@
     "links": {
       "catalogue": "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc71155d",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=207"
     },
     "notes": "14th cent. Juste a quire. Not digitized."
   },
@@ -6640,7 +6919,8 @@
     "links": {
       "catalogue": "https://calames.abes.fr/pub/#details?id=UNIA10380",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=63"
     },
     "notes": "The catalogue entry says: \"vers contre les symoniaques. 24 vers. Le Christ s'adresse à l'Eglise corrompue. The piece is followed (f. 93v) by the last item of the ms., prose Gaude, Cosma cum germano\" for St. Cosmas and Damian. Manuscript containing Gregorius' Dialogi (patristic). Origin: France, North (Paris) Datation: last quarter of 15th cent. or early 16th century. Manuscript description: https://initiale.irht.cnrs.fr/codex/10709, https://calames.abes.fr/pub/#details?id=UNIA10380"
   },
@@ -6662,7 +6942,8 @@
     "links": {
       "catalogue": "https://archive.org/details/cataloguegnr011886fran/page/n427/mode/2up",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=220"
     },
     "notes": null
   },
@@ -6684,7 +6965,8 @@
     "links": {
       "catalogue": "https://archive.org/details/cataloguegnr011886fran/page/n133/mode/2up",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=221"
     },
     "notes": null
   },
@@ -6706,7 +6988,8 @@
     "links": {
       "catalogue": "https://archive.org/details/cataloguegnr011886fran/page/n217/mode/2up",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=222"
     },
     "notes": null
   },
@@ -6728,7 +7011,8 @@
     "links": {
       "catalogue": "https://archive.org/details/cataloguegnr011886fran/page/n239/mode/2up",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=64"
     },
     "notes": "This piece follows to other Marian chants (Mira sunt prodigia and Virgo gaudet filio). The manuscript is a collection of \"Opuscula theologica\". Description in CGM: https://ccfr.bnf.fr/portailccfr/jsp/index_view_direct_anonymous.jsp?record=eadcgm:EADC:D08A11706 Notation: Diastematic neumes, West-Frankish, red ink four-line staves, clefs c, f, g and a."
   },
@@ -6750,7 +7034,8 @@
     "links": {
       "catalogue": "https://archive.org/details/cataloguegnr38fran/page/104/mode/2up",
       "images": "https://arca.irht.cnrs.fr/ark:/63955/rer3xop9fhve",
-      "iiif": "https://api.irht.cnrs.fr/ark:/63955/f6u8v3eye3k1/manifest.json"
+      "iiif": "https://api.irht.cnrs.fr/ark:/63955/f6u8v3eye3k1/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=216"
     },
     "notes": null
   },
@@ -6784,7 +7069,8 @@
     "links": {
       "catalogue": "https://archive.org/details/cataloguegn39fran/page/398/mode/2up",
       "images": "https://arca.irht.cnrs.fr/ark:/63955/roswmnqxoeyy",
-      "iiif": "https://api.irht.cnrs.fr/ark:/63955/fynfj1w30mdt/manifest.json"
+      "iiif": "https://api.irht.cnrs.fr/ark:/63955/fynfj1w30mdt/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=217"
     },
     "notes": null
   },
@@ -6806,7 +7092,8 @@
     "links": {
       "catalogue": "https://archive.org/details/cataloguegn39fran/page/82/mode/2up",
       "images": "https://arca.irht.cnrs.fr/ark:/63955/r9umhjpokz4d",
-      "iiif": "https://api.irht.cnrs.fr/ark:/63955/fzi4hm4nnd9y/manifest.json"
+      "iiif": "https://api.irht.cnrs.fr/ark:/63955/fzi4hm4nnd9y/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=218"
     },
     "notes": null
   },
@@ -6828,7 +7115,8 @@
     "links": {
       "catalogue": "https://archive.org/details/cataloguegn39fran/page/88/mode/2up",
       "images": "https://arca.irht.cnrs.fr/ark:/63955/re30opfmv58k",
-      "iiif": "https://api.irht.cnrs.fr/ark:/63955/ffs5w2u9o26n/manifest.json"
+      "iiif": "https://api.irht.cnrs.fr/ark:/63955/ffs5w2u9o26n/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=219"
     },
     "notes": null
   },
@@ -6850,7 +7138,8 @@
     "links": {
       "catalogue": "https://archive.org/details/cataloguegnr06fran/page/308/mode/2up",
       "images": "https://arca.irht.cnrs.fr/ark:/63955/rip7bgdgjpq5",
-      "iiif": "https://api.irht.cnrs.fr/ark:/63955/fn852e1hbav9/manifest.json"
+      "iiif": "https://api.irht.cnrs.fr/ark:/63955/fn852e1hbav9/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=225"
     },
     "notes": null
   },
@@ -6872,7 +7161,8 @@
     "links": {
       "catalogue": "https://archive.org/details/cataloguegn47fran/page/32/mode/2up",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=226"
     },
     "notes": null
   },
@@ -6902,7 +7192,8 @@
     "links": {
       "catalogue": "https://archive.org/details/cataloguegnrald00natgoog/page/64/mode/2up",
       "images": "https://arca.irht.cnrs.fr/ark:/63955/rqyrp94ta3mt",
-      "iiif": "https://api.irht.cnrs.fr/ark:/63955/fxvdhgxie2tk/manifest.json"
+      "iiif": "https://api.irht.cnrs.fr/ark:/63955/fxvdhgxie2tk/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=223"
     },
     "notes": null
   },
@@ -6928,7 +7219,8 @@
     "links": {
       "catalogue": "https://archive.org/details/cataloguegnrald00natgoog/page/172/mode/2up",
       "images": "https://arca.irht.cnrs.fr/ark:/63955/r1xifbbuhp40",
-      "iiif": "https://api.irht.cnrs.fr/ark:/63955/fagaqlqg5bh5/manifest.json"
+      "iiif": "https://api.irht.cnrs.fr/ark:/63955/fagaqlqg5bh5/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=224"
     },
     "notes": null
   },
@@ -6950,7 +7242,8 @@
     "links": {
       "catalogue": "https://portail.mediatheque.grand-troyes.fr/iguana/www.main.cls?surl=search&p=*#recordId=2.682&srchDb=2",
       "images": "https://portail.mediatheque.grand-troyes.fr/iguana/www.main.cls?surl=search&p=*#recordId=2.682",
-      "iiif": "https://portail.mediatheque-jacques-chirac.fr/iguana/iiif/2_682/manifest"
+      "iiif": "https://portail.mediatheque-jacques-chirac.fr/iguana/iiif/2_682/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=66"
     },
     "notes": "13th century (the main manuscript). Provenance: Clairvaux (mentioned in a catalogue dated 1472 + ex-libris on f. 112v \"Liber Sancte Marie Clarevallis\". Catalogue CGM:  https://ccfr.bnf.fr/portailccfr/jsp/index_view_direct_anonymous.jsp?record=eadcgm:EADC:D02B10609 Online description with the digital reproduction: https://portail.mediatheque.grand-troyes.fr/iguana/www.main.cls?surl=search#RecordId=2.682 A fragment a four folios at the front (A, B) and back (C, D) of the manuscript contain musical pieces prepared to receive polyphonic notation but the notation was not made. CB131 is on the fol. Cv. This fragment The other conductus present in the fragment are: Ar Salvatoris hodie sanguis pregustatur, Av De nature fracto iure, 113r-v (=Cr-v) Flos de spina procreatur, 114r-v (=Dr-v) Hac in die Gedeonis"
   },
@@ -6972,7 +7265,8 @@
     "links": {
       "catalogue": "https://archive.org/details/cataloguegnrald10livrgoog/page/640/mode/2up",
       "images": "https://arca.irht.cnrs.fr/ark:/63955/rmvwjn36vqt9",
-      "iiif": "https://api.irht.cnrs.fr/ark:/63955/flee2qw29t8c/manifest.json"
+      "iiif": "https://api.irht.cnrs.fr/ark:/63955/flee2qw29t8c/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=227"
     },
     "notes": null
   },
@@ -6994,7 +7288,8 @@
     "links": {
       "catalogue": "https://archive.org/details/cataloguegnr13fran/page/24/mode/2up",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=228"
     },
     "notes": "ms. destroyed during World War II"
   },
@@ -7016,7 +7311,8 @@
     "links": {
       "catalogue": "https://www.doria.fi/handle/10024/33333?show=full",
       "images": "https://digi.kansalliskirjasto.fi/teos/binding/2137915?page=1",
-      "iiif": "https://digi.kansalliskirjasto.fi/api/iiif/2137915/manifest"
+      "iiif": "https://digi.kansalliskirjasto.fi/api/iiif/2137915/manifest",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=454"
     },
     "notes": "Piae cantiones ecclesiasticae et scholasticae (1582)"
   },
@@ -7038,7 +7334,8 @@
     "links": {
       "catalogue": "https://parker.stanford.edu/parker/catalog/vj611cw9996/metadata",
       "images": "https://parker.stanford.edu/parker/catalog/vj611cw9996",
-      "iiif": "https://dms-data.stanford.edu/data/manifests/Parker/vj611cw9996/manifest.json"
+      "iiif": "https://dms-data.stanford.edu/data/manifests/Parker/vj611cw9996/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=381"
     },
     "notes": null
   },
@@ -7060,7 +7357,8 @@
     "links": {
       "catalogue": "https://parker.stanford.edu/parker/catalog/xq358rn9921/metadata",
       "images": "https://parker.stanford.edu/parker/catalog/xq358rn9921",
-      "iiif": "https://dms-data.stanford.edu/data/manifests/Parker/xq358rn9921/manifest.json"
+      "iiif": "https://dms-data.stanford.edu/data/manifests/Parker/xq358rn9921/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=67"
     },
     "notes": null
   },
@@ -7090,7 +7388,8 @@
     "links": {
       "catalogue": "https://parker.stanford.edu/parker/catalog/bc961dv0378",
       "images": "https://parker.stanford.edu/parker/catalog/bc961dv0378",
-      "iiif": "https://dms-data.stanford.edu/data/manifests/Parker/bc961dv0378/manifest.json"
+      "iiif": "https://dms-data.stanford.edu/data/manifests/Parker/bc961dv0378/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=382"
     },
     "notes": null
   },
@@ -7112,7 +7411,8 @@
     "links": {
       "catalogue": "https://parker.stanford.edu/parker/catalog/sw561ph9670",
       "images": "purl.stanford.edu/sw561ph9670",
-      "iiif": "https://dms-data.stanford.edu/data/manifests/Parker/sw561ph9670/manifest.json"
+      "iiif": "https://dms-data.stanford.edu/data/manifests/Parker/sw561ph9670/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=383"
     },
     "notes": null
   },
@@ -7134,7 +7434,8 @@
     "links": {
       "catalogue": "https://www.mirabileweb.it/manuscript/cambridge-clare-college-14-(kk-4-1-n-2-5)-manuscript/23815",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=380"
     },
     "notes": null
   },
@@ -7156,7 +7457,8 @@
     "links": {
       "catalogue": "https://archive.org/details/westernmanuscrip00emmauoft/page/22/mode/2up",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=384"
     },
     "notes": "Montague Rhodes James, The Western manuscripts in the library of Emmanuel college, Cambridge 1904, p. 22-27."
   },
@@ -7178,7 +7480,8 @@
     "links": {
       "catalogue": "https://archive.org/details/descriptivecatal01gonv/page/126/mode/2up",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=385"
     },
     "notes": "Montague Rhodes James, A descriptive catalogue of the manuscripts in the library of Gonville and Caius College, Cambridge, 1907, vol. 1, p. 126"
   },
@@ -7200,7 +7503,8 @@
     "links": {
       "catalogue": "https://archive.org/details/descriptivecatal01gonv/page/246/mode/2up",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=386"
     },
     "notes": "Montague Rhodes James, A descriptive catalogue of the manuscripts in the library of Gonville and Caius College, Cambridge, 1907, vol. 1, p. 246-249"
   },
@@ -7222,7 +7526,8 @@
     "links": {
       "catalogue": "https://archive.org/details/descriptivecatal02gonv/page/466/mode/2up",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=387"
     },
     "notes": "Montague Rhodes James, A descriptive catalogue of the manuscripts in the library of Gonville and Caius College, Cambridge, 1907, vol. 2, p. 466-468"
   },
@@ -7244,7 +7549,8 @@
     "links": {
       "catalogue": "https://archive.org/details/descriptivecatal01gonv/page/58/mode/2up",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=388"
     },
     "notes": "Montague Rhodes James, A descriptive catalogue of the manuscripts in the library of Gonville and Caius College, Cambridge, 1907, vol. 1, p. 58-59"
   },
@@ -7266,7 +7572,8 @@
     "links": {
       "catalogue": "https://archive.org/details/descriptivecata00stjo/page/216/mode/2up",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=390"
     },
     "notes": "Montague Rhodes James, A descriptive catalogue of the manuscripts in the library of St. John's college Cambridge, 1913, p. 217-222"
   },
@@ -7300,7 +7607,8 @@
     "links": {
       "catalogue": "https://www.diamm.ac.uk/sources/306/#/",
       "images": "https://www.diamm.ac.uk/sources/306/#/images",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=69"
     },
     "notes": null
   },
@@ -7322,7 +7630,8 @@
     "links": {
       "catalogue": "https://mss-cat.trin.cam.ac.uk/Manuscript/B.2.27",
       "images": "https://mss-cat.trin.cam.ac.uk/Manuscript/B.2.27/UV",
-      "iiif": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.2.45/manifest.json?manifest=https://mss-cat.trin.cam.ac.uk/Manuscript/O.2.45/manifest.json"
+      "iiif": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.2.45/manifest.json?manifest=https://mss-cat.trin.cam.ac.uk/Manuscript/O.2.45/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=395"
     },
     "notes": null
   },
@@ -7352,7 +7661,8 @@
     "links": {
       "catalogue": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.2.45",
       "images": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.2.45/UV",
-      "iiif": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.2.45/manifest.json"
+      "iiif": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.2.45/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=396"
     },
     "notes": null
   },
@@ -7374,7 +7684,8 @@
     "links": {
       "catalogue": "https://mss-cat.trin.cam.ac.uk/Manuscript/O.9.38",
       "images": "https://cudl.lib.cam.ac.uk/view/MS-TRINITY-O-00009-00038/1",
-      "iiif": "http://cudl.lib.cam.ac.uk/iiif/MS-TRINITY-O-00009-00038"
+      "iiif": "http://cudl.lib.cam.ac.uk/iiif/MS-TRINITY-O-00009-00038",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=391"
     },
     "notes": null
   },
@@ -7400,7 +7711,8 @@
     "links": {
       "catalogue": "https://mss-cat.trin.cam.ac.uk/Manuscript/R.14.22",
       "images": "https://mss-cat.trin.cam.ac.uk/Manuscript/R.14.22/UV",
-      "iiif": "https://mss-cat.trin.cam.ac.uk/Manuscript/R.14.22/manifest.json "
+      "iiif": "https://mss-cat.trin.cam.ac.uk/Manuscript/R.14.22/manifest.json ",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=392"
     },
     "notes": null
   },
@@ -7422,7 +7734,8 @@
     "links": {
       "catalogue": "https://mss-cat.trin.cam.ac.uk/Manuscript/R.5.32",
       "images": "https://mss-cat.trin.cam.ac.uk/Manuscript/R.5.32/UV",
-      "iiif": "ttps://mss-cat.trin.cam.ac.uk/Manuscript/R.5.32/manifest.json"
+      "iiif": "ttps://mss-cat.trin.cam.ac.uk/Manuscript/R.5.32/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=393"
     },
     "notes": null
   },
@@ -7444,7 +7757,8 @@
     "links": {
       "catalogue": "https://mss-cat.trin.cam.ac.uk/Manuscript/R.9.11",
       "images": "https://mss-cat.trin.cam.ac.uk/Manuscript/R.9.11/UV#?c=0&m=0&s=0&cv=311&r=0&xywh=948%2C892%2C3570%2C2591",
-      "iiif": "https://mss-cat.trin.cam.ac.uk/Manuscript/R.9.11/manifest.json"
+      "iiif": "https://mss-cat.trin.cam.ac.uk/Manuscript/R.9.11/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=394"
     },
     "notes": "Licet eger cum egrotis + nove geniture écrits plusieurs fois"
   },
@@ -7466,7 +7780,8 @@
     "links": {
       "catalogue": "https://cudl.lib.cam.ac.uk/view/MS-EE-00002-00029/1",
       "images": "https://cudl.lib.cam.ac.uk/view/MS-EE-00002-00029/1",
-      "iiif": "https://cudl.lib.cam.ac.uk//iiif/MS-EE-00002-00029"
+      "iiif": "https://cudl.lib.cam.ac.uk//iiif/MS-EE-00002-00029",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=397"
     },
     "notes": null
   },
@@ -7500,7 +7815,8 @@
     "links": {
       "catalogue": "https://cudl.lib.cam.ac.uk/view/MS-FF-00001-00017-00001/1",
       "images": "http://cudl.lib.cam.ac.uk/view/MS-FF-00001-00017-00001/1",
-      "iiif": "https://cudl.lib.cam.ac.uk//iiif/MS-FF-00001-00017-00001"
+      "iiif": "https://cudl.lib.cam.ac.uk//iiif/MS-FF-00001-00017-00001",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=71"
     },
     "notes": null
   },
@@ -7522,7 +7838,8 @@
     "links": {
       "catalogue": "https://archive.org/details/catalogueofmanus03camb/page/282/mode/2up",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=398"
     },
     "notes": "A catalogue of the manuscripts preserved in the library of the University of Cambridge, Cambridge Univ. Press 1856, p. 282-283."
   },
@@ -7544,7 +7861,8 @@
     "links": {
       "catalogue": "https://www.gla.ac.uk/collections/#/details?irn=350495&catType=C&referrer=/results&q=Ms.+511",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=399"
     },
     "notes": "See also https://www.mirabileweb.it/manuscript/glasgow-university-library-hunterian-ms-511-(v-8-1-manuscript/262"
   },
@@ -7567,7 +7885,8 @@
     "links": {
       "catalogue": "https://www.diamm.ac.uk/sources/4908/#/",
       "images": "https://view.nls.uk/mirador/232507459",
-      "iiif": "https://view.nls.uk/manifest/2325/0745/232507459/manifest.json"
+      "iiif": "https://view.nls.uk/manifest/2325/0745/232507459/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=453"
     },
     "notes": "Manuscript of the 'Viaticum' of Constantinus Africanus, from the south of France, later in England."
   },
@@ -7589,7 +7908,8 @@
     "links": {
       "catalogue": "https://searcharchives.bl.uk/catalog/032-002031943",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=400"
     },
     "notes": null
   },
@@ -7611,7 +7931,8 @@
     "links": {
       "catalogue": "https://searcharchives.bl.uk/catalog/032-002055386",
       "images": "https://www.diamm.ac.uk/sources/919/#/images",
-      "iiif": "https://www.diamm.ac.uk/sources/919/manifest/"
+      "iiif": "https://www.diamm.ac.uk/sources/919/manifest/",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=75"
     },
     "notes": null
   },
@@ -7649,7 +7970,8 @@
     "links": {
       "catalogue": "https://searcharchives.bl.uk/catalog/040-002039667",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=76"
     },
     "notes": null
   },
@@ -7671,7 +7993,8 @@
     "links": {
       "catalogue": "https://searcharchives.bl.uk/catalog/040-002039790",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=401"
     },
     "notes": null
   },
@@ -7693,7 +8016,8 @@
     "links": {
       "catalogue": "https://searcharchives.bl.uk/catalog/040-001103718",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=402"
     },
     "notes": null
   },
@@ -7715,7 +8039,8 @@
     "links": {
       "catalogue": "https://searcharchives.bl.uk/catalog/040-001101724",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=78"
     },
     "notes": null
   },
@@ -7737,7 +8062,8 @@
     "links": {
       "catalogue": "https://searcharchives.bl.uk/catalog/040-001102231",
       "images": "https://iiif.bl.uk/uv/#?manifest=https://bl.digirati.io/iiif/ark:/81055/vdc_100063646258.0x000001",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=403"
     },
     "notes": null
   },
@@ -7767,7 +8093,8 @@
     "links": {
       "catalogue": "https://searcharchives.bl.uk/catalog/040-001103194",
       "images": "https://iiif.bl.uk/uv/#?manifest=https://bl.digirati.io/iiif/ark:/81055/vdc_100060437679.0x000001",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=80"
     },
     "notes": null
   },
@@ -7789,7 +8116,8 @@
     "links": {
       "catalogue": "https://searcharchives.bl.uk/catalog/040-001103250",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=404"
     },
     "notes": null
   },
@@ -7811,7 +8139,8 @@
     "links": {
       "catalogue": "https://searcharchives.bl.uk/catalog/040-001103253",
       "images": "https://iiif.bl.uk/uv/#?manifest=https://bl.digirati.io/iiif/ark:/81055/vdc_100175213801.0x000001",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=405"
     },
     "notes": null
   },
@@ -7841,7 +8170,8 @@
     "links": {
       "catalogue": "https://searcharchives.bl.uk/catalog/032-001983588",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=74"
     },
     "notes": null
   },
@@ -7863,7 +8193,8 @@
     "links": {
       "catalogue": "https://searcharchives.bl.uk/catalog/032-002749965",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=406"
     },
     "notes": null
   },
@@ -7885,7 +8216,8 @@
     "links": {
       "catalogue": "https://searcharchives.bl.uk/catalog/032-001985507",
       "images": "https://www.diamm.ac.uk/sources/207/#/inventory",
-      "iiif": "https://www.diamm.ac.uk/sources/207/manifest/"
+      "iiif": "https://www.diamm.ac.uk/sources/207/manifest/",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=77"
     },
     "notes": null
   },
@@ -7911,7 +8243,8 @@
     "links": {
       "catalogue": "https://searcharchives.bl.uk/catalog/040-002046028",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=407"
     },
     "notes": null
   },
@@ -7937,7 +8270,8 @@
     "links": {
       "catalogue": "https://searcharchives.bl.uk/catalog/040-002048682",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=408"
     },
     "notes": null
   },
@@ -7959,7 +8293,8 @@
     "links": {
       "catalogue": "https://searcharchives.bl.uk/catalog/040-002049033",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=409"
     },
     "notes": null
   },
@@ -7989,7 +8324,8 @@
     "links": {
       "catalogue": "https://searcharchives.bl.uk/catalog/040-002049193",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=410"
     },
     "notes": null
   },
@@ -8011,7 +8347,8 @@
     "links": {
       "catalogue": "https://searcharchives.bl.uk/catalog/040-002049504",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=411"
     },
     "notes": null
   },
@@ -8033,7 +8370,8 @@
     "links": {
       "catalogue": "https://searcharchives.bl.uk/catalog/040-002049556",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=412"
     },
     "notes": null
   },
@@ -8055,7 +8393,8 @@
     "links": {
       "catalogue": "https://searcharchives.bl.uk/catalog/040-002046742",
       "images": "ttps://iiif.bl.uk/uv/#?manifest=https://bl.digirati.io/iiif/ark:/81055/vdc_100161517925.0x000001",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=413"
     },
     "notes": "https://iiif.bl.uk/uv/#?manifest=https://bl.digirati.io/iiif/ark:/81055/vdc_100161517925.0x000001"
   },
@@ -8085,7 +8424,8 @@
     "links": {
       "catalogue": "https://searcharchives.bl.uk/catalog/040-002046807",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=414"
     },
     "notes": null
   },
@@ -8107,7 +8447,8 @@
     "links": {
       "catalogue": "https://searcharchives.bl.uk/catalog/040-002074968",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=415"
     },
     "notes": null
   },
@@ -8129,7 +8470,8 @@
     "links": {
       "catalogue": "https://searcharchives.bl.uk/catalog/040-002077106",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=416"
     },
     "notes": null
   },
@@ -8151,7 +8493,8 @@
     "links": {
       "catalogue": "https://searcharchives.bl.uk/catalog/040-002106531",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=417"
     },
     "notes": null
   },
@@ -8173,7 +8516,8 @@
     "links": {
       "catalogue": "https://searcharchives.bl.uk/catalog/040-002106740",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=418"
     },
     "notes": null
   },
@@ -8195,7 +8539,8 @@
     "links": {
       "catalogue": "https://searcharchives.bl.uk/catalog/040-002106816",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=419"
     },
     "notes": null
   },
@@ -8217,7 +8562,8 @@
     "links": {
       "catalogue": "https://searcharchives.bl.uk/catalog/040-002106318",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=420"
     },
     "notes": null
   },
@@ -8239,7 +8585,8 @@
     "links": {
       "catalogue": "https://searcharchives.bl.uk/catalog/040-002114963",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=421"
     },
     "notes": null
   },
@@ -8261,7 +8608,8 @@
     "links": {
       "catalogue": "https://data.biblissima.fr/entity/Q248449",
       "images": "https://www.digitalcollections.manchester.ac.uk/view/MS-LATIN-00394",
-      "iiif": "https://www.digitalcollections.manchester.ac.uk/iiif/MS-LATIN-00394"
+      "iiif": "https://www.digitalcollections.manchester.ac.uk/iiif/MS-LATIN-00394",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=422"
     },
     "notes": null
   },
@@ -8283,7 +8631,8 @@
     "links": {
       "catalogue": "https://medieval.bodleian.ox.ac.uk/catalog/manuscript_58",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=436"
     },
     "notes": "Link to the online catalogue doesn't work at the moment"
   },
@@ -8369,7 +8718,8 @@
     "links": {
       "catalogue": "https://digital.bodleian.ox.ac.uk/objects/569f9616-8df3-4fc4-b845-4d4118f7bd6b/",
       "images": "https://digital.bodleian.ox.ac.uk/objects/569f9616-8df3-4fc4-b845-4d4118f7bd6b/",
-      "iiif": "https://digital.bodleian.ox.ac.uk/objects/569f9616-8df3-4fc4-b845-4d4118f7bd6b/"
+      "iiif": "https://digital.bodleian.ox.ac.uk/objects/569f9616-8df3-4fc4-b845-4d4118f7bd6b/",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=84"
     },
     "notes": null
   },
@@ -8395,7 +8745,8 @@
     "links": {
       "catalogue": "https://www.diamm.ac.uk/sources/547/#/",
       "images": "https://www.diamm.ac.uk/sources/547/#/images",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=82"
     },
     "notes": null
   },
@@ -8417,7 +8768,8 @@
     "links": {
       "catalogue": "https://archives.bodleian.ox.ac.uk/repositories/2/resources/5661",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=423"
     },
     "notes": null
   },
@@ -8447,7 +8799,8 @@
     "links": {
       "catalogue": "https://portail.biblissima.fr/fr/ark:/43093/mdata7f7877b5ab0e06a43e60dbe2e6dd8423f66320f2",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=83"
     },
     "notes": null
   },
@@ -8473,7 +8826,8 @@
     "links": {
       "catalogue": "https://medieval.bodleian.ox.ac.uk/catalog/manuscript_1589",
       "images": "https://digital.bodleian.ox.ac.uk/objects/19489208-ff5b-436c-912c-75b97b37ace1/",
-      "iiif": "https://iiif.bodleian.ox.ac.uk/iiif/manifest/19489208-ff5b-436c-912c-75b97b37ace1.json"
+      "iiif": "https://iiif.bodleian.ox.ac.uk/iiif/manifest/19489208-ff5b-436c-912c-75b97b37ace1.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=424"
     },
     "notes": "Link to the online catalogue doesn't work at the moment"
   },
@@ -8495,7 +8849,8 @@
     "links": {
       "catalogue": "https://medieval.bodleian.ox.ac.uk/catalog/manuscript_1615",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=425"
     },
     "notes": "Link to the online catalogue doesn't work at the moment"
   },
@@ -8517,7 +8872,8 @@
     "links": {
       "catalogue": "https://medieval.bodleian.ox.ac.uk/catalog/manuscript_1842",
       "images": "https://digital.bodleian.ox.ac.uk/objects/0cecbb9e-b126-4360-b514-eb949f851b43/",
-      "iiif": "https://iiif.bodleian.ox.ac.uk/iiif/manifest/0cecbb9e-b126-4360-b514-eb949f851b43.json"
+      "iiif": "https://iiif.bodleian.ox.ac.uk/iiif/manifest/0cecbb9e-b126-4360-b514-eb949f851b43.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=437"
     },
     "notes": "Link to the online catalogue doesn't work at the moment"
   },
@@ -8539,7 +8895,8 @@
     "links": {
       "catalogue": "https://archives.bodleian.ox.ac.uk/repositories/2/archival_objects/164368",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=426"
     },
     "notes": "Print catalogue in latin https://dbooks.bodleian.ox.ac.uk/books/PDFs/590267511.pdf"
   },
@@ -8561,7 +8918,8 @@
     "links": {
       "catalogue": "https://archives.bodleian.ox.ac.uk/repositories/2/archival_objects/165308",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=438"
     },
     "notes": null
   },
@@ -8603,7 +8961,8 @@
     "links": {
       "catalogue": "https://archives.bodleian.ox.ac.uk/repositories/2/archival_objects/169571",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=79"
     },
     "notes": null
   },
@@ -8625,7 +8984,8 @@
     "links": {
       "catalogue": "https://archives.bodleian.ox.ac.uk/repositories/2/archival_objects/169573",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=428"
     },
     "notes": null
   },
@@ -8647,7 +9007,8 @@
     "links": {
       "catalogue": "https://archives.bodleian.ox.ac.uk/repositories/2/archival_objects/169577",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=429"
     },
     "notes": null
   },
@@ -8669,7 +9030,8 @@
     "links": {
       "catalogue": "https://archives.bodleian.ox.ac.uk/repositories/2/archival_objects/169409",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=430"
     },
     "notes": null
   },
@@ -8707,7 +9069,8 @@
     "links": {
       "catalogue": "https://archives.bodleian.ox.ac.uk/repositories/2/archival_objects/169456",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=81"
     },
     "notes": null
   },
@@ -8729,7 +9092,8 @@
     "links": {
       "catalogue": "https://archives.bodleian.ox.ac.uk/repositories/2/archival_objects/169470",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=431"
     },
     "notes": null
   },
@@ -8751,7 +9115,8 @@
     "links": {
       "catalogue": "https://medieval.bodleian.ox.ac.uk/catalog/manuscript_4566",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=432"
     },
     "notes": "Link to the online catalogue doesn't work at the moment"
   },
@@ -8773,7 +9138,8 @@
     "links": {
       "catalogue": "https://archives.bodleian.ox.ac.uk/repositories/2/archival_objects/168711",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=427"
     },
     "notes": null
   },
@@ -8799,7 +9165,8 @@
     "links": {
       "catalogue": "https://medieval.bodleian.ox.ac.uk/catalog/manuscript_6606",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=433"
     },
     "notes": "Link to the online catalogue doesn't work at the moment"
   },
@@ -8821,7 +9188,8 @@
     "links": {
       "catalogue": "https://medieval.bodleian.ox.ac.uk/catalog/manuscript_7664",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=434"
     },
     "notes": "Link to the online catalogue doesn't work at the moment"
   },
@@ -8843,7 +9211,8 @@
     "links": {
       "catalogue": "https://medieval.bodleian.ox.ac.uk/catalog/manuscript_7078",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=439"
     },
     "notes": "Link to the online catalogue doesn't work at the moment"
   },
@@ -8885,7 +9254,8 @@
     "links": {
       "catalogue": "https://medieval.bodleian.ox.ac.uk/catalog/manuscript_8248",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=85"
     },
     "notes": "Link to the online catalogue doesn't work at the moment"
   },
@@ -8911,7 +9281,8 @@
     "links": {
       "catalogue": "https://medieval.bodleian.ox.ac.uk/catalog/manuscript_8490",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=435"
     },
     "notes": "Link to the online catalogue doesn't work at the moment"
   },
@@ -8933,7 +9304,8 @@
     "links": {
       "catalogue": "https://mlgb.bodleian.ox.ac.uk/catalog/book_8025",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=440"
     },
     "notes": null
   },
@@ -8955,7 +9327,8 @@
     "links": {
       "catalogue": null,
       "images": "https://digital.bodleian.ox.ac.uk/objects/45d784be-148e-4ff4-b539-fdf122fa7241/",
-      "iiif": "https://iiif.bodleian.ox.ac.uk/iiif/manifest/45d784be-148e-4ff4-b539-fdf122fa7241.json"
+      "iiif": "https://iiif.bodleian.ox.ac.uk/iiif/manifest/45d784be-148e-4ff4-b539-fdf122fa7241.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=443"
     },
     "notes": "Ralph Hanna, A Descriptive Catalogue of the Medieval Manuscripts of St John's College, Oxford (Oxford: Oxford University Press, 2002)."
   },
@@ -8977,7 +9350,8 @@
     "links": {
       "catalogue": null,
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=441"
     },
     "notes": "Magdalen College 109 s. 15, ,,olim H. comitis de Rutlandia\", fol. 108r"
   },
@@ -8999,7 +9373,8 @@
     "links": {
       "catalogue": "https://medieval.bodleian.ox.ac.uk/catalog/manuscript_14028",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=442"
     },
     "notes": "Link to the online catalogue doesn't work at the moment"
   },
@@ -9025,7 +9400,8 @@
     "links": {
       "catalogue": "https://medieval.bodleian.ox.ac.uk/catalog/manuscript_11134",
       "images": "https://www.diamm.ac.uk/sources/3889/#/images",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=444"
     },
     "notes": "Link to the online catalogue doesn't work at the moment"
   },
@@ -9047,7 +9423,8 @@
     "links": {
       "catalogue": null,
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=316"
     },
     "notes": null
   },
@@ -9069,7 +9446,8 @@
     "links": {
       "catalogue": "https://archive.org/details/inventarideimanoscritti32/page/94/mode/2up",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=318"
     },
     "notes": "no reproduction, not even in the online inventory : https://www.archiginnasio.it/elenco-delle-riproduzioni-dei-manoscritti-e-rari-a-stampa-elenco/manoscritti-a ; Albano Sorbelli, Inventari dei manoscritti delle biblioteche d'Italia, vol. XXXII, Firenze, Olschki, 1925, p. 94-95."
   },
@@ -9091,7 +9469,8 @@
     "links": {
       "catalogue": "https://nbm.regione.veneto.it/Generale/ricerca/AnteprimaManoscritto.html?codiceMan=1441&tipoRicerca=AN&codiceDigital=&codice=&urlSearch=tipoRicerca%3DAN%26nome%3DFerraris,%20Paolo%20%3Csec.%2020.%3E%26urlSearch%3DpagCorrente%3D1057.1%26totElementi%3D19089%26language%3Dit%26ordinaDatazione%3Dtrue%26ordineInverso%3Dfalse&language=EN",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=317"
     },
     "notes": null
   },
@@ -9113,7 +9492,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/lib.php?libcode=IT2050",
       "images": "https://gams.uni-graz.at/cocoon/toHTM?source=http%3A%2F%2Ffedora%3A8380%2Farchive%2Fget%2Fo%3Acantus.brixen%2FDC%2F2023-04-03T11%3A33%3A05.443Z&style=https%3A%2F%2Fgams.uni-graz.at%2Farchive%2Fobjects%2Fcirilo%3ABackbone%2Fdatastreams%2FOBJECTtoMIRADORHTML%2Fcontent&mode=http%3A%2F%2Fgams.uni-graz.at%2Farchive%2Fobjects%2Fo%3Acantus.brixen%2Fmethods%2Fsdef%3ATEI%2Fget&locale=&model=&context=&view=ImageView&manifest=https%3A%2F%2Fiiifp-mufo.oeaw.ac.at%2Fmahss%2FI-BREmdTaisten%2Fmanifest&canvas=https%3A%2F%2F",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=108"
     },
     "notes": "Graduel of Taisten, 1493"
   },
@@ -9135,7 +9515,8 @@
     "links": {
       "catalogue": "https://manuscripta.at/hs_detail.php?ID=35125",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=319"
     },
     "notes": null
   },
@@ -9157,7 +9538,8 @@
     "links": {
       "catalogue": "https://www.diamm.ac.uk/sources/121/",
       "images": "https://www.librideipatriarchi.it/libri/processionale-di-cividale/",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=321"
     },
     "notes": null
   },
@@ -9179,7 +9561,8 @@
     "links": {
       "catalogue": "https://www.mirabileweb.it/manuscript/firenze-biblioteca-medicea-laurenziana-ed-197-manuscript/3023",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=87"
     },
     "notes": "Description by Carmen Cardelle in her article Poeta doctus / poeta doctor... about CB088 (2019) https://www.zora.uzh.ch/id/eprint/180545/1/Cardelle-Poeta_doctus__poeta_doctor_Didaxe_und_Eros_in_CB_88.pdf"
   },
@@ -9273,7 +9656,8 @@
     "links": {
       "catalogue": "https://cdm21059.contentdm.oclc.org/digital/collection/cataloghi/id/5059",
       "images": "https://tecabml.contentdm.oclc.org/digital/collection/plutei/id/753799/rec/1",
-      "iiif": "https://tecabml.contentdm.oclc.org/iiif/2/plutei:753799/manifest.json"
+      "iiif": "https://tecabml.contentdm.oclc.org/iiif/2/plutei:753799/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=88"
     },
     "notes": "ms. F of the Notre Dame sources. Date: ca. 1230-1240. Origin: Paris"
   },
@@ -9299,7 +9683,8 @@
     "links": {
       "catalogue": "https://cdm21059.contentdm.oclc.org/digital/collection/cataloghi/id/5178",
       "images": "https://tecabml.contentdm.oclc.org/digital/collection/plutei/id/453405/rec/1",
-      "iiif": "https://tecabml.contentdm.oclc.org/iiif/info/plutei/453405/manifest.json"
+      "iiif": "https://tecabml.contentdm.oclc.org/iiif/info/plutei/453405/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=322"
     },
     "notes": null
   },
@@ -9321,7 +9706,8 @@
     "links": {
       "catalogue": "https://mirabileweb.it/search-person/thomas-de-baldinoctis-person/1044/12736",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=323"
     },
     "notes": null
   },
@@ -9347,7 +9733,8 @@
     "links": {
       "catalogue": "https://www.mirabileweb.it/manuscript/firenze-biblioteca-riccardiana-688-(m-i-21)-manuscript/113551",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=324"
     },
     "notes": null
   },
@@ -9369,7 +9756,8 @@
     "links": {
       "catalogue": null,
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=325"
     },
     "notes": null
   },
@@ -9391,7 +9779,8 @@
     "links": {
       "catalogue": null,
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=326"
     },
     "notes": null
   },
@@ -9413,7 +9802,8 @@
     "links": {
       "catalogue": "https://ambrosiana.comperio.it/opac/detail/view/ambro:catalog:75314",
       "images": "https://digitallibrary.unicatt.it/veneranda/0b02da82800af415",
-      "iiif": "https://digitallibrary.unicatt.it/veneranda/data/public/manifests/0b/02/da/82/80/0a/f4/15/0b02da82800af415.json"
+      "iiif": "https://digitallibrary.unicatt.it/veneranda/data/public/manifests/0b/02/da/82/80/0a/f4/15/0b02da82800af415.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=327"
     },
     "notes": null
   },
@@ -9435,7 +9825,8 @@
     "links": {
       "catalogue": "https://ambrosiana.comperio.it/opac/detail/view/ambro:catalog:82500",
       "images": "https://digitallibrary.unicatt.it/veneranda/0b02da8280051c1a",
-      "iiif": "https://digitallibrary.unicatt.it/veneranda/data/public/manifests/0b/02/da/82/80/05/1c/1a/0b02da8280051c1a.json"
+      "iiif": "https://digitallibrary.unicatt.it/veneranda/data/public/manifests/0b/02/da/82/80/05/1c/1a/0b02da8280051c1a.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=90"
     },
     "notes": "Composite manuscript, 9th-10th for the main parts, of French origin. Description here: https://ambrosiana.comperio.it/opac/detail/view/ambro:catalog:82500 CB008 is copied as a later \"pen trial\" on the very last page of the book."
   },
@@ -9452,7 +9843,8 @@
     "links": {
       "catalogue": "https://ambrosiana.comperio.it/opac/detail/view/ambro:catalog:91073",
       "images": "https://digitallibrary.unicatt.it/veneranda/0b02da8280051bf4",
-      "iiif": "https://digitallibrary.unicatt.it/veneranda/data/public/manifests/0b/02/da/82/80/05/1b/f4/0b02da8280051bf4.json"
+      "iiif": "https://digitallibrary.unicatt.it/veneranda/data/public/manifests/0b/02/da/82/80/05/1b/f4/0b02da8280051bf4.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=89"
     },
     "notes": "Troubadour ms. G. "
   },
@@ -9474,7 +9866,8 @@
     "links": {
       "catalogue": null,
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=328"
     },
     "notes": "See Caterina Santoro, I codici medioevali della Biblioteca Trivulziana / Biblioteca Trivulziana, Milano 1965, p. 235-236, concerning fol. 22r-24v : \"Miscellanea di versi, note di retorica, di astrologia, ed epitaphia\")."
   },
@@ -9496,7 +9889,8 @@
     "links": {
       "catalogue": "https://www.mirabileweb.it/manuscript/napoli-biblioteca-nazionale-vittorio-emanuele-iii--manuscript/19842",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=329"
     },
     "notes": null
   },
@@ -9518,7 +9912,8 @@
     "links": {
       "catalogue": "https://www.mirabileweb.it/manuscript/pavia-biblioteca-universitaria-aldini-42-manuscript/7049",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=330"
     },
     "notes": null
   },
@@ -9540,7 +9935,8 @@
     "links": {
       "catalogue": "https://www.diamm.ac.uk/sources/150/",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=91"
     },
     "notes": "Garbelotto, Antonio. 1951: (LIII) 1952: (LIV). Codici musicali della biblioteca capitolare di Padova. Rivista Musicale Italiana, 53 & 54: 289-314:(LIII)218-30,289-315:(LIV). Pages: 219ff."
   },
@@ -9562,7 +9958,8 @@
     "links": {
       "catalogue": "https://www.diamm.ac.uk/sources/151/",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=92"
     },
     "notes": "Garbelotto, Antonio. 1951: (LIII) 1952: (LIV). Codici musicali della biblioteca capitolare di Padova. Rivista Musicale Italiana, 53 & 54: 289-314:(LIII)218-30,289-315:(LIV). Pages: 219ff."
   },
@@ -9584,7 +9981,8 @@
     "links": {
       "catalogue": "https://manus.iccu.sbn.it/risultati-ricerca-manoscritti/-/manus-search/cnmd/0000161730?",
       "images": "https://wellcome-schreiber.unibe.ch/wellcome/Casanatense1404/casanatense1404.html",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=94"
     },
     "notes": "South-German origin? A \"collection of theological, didactic and moralizing texts dating to the mid-fifteenth century\" (PhD Kralik 2013 for a description: https://tspace.library.utoronto.ca/bitstream/1807/68951/1/Kralik_Christine_M_201306_PhD_thesis.pdf)"
   },
@@ -9606,7 +10004,8 @@
     "links": {
       "catalogue": "https://casanatense.contentdm.oclc.org/digital/collection/cataloghi/id/255/rec/5",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=332"
     },
     "notes": "Catalogo dei manoscritti della Biblioteca Casanatense compilato da Maddalena Ceresi et al., Roma : Istituto poligrafico dello Stato : Libreria dello Stato, vol. 4, 1952, p. 100-101. "
   },
@@ -9628,7 +10027,8 @@
     "links": {
       "catalogue": null,
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=331"
     },
     "notes": "Registro battesimale ca 1422 (coperture fatte da un unico codice)"
   },
@@ -9650,7 +10050,8 @@
     "links": {
       "catalogue": "https://www.diamm.ac.uk/sources/846/",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=93"
     },
     "notes": "Manuscript held in the Archivio dei Dominicani di Santa Sabina (Roma). Dominican calendar from the same hand as the rest of the ms. at the begining, with the Feast of St. Thomas Aquinus added (canonized 1323). 14th century, before 1323? 16-leaf octonion quires. Thin parchment. Unknown origin. North of France? Chant book with hymn incipits, a processional, common and votive masses, a few offices (The Crown of Thorns, Peter the Martyr and the Translation of Saint Dominic) and a prosary. Added polyphonic pieces according to DIAMM, see the description: https://www.diamm.ac.uk/sources/846/#/"
   },
@@ -9672,7 +10073,8 @@
     "links": {
       "catalogue": null,
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=320"
     },
     "notes": "p. 268 of the PDF file that we have. Mss without foliotation. "
   },
@@ -9694,7 +10096,8 @@
     "links": {
       "catalogue": null,
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=95"
     },
     "notes": null
   },
@@ -9716,7 +10119,8 @@
     "links": {
       "catalogue": null,
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=96"
     },
     "notes": null
   },
@@ -9746,7 +10150,8 @@
     "links": {
       "catalogue": "https://handschriftencensus.de/5791",
       "images": "http://www.literature.at/alo?objid=14101",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=336"
     },
     "notes": null
   },
@@ -9768,7 +10173,8 @@
     "links": {
       "catalogue": "https://nbm.regione.veneto.it/Generale/ricerca/AnteprimaManoscritto.html?codiceMan=49646&tipoRicerca=A&codiceDigital=&codice=&urlSearch=nome%3DSolinus,%20Caius%20Iulius%26tipoRicerca%3DA%26urlSearch%3D&language=EN",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=334"
     },
     "notes": null
   },
@@ -9790,7 +10196,8 @@
     "links": {
       "catalogue": "https://nbm.regione.veneto.it/Generale/ricerca/AnteprimaManoscritto.html?codiceMan=58207&tipoRicerca=S&urlSearch=area1%3DLat.+XIV%2C+66&codice=&codiceDigital=",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=335"
     },
     "notes": null
   },
@@ -9816,7 +10223,8 @@
     "links": {
       "catalogue": "https://www.mirabileweb.it/manuscript/volterra-(pisa)-biblioteca-comunale-guarnacci-lxv--manuscript/19883",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=338"
     },
     "notes": null
   },
@@ -9838,7 +10246,8 @@
     "links": {
       "catalogue": "https://www.mirabileweb.it/manuscript/volterra-(pisa)-biblioteca-comunale-guarnacci-xlii-manuscript/83642",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=337"
     },
     "notes": null
   },
@@ -9860,7 +10269,8 @@
     "links": {
       "catalogue": "https://smcfava.regione.veneto.it/man_per/cod_71.htm",
       "images": "https://smcfava.regione.veneto.it/man_per/cod_71/dsp.htm",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=333"
     },
     "notes": null
   },
@@ -9882,7 +10292,8 @@
     "links": {
       "catalogue": "https://resolver.staatsbibliothek-berlin.de/HSP00045E0D00000000",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=339"
     },
     "notes": null
   },
@@ -9904,7 +10315,8 @@
     "links": {
       "catalogue": "https://resolver.kb.nl/resolve?urn=MMKB02A:000031497:pdf",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=340"
     },
     "notes": "Graduale from Bernheze (Heeswijk).  Cf. Catalogus codicorum manuscriptorum bibliothecae regiae, vol. I, Den Haag, 1922, p. 35 n° 162. The old shelfmark Y 429 doesn't exist any more in the current online catalogues.  Y 428 corresponds to an antiphonary of the same abbey, bought at the same time by the library, today ms. 128 C 7 (catalogus van de liturgische handschriften van de Koninklijke Bibliotheek, ed. P.C. Boeren, 1988, p. 162 n° 65 (128 C 7, olim Y 428)."
   },
@@ -9926,7 +10338,8 @@
     "links": {
       "catalogue": "https://portail.biblissima.fr/en/ark:/43093/mdata3af02e3c9310613bcbe0c2f79fcf3a3db34a14a8",
       "images": "http://hdl.handle.net/1887.1/item:848298",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=341"
     },
     "notes": "https://digitalcollections.universiteitleiden.nl/iiif_manifest/item:848298/manifest"
   },
@@ -9948,7 +10361,8 @@
     "links": {
       "catalogue": "https://portail.biblissima.fr/en/ark:/43093/mdatae15deffdd5d16d31828d1bfcd40354adcf31d50c",
       "images": "http://hdl.handle.net/1887.1/item:4146853",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=342"
     },
     "notes": "https://digitalcollections.universiteitleiden.nl/iiif_manifest/item:4146853/manifest"
   },
@@ -9970,7 +10384,8 @@
     "links": {
       "catalogue": "https://calames.abes.fr/pub/#details?id=BSGA10527",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=215"
     },
     "notes": null
   },
@@ -9992,7 +10407,8 @@
     "links": {
       "catalogue": "https://kpbc.umk.pl/dlibra/doccontent?id=52217&from=PIONIER%20DLF",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=343"
     },
     "notes": "See Otto Günther, Katalog der Handschriften der Danziger Stadtbibliothek, Bd. 5: Die Handschriften der Kirchenbibliothek von St. Marien in Danzig, Danzig 1921, p. 169-70 : the piece is on the frontcover."
   },
@@ -10014,7 +10430,8 @@
     "links": {
       "catalogue": "https://kpbc.umk.pl/dlibra/doccontent?id=52217&from=PIONIER%20DLF",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=344"
     },
     "notes": "See Otto Günther, Katalog der Handschriften der Danziger Stadtbibliothek, Bd. 5: Die Handschriften der Kirchenbibliothek von St. Marien in Danzig, Danzig 1921, p. 217-222."
   },
@@ -10036,7 +10453,8 @@
     "links": {
       "catalogue": "https://kpbc.umk.pl/dlibra/doccontent?id=52217&from=PIONIER%20DLF",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=345"
     },
     "notes": "See Otto Günther, Katalog der Handschriften der Danziger Stadtbibliothek, Bd. 5: Die Handschriften der Kirchenbibliothek von St. Marien in Danzig, Danzig 1921, p. 515-523."
   },
@@ -10058,7 +10476,8 @@
     "links": {
       "catalogue": "https://manuscripta.pl/en/manuscripts/44470/",
       "images": "https://jbc.bj.uj.edu.pl/dlibra/publication/201566",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=347"
     },
     "notes": "WISŁOCKI, Władysław, Katalog rękopisów Biblioteki Uniwersytetu Jagiellońskiego. Vol. 2: Rękopisy 1876-4176. Kraków, 1881, p. 494."
   },
@@ -10080,7 +10499,8 @@
     "links": {
       "catalogue": "https://manuscripta.pl/en/manuscripts/44612/",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=346"
     },
     "notes": "WISŁOCKI, Władysław, Katalog rękopisów Biblioteki Uniwersytetu Jagiellońskiego. Vol. 2: Rękopisy 1876-4176. Kraków, 1881, p. 535-536."
   },
@@ -10102,7 +10522,8 @@
     "links": {
       "catalogue": "https://resolver.staatsbibliothek-berlin.de/HSP000661C000000000",
       "images": "https://jbc.bj.uj.edu.pl/publication/359032",
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=348"
     },
     "notes": null
   },
@@ -10124,7 +10545,8 @@
     "links": {
       "catalogue": "https://www.diamm.ac.uk/sources/4151/#/inventory",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=349"
     },
     "notes": "f. 6r-v. Comes from England. Franciscan environment (Oxford, Greyfriars), 1240-1270."
   },
@@ -10146,7 +10568,8 @@
     "links": {
       "catalogue": "https://archive.org/details/cataloguscodicum00stad_0/page/102/mode/2up",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=352"
     },
     "notes": "Konrad Ziegler, Catalogus codicum latinorum classicorum qui in bibliotheca urbica Wratislaviensi adservantur, Breslau 1915, p. 103-106: p. 105"
   },
@@ -10168,7 +10591,8 @@
     "links": {
       "catalogue": "https://archive.org/details/cataloguscodicum00stad_0/page/60/mode/2up",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=353"
     },
     "notes": "Konrad Ziegler, Catalogus codicum latinorum classicorum qui in bibliotheca urbica Wratislaviensi adservantur, Breslau 1915, p. 60."
   },
@@ -10190,7 +10614,8 @@
     "links": {
       "catalogue": "https://manuscripta.pl/en/manuscripts/48369/",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=351"
     },
     "notes": "GÖBER, Willi, KLAPPER, Joseph, Katalog der Handschriften der ehemaligen Universitätsbibliothek Breslau. T. 23: I O 1-75. Wrocław, ca. 1920-1944 [manuscript BUWr Akc. 1967/2 wol. 23], f. 142-148."
   },
@@ -10212,7 +10637,8 @@
     "links": {
       "catalogue": "https://manuscripta.pl/en/manuscripts/48323/",
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=350"
     },
     "notes": "Cat. Wrocław, BUWr Göber 17 , f. 325, https://glam.uni.wroc.pl/index.php?s=RKP_AKC_1967_2_17_1207&p=126&x=0.5000000000000001&y=0.3549038616900953&z=0.7168642184007539&browser=seadragon"
   },
@@ -10234,7 +10660,8 @@
     "links": {
       "catalogue": null,
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=354"
     },
     "notes": null
   },
@@ -10264,7 +10691,8 @@
     "links": {
       "catalogue": null,
       "images": null,
-      "iiif": null
+      "iiif": null,
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=355"
     },
     "notes": null
   },
@@ -10294,7 +10722,8 @@
     "links": {
       "catalogue": "https://opac.vatlib.it/mss/detail/Pal.lat.719",
       "images": "https://digi.vatlib.it/view/MSS_Pal.lat.719",
-      "iiif": "https://digi.vatlib.it/iiif/MSS_Pal.lat.719/manifest.json"
+      "iiif": "https://digi.vatlib.it/iiif/MSS_Pal.lat.719/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=445"
     },
     "notes": null
   },
@@ -10336,7 +10765,8 @@
     "links": {
       "catalogue": "https://opac.vatlib.it/mss/detail/Reg.lat.344",
       "images": "https://digi.vatlib.it/view/MSS_Reg.lat.344/0001",
-      "iiif": "https://digi.vatlib.it/iiif/MSS_Reg.lat.344/manifest.json"
+      "iiif": "https://digi.vatlib.it/iiif/MSS_Reg.lat.344/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=98"
     },
     "notes": "About the ms. see https://www.mirabileweb.it/manuscript/città-del-vaticano-biblioteca-apostolica-vaticana-reg-lat-344-manuscript/6975"
   },
@@ -10358,7 +10788,8 @@
     "links": {
       "catalogue": "https://opac.vatlib.it/mss/detail/Urb.lat.1439",
       "images": "https://digi.vatlib.it/view/MSS_Urb.lat.1439",
-      "iiif": "https://digi.vatlib.it/iiif/MSS_Urb.lat.1439/manifest.json"
+      "iiif": "https://digi.vatlib.it/iiif/MSS_Urb.lat.1439/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=446"
     },
     "notes": null
   },
@@ -10380,7 +10811,8 @@
     "links": {
       "catalogue": "https://opac.vatlib.it/mss/detail/Urb.lat.177",
       "images": "https://digi.vatlib.it/view/MSS_Urb.lat.177/0007",
-      "iiif": "https://digi.vatlib.it/iiif/MSS_Urb.lat.177/manifest.json"
+      "iiif": "https://digi.vatlib.it/iiif/MSS_Urb.lat.177/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=447"
     },
     "notes": null
   },
@@ -10402,7 +10834,8 @@
     "links": {
       "catalogue": "https://opac.vatlib.it/mss/detail/Vat.lat.1583",
       "images": "https://digi.vatlib.it/view/MSS_Vat.lat.1583",
-      "iiif": "https://digi.vatlib.it/iiif/MSS_Vat.lat.1583/manifest.json"
+      "iiif": "https://digi.vatlib.it/iiif/MSS_Vat.lat.1583/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=452"
     },
     "notes": null
   },
@@ -10424,7 +10857,8 @@
     "links": {
       "catalogue": "https://opac.vatlib.it/mss/detail/Vat.lat.1586",
       "images": "https://digi.vatlib.it/view/MSS_Vat.lat.1586",
-      "iiif": "https://digi.vatlib.it/iiif/MSS_Vat.lat.1586/manifest.json"
+      "iiif": "https://digi.vatlib.it/iiif/MSS_Vat.lat.1586/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=448"
     },
     "notes": null
   },
@@ -10446,7 +10880,8 @@
     "links": {
       "catalogue": "https://opac.vatlib.it/mss/detail/Vat.lat.2719",
       "images": "https://digi.vatlib.it/view/MSS_Vat.lat.2719",
-      "iiif": "https://digi.vatlib.it/iiif/MSS_Vat.lat.2719/manifest.json"
+      "iiif": "https://digi.vatlib.it/iiif/MSS_Vat.lat.2719/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=449"
     },
     "notes": null
   },
@@ -10468,7 +10903,8 @@
     "links": {
       "catalogue": "https://opac.vatlib.it/mss/detail/Vat.lat.2737",
       "images": "https://digi.vatlib.it/view/MSS_Vat.lat.2737",
-      "iiif": "https://digi.vatlib.it/iiif/MSS_Vat.lat.2737/manifest.json"
+      "iiif": "https://digi.vatlib.it/iiif/MSS_Vat.lat.2737/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=450"
     },
     "notes": null
   },
@@ -10494,7 +10930,8 @@
     "links": {
       "catalogue": "https://opac.vatlib.it/mss/detail/Vat.lat.7260",
       "images": "https://digi.vatlib.it/view/MSS_Vat.lat.7260",
-      "iiif": "https://digi.vatlib.it/iiif/MSS_Vat.lat.7260/manifest.json"
+      "iiif": "https://digi.vatlib.it/iiif/MSS_Vat.lat.7260/manifest.json",
+      "cbo": "https://carminaburanaonline.github.io/home/source?id=451"
     },
     "notes": null
   }

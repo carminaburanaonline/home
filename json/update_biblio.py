@@ -5,7 +5,7 @@ import re
 import unicodedata
 from html import unescape
 
-INPUT_FILE = "bibliography_bilingual_smallcaps.json"
+INPUT_FILE = "bibliography.json"
 OUTPUT_FILE = "bibliography.json"
 
 
@@ -44,7 +44,7 @@ def strip_html(html):
 def get_search_text(item):
 
     html = item.get("formattedHTML", "")
-    html = html.split("div><div")[0]
+    html = html.split("div><div")[0]  # only take the english version to avoid repeated content
 
     return normalize(
         strip_html(html)
