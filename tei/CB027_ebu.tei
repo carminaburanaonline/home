@@ -2,7 +2,7 @@
   <teiHeader/>
   <text>
     <body>
-      <div type="leich" met="2x(7pp/8pp)/2x8pp/4pp+4pp/8pp/7pp/2x7p/4p+4p/2x7pp/6p/7pp">
+      <div type="leich" met="2x(7pp 8pp) 2x8pp 3x4pp 8pp 7pp 2x7p 4p+4p 2x7pp 6p 7pp">
         <lg type="strophe" met="7pp/8pp/7pp/8pp/8pp/8pp/4pp+4pp/8pp/7pp/7p/7p/4p+4p/7pp/7pp/6p/7pp" rhyme="a/b/a/b/c/c/d+d/d/a/e/e/f+f/a/g/g/a" xml:id="CB027_ebu-lg-1">
           <l n="1" xml:id="CB027_ebu-l-1">
             <w>Bonum</w>
@@ -13,6 +13,7 @@
             <w>in</w>
             <w>dominorum</w>
             <w>Domino</w>
+            <pc resp="#editor">,</pc>
           </l>
           <l n="3" xml:id="CB027_ebu-l-3">
             <w>bonum</w>
@@ -23,29 +24,66 @@
           <l n="4" xml:id="CB027_ebu-l-4">
             <w>in</w>
             <w>spei</w>
-            <w>nostris</w>
-            <w>terminans</w>
+            <w>nostre</w>
+            <app type="text">
+              <lem wit="CB Da F O HSB V T">
+                <w>termino</w>
+              </lem>
+              <rdg wit="cod."><w>terminans</w></rdg>
+              <rdg wit="Sau"><w>terraino</w></rdg>
+            </app>
+            <pc resp="#editor">.</pc>
           </l>
           <l n="5" xml:id="CB027_ebu-l-5">
-            <w>qui</w>
+            <w>Qui</w>
             <w>de</w>
             <w>regum</w>
-            <w>potentia</w>
+            <w>potencia</w>
+            <pc resp="#editor">,</pc>
           </l>
           <l n="6" xml:id="CB027_ebu-l-6">
             <w>non</w>
-            <w>de</w>
-            <w>Dei</w>
-            <w>clementia</w>
+            <app type="text">
+              <lem wit="CB Da F O Sau HSB V T">
+                <w>de</w>
+                <w>Dei</w>
+              </lem>
+              <rdg wit="cod."><w>det</w><w>ei</w></rdg>
+            </app>
+            <w>clemencia</w>
           </l>
           <l n="7" xml:id="CB027_ebu-l-7">
             <seg type="hemistich">
-              <w>spem</w>
-              <w>concipit</w>
+            <w>spem</w>
+            <app type="text">
+              <lem wit="Da F O Sau HSB V T">
+                <w>concipis</w>
+              </lem>
+              <rdg wit="cod."><w>concipit</w></rdg>
+              <rdg wit="CB"><w>conspicis</w></rdg>
+            </app>
+            <pc resp="#editor">,</pc>
             </seg>
             <seg type="hemistich">
-              <w>et</w>
-              <w>excipit</w>
+            <app type="text">
+              <lem wit="Da F O Sau HSB V T">
+                <w>te</w>
+                <w>decipis</w>
+              </lem>
+              <rdg wit="CB"><w>et</w><w>decipis</w></rdg>
+              <note>om. cod.</note>
+            </app>
+            </seg>
+            <seg type="hemistich">
+            <app type="text">
+              <lem wit="Da F Sau HSB V T">
+                <w>et</w>
+                <w>excipis</w>
+              </lem>
+              <rdg wit="cod."><w>et</w><w>excipit</w></rdg>
+              <rdg wit="CB"><w>et</w><w>te</w><w>excipis</w></rdg>
+              <rdg wit="O"><w>te</w><w>excipis</w></rdg>
+            </app>
             </seg>
           </l>
           <l n="8" xml:id="CB027_ebu-l-8">
@@ -53,15 +91,28 @@
             <w>aula</w>
             <w>summi</w>
             <w>principis</w>
+            <pc resp="#editor">.</pc>
           </l>
           <l n="9" xml:id="CB027_ebu-l-9">
-            <w>quid</w>
+            <w>Quid</w>
             <w>in</w>
             <w>opum</w>
-            <w>agere</w>
+            <app type="text">
+              <lem wit="Da F O HSB V T">
+                <w>aggere</w>
+              </lem>
+              <rdg wit="cod. CB"><w>agere</w></rdg>
+              <rdg wit="Sau"><w>exacgere</w></rdg>
+            </app>
           </l>
           <l n="10" xml:id="CB027_ebu-l-10">
-            <w>exageras</w>
+            <app type="text">
+              <lem wit="Da F O HSB V T">
+                <w>exaggeras</w>
+              </lem>
+              <rdg wit="cod. CB"><w>exageras</w></rdg>
+              <rdg wit="Sau"><w>exacgeras</w></rdg>
+            </app>
             <w>peccatum</w>
             <pc resp="#editor">?</pc>
           </l>
@@ -74,6 +125,7 @@
             <seg type="hemistich">
               <w>tuum</w>
               <w>iacta</w>
+              <pc resp="#editor">,</pc>
             </seg>
             <seg type="hemistich">
               <w>prius</w>
@@ -83,22 +135,33 @@
           <l n="13" xml:id="CB027_ebu-l-13">
             <w>studeas</w>
             <w>corrigere</w>
+            <pc resp="#editor">,</pc>
           </l>
           <l n="14" xml:id="CB027_ebu-l-14">
             <w>in</w>
             <w>labore</w>
-            <w>manuum</w>
+            <app type="text">
+              <lem wit="CB D F O Sau HSB V T">
+                <w>manuum</w>
+              </lem>
+              <rdg wit="cod."><w>manum</w></rdg>
+            </app>
           </l>
           <l n="15" xml:id="CB027_ebu-l-15">
             <w>et</w>
             <w>sudore</w>
-            <w>vultu</w>
+            <app type="text">
+              <lem wit="CB D F O Sau HSB V T">
+                <w>vultuum</w>
+              </lem>
+              <rdg wit="cod."><w>vultu</w></rdg>
+            </app>
           </l>
           <l n="16" xml:id="CB027_ebu-l-16">
             <w>pane</w>
             <w>tuo</w>
             <w>vescere</w>
-            <pc resp="#editor">.</pc>
+            <pc resp="#editor">!</pc>
           </l>
         </lg>
       </div>

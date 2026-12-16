@@ -2,8 +2,8 @@
   <teiHeader/>
   <text>
     <body>
-      <div type="leich" met="I:2x(7pp 8pp) 2x8pp 4pp 4pp+4pp 8pp 7pp 2x7p 4p+4p 4x7pp, II:3x7pp 4p+4p 3x7pp 2x8p 7x7pp 4p+4p 7pp, III:2x(4p+4p) 2x7pp 2x7p 4pp+4pp 8x8pp">
-        <lg type="strophe" n="I" met="7pp/8pp/7pp/8pp/8pp/8pp/4pp/4pp+4pp/8pp/7pp/7p/7p/4p+4p/7pp/7pp/7pp/7pp" rhyme="a/b/a/b/c/c/d/d+d/d/e/f/f/g+g/e/h/h/e" xml:id="CB027_plut-lg-1">
+      <div type="leich" met="I:2x(7pp 8pp) 2x8pp 4pp+4pp+4pp 8pp 7pp 2x7p 4p+4p 4x7pp, II:3x7pp 4p+4p 3x7pp 2x8p 7x7pp 4p+4p 7pp, III:2x(4p+4p) 2x7pp 2x7p 4pp+4pp 8x8pp">
+        <lg type="strophe" n="I" met="7pp/8pp/7pp/8pp/8pp/8pp/4pp+4pp+4pp/8pp/7pp/7p/7p/4p+4p/7pp/7pp/7pp/7pp" rhyme="a/b/a/b/c/c/d+d+d/d/e/f/f/g+g/e/h/h/e" xml:id="CB027_plut-lg-1">
           <l n="1" xml:id="CB027_plut-l-1">
             <w>Bonum</w>
             <w>est</w>
@@ -13,6 +13,7 @@
             <w>in</w>
             <w>Dominorum</w>
             <w>Domino</w>
+            <pc resp="#editor">,</pc>
           </l>
           <l n="3" xml:id="CB027_plut-l-3">
             <w>bonum</w>
@@ -25,12 +26,14 @@
             <w>spei</w>
             <w>nostre</w>
             <w>termino</w>
+            <pc resp="#editor">.</pc>
           </l>
           <l n="5" xml:id="CB027_plut-l-5">
-            <w>qui</w>
+            <w>Qui</w>
             <w>de</w>
             <w>regum</w>
             <w>potentia</w>
+            <pc resp="#editor">,</pc>
           </l>
           <l n="6" xml:id="CB027_plut-l-6">
             <w>non</w>
@@ -38,14 +41,14 @@
             <w>Dei</w>
             <w>clementia</w>
           </l>
-          <l n="7" xml:id="CB027_plut-l-7">
-            <w>spem</w>
-            <w>concipis</w>
-            <pc resp="#editor">?</pc>
-          </l>
-          <l n="8" xml:id="CB027_plut-l-8">
+          <l n="7" xml:id="CB027_plut-l-8">
             <seg type="hemistich">
-              <w>Te</w>
+              <w>spem</w>
+            <w>concipis</w>
+            <pc resp="#editor">,</pc>
+            </seg>
+            <seg type="hemistich">
+              <w>te</w>
               <w>decipis</w>
             </seg>
             <seg type="hemistich">
@@ -53,57 +56,60 @@
               <w>excipis</w>
             </seg>
           </l>
-          <l n="9" xml:id="CB027_plut-l-9">
+          <l n="8" xml:id="CB027_plut-l-9">
             <w>ab</w>
             <w>aula</w>
             <w>summi</w>
             <w>principis</w>
             <pc resp="#editor">.</pc>
           </l>
-          <l n="10" xml:id="CB027_plut-l-10">
+          <l n="9" xml:id="CB027_plut-l-10">
             <w>Quid</w>
             <w>in</w>
             <w>opum</w>
             <w>aggere</w>
           </l>
-          <l n="11" xml:id="CB027_plut-l-11">
+          <l n="10" xml:id="CB027_plut-l-11">
             <w>exaggeras</w>
             <w>peccatum</w>
+            <pc resp="#editor">?</pc>
           </l>
-          <l n="12" xml:id="CB027_plut-l-12">
-            <w>in</w>
+          <l n="11" xml:id="CB027_plut-l-12">
+            <w>In</w>
             <w>Deo</w>
             <w>cogitatum</w>
           </l>
-          <l n="13" xml:id="CB027_plut-l-13">
+          <l n="12" xml:id="CB027_plut-l-13">
             <seg type="hemistich">
               <w>tuum</w>
               <w>iacta</w>
+              <pc resp="#editor">,</pc>
             </seg>
             <seg type="hemistich">
               <w>prius</w>
               <w>acta</w>
             </seg>
           </l>
-          <l n="14" xml:id="CB027_plut-l-14">
+          <l n="13" xml:id="CB027_plut-l-14">
             <w>studeas</w>
             <w>corrigere</w>
+            <pc resp="#editor">,</pc>
           </l>
-          <l n="15" xml:id="CB027_plut-l-15">
+          <l n="14" xml:id="CB027_plut-l-15">
             <w>in</w>
             <w>labore</w>
             <w>manuum</w>
           </l>
-          <l n="16" xml:id="CB027_plut-l-16">
+          <l n="15" xml:id="CB027_plut-l-16">
             <w>et</w>
             <w>sudore</w>
             <w>vultuum</w>
           </l>
-          <l n="17" xml:id="CB027_plut-l-17">
+          <l n="16" xml:id="CB027_plut-l-17">
             <w>pane</w>
             <w>tuo</w>
             <w>vescere</w>
-            <pc resp="#editor">.</pc>
+            <pc resp="#editor">!</pc>
           </l>
         </lg>
         <lg type="strophe" n="II" met="7pp/7pp/7pp/4p+4p/7pp/7pp/7pp/8p/8p/7pp/7pp/7pp/7pp/7pp/7pp/7pp/4p+4p/7pp" rhyme="a/b/a/c+c/b/d/d/e/e/f/f/g/h/h/g/i/j+j/i" xml:id="CB027_plut-lg-2">
@@ -116,6 +122,7 @@
             <w>liber</w>
             <w>eat</w>
             <w>spiritus</w>
+            <pc resp="#editor">,</pc>
           </l>
           <l n="3" xml:id="CB027_plut-l-20">
             <w>quo</w>
@@ -135,16 +142,19 @@
             <w>ad</w>
             <w>inferni</w>
             <w>gemitus</w>
+            <pc resp="#editor">,</pc>
           </l>
           <l n="6" xml:id="CB027_plut-l-23">
             <w>ubi</w>
             <w>locus</w>
             <w>flentium</w>
+            <pc resp="#editor">,</pc>
           </l>
           <l n="7" xml:id="CB027_plut-l-24">
             <w>ubi</w>
             <w>stridor</w>
             <w>dentium</w>
+            <pc resp="#editor">,</pc>
           </l>
           <l n="8" xml:id="CB027_plut-l-25">
             <w>ubi</w>
@@ -160,16 +170,19 @@
             <w>in</w>
             <w>die</w>
             <w>novissimo</w>
+            <pc resp="#editor">,</pc>
           </l>
           <l n="11" xml:id="CB027_plut-l-28">
             <w>in</w>
             <w>die</w>
             <w>gravissimo</w>
+            <pc resp="#editor">,</pc>
           </l>
           <l n="12" xml:id="CB027_plut-l-29">
             <w>quando</w>
             <w>videx</w>
             <w>venerit</w>
+            <pc resp="#editor">,</pc>
           </l>
           <l n="13" xml:id="CB027_plut-l-30">
             <w>ut</w>
@@ -186,6 +199,7 @@
             <w>fructum</w>
             <w>non</w>
             <w>fecerit</w>
+            <pc resp="#editor">.</pc>
           </l>
           <l n="16" xml:id="CB027_plut-l-33">
             <w>Sic</w>
@@ -196,6 +210,7 @@
           <l n="17" xml:id="CB027_plut-l-34">
             <seg type="hemistich">
               <w>separabit</w>
+              <pc resp="#editor">,</pc>
             </seg>
             <seg type="hemistich">
               <w>congregabit</w>
@@ -217,6 +232,7 @@
             <seg type="hemistich">
               <w>mundo</w>
               <w>corde</w>
+              <pc resp="#editor">,</pc>
             </seg>
           </l>
           <l n="2" xml:id="CB027_plut-l-37">
@@ -233,16 +249,19 @@
             <w>vitium</w>
             <w>non</w>
             <w>inquinat</w>
+            <pc resp="#editor">,</pc>
           </l>
           <l n="4" xml:id="CB027_plut-l-39">
             <w>scelus</w>
             <w>non</w>
             <w>exanimat</w>
+            <pc resp="#editor">,</pc>
           </l>
           <l n="5" xml:id="CB027_plut-l-40">
             <w>nec</w>
             <w>arguunt</w>
             <w>peccata</w>
+            <pc resp="#editor">,</pc>
           </l>
           <l n="6" xml:id="CB027_plut-l-41">
             <w>qui</w>
@@ -256,10 +275,11 @@
             <seg type="hemistich">
               <w>et</w>
               <w>sitiunt</w>
+              <pc resp="#editor">!</pc>
             </seg>
           </l>
           <l n="8" xml:id="CB027_plut-l-43">
-            <w>beati</w>
+            <w>Beati</w>
             <w>qui</w>
             <w>esuriunt</w>
           </l>
@@ -274,9 +294,10 @@
             <w>cogitant</w>
             <w>de</w>
             <w>crastino</w>
+            <pc resp="#editor">!</pc>
           </l>
           <l n="11" xml:id="CB027_plut-l-46">
-            <w>beati</w>
+            <w>Beati</w>
             <w>qui</w>
             <w>non</w>
             <w>implicant</w>
@@ -285,6 +306,7 @@
             <w>se</w>
             <w>curis</w>
             <w>temporalibus</w>
+            <pc resp="#editor">,</pc>
           </l>
           <l n="13" xml:id="CB027_plut-l-48">
             <w>qui</w>
@@ -300,7 +322,7 @@
           <l n="15" xml:id="CB027_plut-l-50">
             <w>omissis</w>
             <w>secularibus</w>
-            <pc resp="#editor">.</pc>
+            <pc resp="#editor">!</pc>
           </l>
         </lg>
       </div>

@@ -341,7 +341,7 @@
                   <seg type="syll" part="F">ra</seg>
                 </w>
               </lem>
-              <rdg wit="cod."><w>et</w><w>ethera</w></rdg>
+              <rdg wit="cod. ldm"><w>et</w><w>ethera</w></rdg>
               <rdg wit="V"><w>et</w><w>cethera</w></rdg>
               <note><w>cethera</w>, c- eras. et corr. <w>ethera</w> man. r.?</note>
             </app>
@@ -368,7 +368,7 @@
                 <seg type="syll">iam</seg>
               </w>
               <app type="text">
-                <lem wit="HSB V T">
+                <lem wit="HSB V T ldm">
                   <w>
                     <seg type="syll" part="I" met="+">su</seg>
                     <seg type="syll" part="F">git</seg>

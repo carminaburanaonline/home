@@ -189,6 +189,12 @@ function wireApparatusToggle(container, itemId) {
     neu?.classList.toggle('hidden');
     button.classList.toggle('active');
   });
+
+  // If neumes are not active, do not display the critical apparatus of neumes
+  const button = container.querySelector(`#toggleNeumesButton-${itemId}`);
+  button.addEventListener('click', () => {
+    neu?.classList.toggle('hidden');
+  });
 }
 
 function wireSyllableToggle(container, itemId) {
