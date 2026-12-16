@@ -33,7 +33,7 @@
   </xsl:template>
 
   <xsl:template match="move | stage">
-    <p class="stage"><span class="stage-number" style="color: gray"><xsl:value-of select="@n" /></span><xsl:apply-templates /></p>
+    <div class="stage"><span class="stage-number" style="color: gray"><xsl:value-of select="@n" /></span><xsl:apply-templates /></div>
   </xsl:template>
 
   <xsl:template match="sp">
