@@ -176,7 +176,7 @@ function wireToggle(container, buttonId, targetsSelector) {
 }
 
 function wireApparatusToggle(container, itemId) {
-  let button = container.querySelector(`#toggleCriticalApparatus-${itemId}`);
+  const button = container.querySelector(`#toggleCriticalApparatus-${itemId}`);
   if (!button) return;
 
   const txt = container.querySelector(`#apparatusText-${itemId}`);
@@ -191,8 +191,8 @@ function wireApparatusToggle(container, itemId) {
   });
 
   // If neumes are not active, do not display the critical apparatus of neumes
-  let button = container.querySelector(`#toggleNeumesButton-${itemId}`);
-  button.addEventListener('click', () => {
+  const neumes_button = container.querySelector(`#toggleNeumesButton-${itemId}`);
+  neumes_button.addEventListener('click', () => {
     neu?.classList.toggle('hidden');
   });
 }
